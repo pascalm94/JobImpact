@@ -1,0 +1,7464 @@
+{
+  "A1101": {
+    "code_rome": "A1101",
+    "intitule": "Conducteur / Conductrice d'engins agricoles",
+    "effectif_milliers": 12.7,
+    "faps": [
+      {
+        "fap": "A0Z43",
+        "effectif_part": 12.65,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "A1201": {
+    "code_rome": "A1201",
+    "intitule": "Bûcheron / Bûcheronne",
+    "effectif_milliers": 5.1,
+    "faps": [
+      {
+        "fap": "A0Z42",
+        "effectif_part": 5.07,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "A1202": {
+    "code_rome": "A1202",
+    "intitule": "Agent / Agente d'entretien des espaces naturels",
+    "effectif_milliers": 47.8,
+    "faps": [
+      {
+        "fap": "A1Z41",
+        "effectif_part": 47.77,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "A1203": {
+    "code_rome": "A1203",
+    "intitule": "Agent / Agente d'entretien des espaces verts",
+    "effectif_milliers": 47.8,
+    "faps": [
+      {
+        "fap": "A1Z41",
+        "effectif_part": 47.77,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "A1204": {
+    "code_rome": "A1204",
+    "intitule": "Garde de parc naturel",
+    "effectif_milliers": 29.2,
+    "faps": [
+      {
+        "fap": "A0Z42",
+        "effectif_part": 5.07,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      },
+      {
+        "fap": "H0Z91",
+        "effectif_part": 11.59,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "A1205": {
+    "code_rome": "A1205",
+    "intitule": "Sylviculteur / Sylvicultrice",
+    "effectif_milliers": 5.1,
+    "faps": [
+      {
+        "fap": "A0Z42",
+        "effectif_part": 5.07,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "A1301": {
+    "code_rome": "A1301",
+    "intitule": "Technicien / Technicienne de culture maraîchère",
+    "effectif_milliers": 17.5,
+    "faps": [
+      {
+        "fap": "A2Z70",
+        "effectif_part": 12.88,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "A2Z90",
+        "effectif_part": 4.64,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "A1302": {
+    "code_rome": "A1302",
+    "intitule": "Technicien / Technicienne agricole",
+    "effectif_milliers": 17.5,
+    "faps": [
+      {
+        "fap": "A2Z70",
+        "effectif_part": 12.88,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "A2Z90",
+        "effectif_part": 4.64,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "A1303": {
+    "code_rome": "A1303",
+    "intitule": "Ingénieur / Ingénieure d'études et de recherche agricoles",
+    "effectif_milliers": 17.5,
+    "faps": [
+      {
+        "fap": "A2Z70",
+        "effectif_part": 12.88,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "A2Z90",
+        "effectif_part": 4.64,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "A1401": {
+    "code_rome": "A1401",
+    "intitule": "Cueilleur / Cueilleuse de fruits",
+    "effectif_milliers": 32.1,
+    "faps": [
+      {
+        "fap": "A1Z42",
+        "effectif_part": 32.12,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "A1402": {
+    "code_rome": "A1402",
+    "intitule": "Aide agricole en production végétale",
+    "effectif_milliers": 17.0,
+    "faps": [
+      {
+        "fap": "A1Z40",
+        "effectif_part": 16.97,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "A1403": {
+    "code_rome": "A1403",
+    "intitule": "Aide d'élevage agricole",
+    "effectif_milliers": 7.5,
+    "faps": [
+      {
+        "fap": "A0Z41",
+        "effectif_part": 7.5,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "A1404": {
+    "code_rome": "A1404",
+    "intitule": "Aquaculteur / Aquacultrice",
+    "effectif_milliers": 3.4,
+    "faps": [
+      {
+        "fap": "A3Z40",
+        "effectif_part": 3.44,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "A1405": {
+    "code_rome": "A1405",
+    "intitule": "Arboriculteur / Arboricultrice",
+    "effectif_milliers": 32.1,
+    "faps": [
+      {
+        "fap": "A1Z42",
+        "effectif_part": 32.12,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "A1406": {
+    "code_rome": "A1406",
+    "intitule": "Capitaine de pêche",
+    "effectif_milliers": 1.4,
+    "faps": [
+      {
+        "fap": "A3Z90",
+        "effectif_part": 1.42,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "A1407": {
+    "code_rome": "A1407",
+    "intitule": "Eleveur / Eleveuse de bovins",
+    "effectif_milliers": 7.5,
+    "faps": [
+      {
+        "fap": "A0Z41",
+        "effectif_part": 7.5,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "A1408": {
+    "code_rome": "A1408",
+    "intitule": "Eleveur / Eleveuse d'animaux sauvages",
+    "effectif_milliers": 7.5,
+    "faps": [
+      {
+        "fap": "A0Z41",
+        "effectif_part": 7.5,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "A1409": {
+    "code_rome": "A1409",
+    "intitule": "Aviculteur / Avicultrice",
+    "effectif_milliers": 7.5,
+    "faps": [
+      {
+        "fap": "A0Z41",
+        "effectif_part": 7.5,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "A1410": {
+    "code_rome": "A1410",
+    "intitule": "Eleveur / Eleveuse d'ovins",
+    "effectif_milliers": 7.5,
+    "faps": [
+      {
+        "fap": "A0Z41",
+        "effectif_part": 7.5,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "A1411": {
+    "code_rome": "A1411",
+    "intitule": "Eleveur / Eleveuse de porcins",
+    "effectif_milliers": 7.5,
+    "faps": [
+      {
+        "fap": "A0Z41",
+        "effectif_part": 7.5,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "A1412": {
+    "code_rome": "A1412",
+    "intitule": "Fromager-affineur / Fromagère-affineuse",
+    "effectif_milliers": 51.9,
+    "faps": [
+      {
+        "fap": "E0Z21",
+        "effectif_part": 24.48,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "E1Z42",
+        "effectif_part": 27.37,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "A1413": {
+    "code_rome": "A1413",
+    "intitule": "Brasseur / Brasseuse de bière",
+    "effectif_milliers": 51.9,
+    "faps": [
+      {
+        "fap": "E0Z21",
+        "effectif_part": 24.48,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "E1Z42",
+        "effectif_part": 27.37,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "A1414": {
+    "code_rome": "A1414",
+    "intitule": "Horticulteur / Horticultrice",
+    "effectif_milliers": 17.0,
+    "faps": [
+      {
+        "fap": "A1Z40",
+        "effectif_part": 16.97,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "A1415": {
+    "code_rome": "A1415",
+    "intitule": "Marin-pêcheur",
+    "effectif_milliers": 3.4,
+    "faps": [
+      {
+        "fap": "A3Z40",
+        "effectif_part": 3.44,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "A1416": {
+    "code_rome": "A1416",
+    "intitule": "Exploitant / Exploitante agricole",
+    "effectif_milliers": 71.0,
+    "faps": [
+      {
+        "fap": "A0Z40",
+        "effectif_part": 58.08,
+        "nb_rome_partage": 1
+      },
+      {
+        "fap": "A2Z70",
+        "effectif_part": 12.88,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "A1417": {
+    "code_rome": "A1417",
+    "intitule": "Saliculteur / Salicultrice",
+    "effectif_milliers": 3.4,
+    "faps": [
+      {
+        "fap": "A3Z40",
+        "effectif_part": 3.44,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "A1501": {
+    "code_rome": "A1501",
+    "intitule": "Auxiliaire vétérinaire",
+    "effectif_milliers": 145.4,
+    "faps": [
+      {
+        "fap": "V0Z60",
+        "effectif_part": 145.39,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "A1502": {
+    "code_rome": "A1502",
+    "intitule": "Maréchal-ferrant / Maréchale-ferrante",
+    "effectif_milliers": 9.4,
+    "faps": [
+      {
+        "fap": "K0Z20",
+        "effectif_part": 4.03,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "K0Z40",
+        "effectif_part": 5.33,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "A1503": {
+    "code_rome": "A1503",
+    "intitule": "Toiletteur / Toiletteuse d'animaux",
+    "effectif_milliers": 9.4,
+    "faps": [
+      {
+        "fap": "K0Z20",
+        "effectif_part": 4.03,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "K0Z40",
+        "effectif_part": 5.33,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "A1504": {
+    "code_rome": "A1504",
+    "intitule": "Vétérinaire",
+    "effectif_milliers": 16.9,
+    "faps": [
+      {
+        "fap": "V2Z92",
+        "effectif_part": 16.93,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "B1101": {
+    "code_rome": "B1101",
+    "intitule": "Artiste Plasticien / Plasticienne",
+    "effectif_milliers": 44.0,
+    "faps": [
+      {
+        "fap": "U1Z93",
+        "effectif_part": 44.01,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "B1201": {
+    "code_rome": "B1201",
+    "intitule": "Céramiste",
+    "effectif_milliers": 8.0,
+    "faps": [
+      {
+        "fap": "E1Z43",
+        "effectif_part": 7.96,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "B1301": {
+    "code_rome": "B1301",
+    "intitule": "Etalagiste",
+    "effectif_milliers": 19.2,
+    "faps": [
+      {
+        "fap": "U1Z82",
+        "effectif_part": 19.24,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "B1302": {
+    "code_rome": "B1302",
+    "intitule": "Décorateur / Décoratrice d'objets d'art",
+    "effectif_milliers": 9.4,
+    "faps": [
+      {
+        "fap": "K0Z20",
+        "effectif_part": 4.03,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "K0Z40",
+        "effectif_part": 5.33,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "B1303": {
+    "code_rome": "B1303",
+    "intitule": "Graveur / Graveuse d'art",
+    "effectif_milliers": 9.4,
+    "faps": [
+      {
+        "fap": "K0Z20",
+        "effectif_part": 4.03,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "K0Z40",
+        "effectif_part": 5.33,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "B1401": {
+    "code_rome": "B1401",
+    "intitule": "Vannier / Vannière",
+    "effectif_milliers": 9.4,
+    "faps": [
+      {
+        "fap": "K0Z20",
+        "effectif_part": 4.03,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "K0Z40",
+        "effectif_part": 5.33,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "B1402": {
+    "code_rome": "B1402",
+    "intitule": "Relieur / Relieuse d'art",
+    "effectif_milliers": 9.4,
+    "faps": [
+      {
+        "fap": "K0Z20",
+        "effectif_part": 4.03,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "K0Z40",
+        "effectif_part": 5.33,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "B1501": {
+    "code_rome": "B1501",
+    "intitule": "Facteur / Factrice d'instruments à clavier",
+    "effectif_milliers": 9.4,
+    "faps": [
+      {
+        "fap": "K0Z20",
+        "effectif_part": 4.03,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "K0Z40",
+        "effectif_part": 5.33,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "B1601": {
+    "code_rome": "B1601",
+    "intitule": "Métallier / Métallière d'art",
+    "effectif_milliers": 9.4,
+    "faps": [
+      {
+        "fap": "K0Z20",
+        "effectif_part": 4.03,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "K0Z40",
+        "effectif_part": 5.33,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "B1602": {
+    "code_rome": "B1602",
+    "intitule": "Souffleur / Souffleuse de verre",
+    "effectif_milliers": 8.0,
+    "faps": [
+      {
+        "fap": "E1Z43",
+        "effectif_part": 7.96,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "B1603": {
+    "code_rome": "B1603",
+    "intitule": "Opérateur / Opératrice en bijouterie",
+    "effectif_milliers": 9.4,
+    "faps": [
+      {
+        "fap": "K0Z20",
+        "effectif_part": 4.03,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "K0Z40",
+        "effectif_part": 5.33,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "B1604": {
+    "code_rome": "B1604",
+    "intitule": "Horloger / Horlogère",
+    "effectif_milliers": 30.6,
+    "faps": [
+      {
+        "fap": "G0A40",
+        "effectif_part": 18.05,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "B1701": {
+    "code_rome": "B1701",
+    "intitule": "Taxidermiste",
+    "effectif_milliers": 9.4,
+    "faps": [
+      {
+        "fap": "K0Z20",
+        "effectif_part": 4.03,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "K0Z40",
+        "effectif_part": 5.33,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "B1801": {
+    "code_rome": "B1801",
+    "intitule": "Modiste",
+    "effectif_milliers": 8.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z41",
+        "effectif_part": 7.52,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "B1802": {
+    "code_rome": "B1802",
+    "intitule": "Maroquinier / Maroquinière",
+    "effectif_milliers": 8.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z41",
+        "effectif_part": 7.52,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "B1803": {
+    "code_rome": "B1803",
+    "intitule": "Couturier / Couturière",
+    "effectif_milliers": 8.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z41",
+        "effectif_part": 7.52,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "B1804": {
+    "code_rome": "B1804",
+    "intitule": "Brodeur / Brodeuse",
+    "effectif_milliers": 7.5,
+    "faps": [
+      {
+        "fap": "F1Z41",
+        "effectif_part": 7.52,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "B1805": {
+    "code_rome": "B1805",
+    "intitule": "Styliste",
+    "effectif_milliers": 19.2,
+    "faps": [
+      {
+        "fap": "U1Z82",
+        "effectif_part": 19.24,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "B1806": {
+    "code_rome": "B1806",
+    "intitule": "Tapissier / Tapissière d'ameublement",
+    "effectif_milliers": 11.4,
+    "faps": [
+      {
+        "fap": "F2Z20",
+        "effectif_part": 4.42,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "F3Z40",
+        "effectif_part": 6.98,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "C1101": {
+    "code_rome": "C1101",
+    "intitule": "Chargé / Chargée de produit en assurances",
+    "effectif_milliers": 14.0,
+    "faps": [
+      {
+        "fap": "Q2Z91",
+        "effectif_part": 14.03,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "C1102": {
+    "code_rome": "C1102",
+    "intitule": "Conseiller / Conseillère en assurances",
+    "effectif_milliers": 61.1,
+    "faps": [
+      {
+        "fap": "Q0Z60",
+        "effectif_part": 46.41,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "Q1Z81",
+        "effectif_part": 14.71,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "C1103": {
+    "code_rome": "C1103",
+    "intitule": "Courtier / Courtière en assurance",
+    "effectif_milliers": 28.7,
+    "faps": [
+      {
+        "fap": "Q1Z81",
+        "effectif_part": 14.71,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "Q2Z91",
+        "effectif_part": 14.03,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "C1104": {
+    "code_rome": "C1104",
+    "intitule": "Responsable d'agence en assurances",
+    "effectif_milliers": 14.0,
+    "faps": [
+      {
+        "fap": "Q2Z91",
+        "effectif_part": 14.03,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "C1105": {
+    "code_rome": "C1105",
+    "intitule": "Actuaire",
+    "effectif_milliers": 28.7,
+    "faps": [
+      {
+        "fap": "Q1Z81",
+        "effectif_part": 14.71,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "Q2Z91",
+        "effectif_part": 14.03,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "C1106": {
+    "code_rome": "C1106",
+    "intitule": "Expert / Experte risques en assurances",
+    "effectif_milliers": 28.7,
+    "faps": [
+      {
+        "fap": "Q1Z81",
+        "effectif_part": 14.71,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "Q2Z91",
+        "effectif_part": 14.03,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "C1107": {
+    "code_rome": "C1107",
+    "intitule": "Chargé / Chargée d'indemnisations en assurances",
+    "effectif_milliers": 28.7,
+    "faps": [
+      {
+        "fap": "Q1Z81",
+        "effectif_part": 14.71,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "Q2Z91",
+        "effectif_part": 14.03,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "C1108": {
+    "code_rome": "C1108",
+    "intitule": "Responsable de département en assurances",
+    "effectif_milliers": 14.0,
+    "faps": [
+      {
+        "fap": "Q2Z91",
+        "effectif_part": 14.03,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "C1109": {
+    "code_rome": "C1109",
+    "intitule": "Gestionnaire en assurances",
+    "effectif_milliers": 61.1,
+    "faps": [
+      {
+        "fap": "Q0Z60",
+        "effectif_part": 46.41,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "Q1Z81",
+        "effectif_part": 14.71,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "C1110": {
+    "code_rome": "C1110",
+    "intitule": "Souscripteur / Souscriptrice en assurances",
+    "effectif_milliers": 14.7,
+    "faps": [
+      {
+        "fap": "Q1Z81",
+        "effectif_part": 14.71,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "C1201": {
+    "code_rome": "C1201",
+    "intitule": "Chargé / Chargée d'accueil en banque",
+    "effectif_milliers": 59.0,
+    "faps": [
+      {
+        "fap": "Q0Z60",
+        "effectif_part": 46.41,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "Q1Z80",
+        "effectif_part": 12.58,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "C1202": {
+    "code_rome": "C1202",
+    "intitule": "Analyste de crédits et risques bancaires",
+    "effectif_milliers": 35.8,
+    "faps": [
+      {
+        "fap": "Q1Z80",
+        "effectif_part": 12.58,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "Q2Z90",
+        "effectif_part": 23.27,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "C1203": {
+    "code_rome": "C1203",
+    "intitule": "Chargé / Chargée d'affaires bancaires entreprise",
+    "effectif_milliers": 35.8,
+    "faps": [
+      {
+        "fap": "Q1Z80",
+        "effectif_part": 12.58,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "Q2Z90",
+        "effectif_part": 23.27,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "C1204": {
+    "code_rome": "C1204",
+    "intitule": "Gestionnaire de produits bancaires",
+    "effectif_milliers": 23.3,
+    "faps": [
+      {
+        "fap": "Q2Z90",
+        "effectif_part": 23.27,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "C1205": {
+    "code_rome": "C1205",
+    "intitule": "Conseiller / Conseillère en gestion de patrimoine",
+    "effectif_milliers": 35.8,
+    "faps": [
+      {
+        "fap": "Q1Z80",
+        "effectif_part": 12.58,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "Q2Z90",
+        "effectif_part": 23.27,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "C1206": {
+    "code_rome": "C1206",
+    "intitule": "Conseiller / Conseillère de clientèle bancaire",
+    "effectif_milliers": 59.0,
+    "faps": [
+      {
+        "fap": "Q0Z60",
+        "effectif_part": 46.41,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "Q1Z80",
+        "effectif_part": 12.58,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "C1207": {
+    "code_rome": "C1207",
+    "intitule": "Directeur / Directrice d'agence bancaire",
+    "effectif_milliers": 23.3,
+    "faps": [
+      {
+        "fap": "Q2Z90",
+        "effectif_part": 23.27,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "C1301": {
+    "code_rome": "C1301",
+    "intitule": "Trader",
+    "effectif_milliers": 23.3,
+    "faps": [
+      {
+        "fap": "Q2Z90",
+        "effectif_part": 23.27,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "C1302": {
+    "code_rome": "C1302",
+    "intitule": "Gestionnaire des opérations sur les marchés financiers",
+    "effectif_milliers": 35.8,
+    "faps": [
+      {
+        "fap": "Q1Z80",
+        "effectif_part": 12.58,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "Q2Z90",
+        "effectif_part": 23.27,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "C1303": {
+    "code_rome": "C1303",
+    "intitule": "Gérant / Gérante de portefeuille financier",
+    "effectif_milliers": 23.3,
+    "faps": [
+      {
+        "fap": "Q2Z90",
+        "effectif_part": 23.27,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "C1401": {
+    "code_rome": "C1401",
+    "intitule": "Agent administratif / Agente administrative banque ou assurance",
+    "effectif_milliers": 46.4,
+    "faps": [
+      {
+        "fap": "Q0Z60",
+        "effectif_part": 46.41,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "C1501": {
+    "code_rome": "C1501",
+    "intitule": "Gestionnaire de copropriété",
+    "effectif_milliers": 23.3,
+    "faps": [
+      {
+        "fap": "R4Z93",
+        "effectif_part": 23.31,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "C1502": {
+    "code_rome": "C1502",
+    "intitule": "Chargé / Chargée de gestion locative en immobilier",
+    "effectif_milliers": 23.3,
+    "faps": [
+      {
+        "fap": "R4Z93",
+        "effectif_part": 23.31,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "C1503": {
+    "code_rome": "C1503",
+    "intitule": "Chargé / Chargée d'affaires immobilières",
+    "effectif_milliers": 23.3,
+    "faps": [
+      {
+        "fap": "R4Z93",
+        "effectif_part": 23.31,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "C1504": {
+    "code_rome": "C1504",
+    "intitule": "Conseiller / Conseillère immobilier",
+    "effectif_milliers": 23.3,
+    "faps": [
+      {
+        "fap": "R4Z93",
+        "effectif_part": 23.31,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "D1101": {
+    "code_rome": "D1101",
+    "intitule": "Boucher / Bouchère",
+    "effectif_milliers": 55.7,
+    "faps": [
+      {
+        "fap": "S0Z20",
+        "effectif_part": 10.01,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "S0Z40",
+        "effectif_part": 45.74,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "D1102": {
+    "code_rome": "D1102",
+    "intitule": "Boulanger / Boulangère",
+    "effectif_milliers": 56.8,
+    "faps": [
+      {
+        "fap": "S0Z20",
+        "effectif_part": 10.01,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "S0Z42",
+        "effectif_part": 46.8,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "D1103": {
+    "code_rome": "D1103",
+    "intitule": "Charcutier-traiteur / Charcutière-traiteuse",
+    "effectif_milliers": 23.1,
+    "faps": [
+      {
+        "fap": "S0Z20",
+        "effectif_part": 10.01,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "S0Z41",
+        "effectif_part": 13.06,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "D1104": {
+    "code_rome": "D1104",
+    "intitule": "Pâtissier / Pâtissière",
+    "effectif_milliers": 56.8,
+    "faps": [
+      {
+        "fap": "S0Z20",
+        "effectif_part": 10.01,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "S0Z42",
+        "effectif_part": 46.8,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "D1105": {
+    "code_rome": "D1105",
+    "intitule": "Poissonnier / Poissonnière",
+    "effectif_milliers": 64.4,
+    "faps": [
+      {
+        "fap": "R1Z60",
+        "effectif_part": 64.41,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1106": {
+    "code_rome": "D1106",
+    "intitule": "Vendeur / Vendeuse en épicerie",
+    "effectif_milliers": 64.4,
+    "faps": [
+      {
+        "fap": "R1Z60",
+        "effectif_part": 64.41,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1107": {
+    "code_rome": "D1107",
+    "intitule": "Vendeur / Vendeuse grossiste en produits frais",
+    "effectif_milliers": 64.4,
+    "faps": [
+      {
+        "fap": "R1Z60",
+        "effectif_part": 64.41,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1201": {
+    "code_rome": "D1201",
+    "intitule": "Brocanteur / Brocanteuse",
+    "effectif_milliers": 51.1,
+    "faps": [
+      {
+        "fap": "R1Z62",
+        "effectif_part": 51.15,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "D1202": {
+    "code_rome": "D1202",
+    "intitule": "Coiffeur / Coiffeuse",
+    "effectif_milliers": 75.4,
+    "faps": [
+      {
+        "fap": "T0Z60",
+        "effectif_part": 75.44,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1203": {
+    "code_rome": "D1203",
+    "intitule": "Agent / Agente de soins en hydrothérapie",
+    "effectif_milliers": 75.4,
+    "faps": [
+      {
+        "fap": "T0Z60",
+        "effectif_part": 75.44,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1204": {
+    "code_rome": "D1204",
+    "intitule": "Agent technico-commercial / Agente technico-commerciale en location de véhicules",
+    "effectif_milliers": 13.9,
+    "faps": [
+      {
+        "fap": "J5Z62",
+        "effectif_part": 7.22,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "J5Z80",
+        "effectif_part": 6.71,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "D1205": {
+    "code_rome": "D1205",
+    "intitule": "Employé / Employée de pressing",
+    "effectif_milliers": 9.4,
+    "faps": [
+      {
+        "fap": "K0Z20",
+        "effectif_part": 4.03,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "K0Z40",
+        "effectif_part": 5.33,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "D1206": {
+    "code_rome": "D1206",
+    "intitule": "Cordonnier / Cordonnière",
+    "effectif_milliers": 8.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z41",
+        "effectif_part": 7.52,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "D1207": {
+    "code_rome": "D1207",
+    "intitule": "Retoucheur / Retoucheuse en habillement",
+    "effectif_milliers": 8.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z41",
+        "effectif_part": 7.52,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "D1208": {
+    "code_rome": "D1208",
+    "intitule": "Esthéticien / Esthéticienne",
+    "effectif_milliers": 75.4,
+    "faps": [
+      {
+        "fap": "T0Z60",
+        "effectif_part": 75.44,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1209": {
+    "code_rome": "D1209",
+    "intitule": "Fleuriste",
+    "effectif_milliers": 51.1,
+    "faps": [
+      {
+        "fap": "R1Z62",
+        "effectif_part": 51.15,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "D1210": {
+    "code_rome": "D1210",
+    "intitule": "Vendeur / Vendeuse en animalerie",
+    "effectif_milliers": 51.1,
+    "faps": [
+      {
+        "fap": "R1Z62",
+        "effectif_part": 51.15,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "D1211": {
+    "code_rome": "D1211",
+    "intitule": "Vendeur / Vendeuse d'articles de sport et loisirs",
+    "effectif_milliers": 51.1,
+    "faps": [
+      {
+        "fap": "R1Z62",
+        "effectif_part": 51.15,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "D1212": {
+    "code_rome": "D1212",
+    "intitule": "Vendeur / Vendeuse en équipement de la maison",
+    "effectif_milliers": 120.9,
+    "faps": [
+      {
+        "fap": "R1Z61",
+        "effectif_part": 120.88,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "D1213": {
+    "code_rome": "D1213",
+    "intitule": "Vendeur / Vendeuse grossiste en équipement du foyer",
+    "effectif_milliers": 50.7,
+    "faps": [
+      {
+        "fap": "R1Z63",
+        "effectif_part": 50.69,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "D1214": {
+    "code_rome": "D1214",
+    "intitule": "Vendeur / Vendeuse en prêt-à-porter",
+    "effectif_milliers": 51.1,
+    "faps": [
+      {
+        "fap": "R1Z62",
+        "effectif_part": 51.15,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "D1301": {
+    "code_rome": "D1301",
+    "intitule": "Gérant / Gérante de magasin d'alimentation générale",
+    "effectif_milliers": 22.8,
+    "faps": [
+      {
+        "fap": "R4Z92",
+        "effectif_part": 22.76,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1401": {
+    "code_rome": "D1401",
+    "intitule": "Assistant commercial / Assistante commerciale",
+    "effectif_milliers": 122.6,
+    "faps": [
+      {
+        "fap": "L0Z60",
+        "effectif_part": 95.24,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "L3Z80",
+        "effectif_part": 27.35,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "D1402": {
+    "code_rome": "D1402",
+    "intitule": "Commercial / Commerciale grands comptes et entreprises",
+    "effectif_milliers": 147.9,
+    "faps": [
+      {
+        "fap": "R2Z80",
+        "effectif_part": 147.94,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1403": {
+    "code_rome": "D1403",
+    "intitule": "Conseiller commercial / Conseillère commerciale auprès des particuliers",
+    "effectif_milliers": 32.6,
+    "faps": [
+      {
+        "fap": "R2Z83",
+        "effectif_part": 32.59,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1404": {
+    "code_rome": "D1404",
+    "intitule": "Vendeur / Vendeuse automobile",
+    "effectif_milliers": 32.6,
+    "faps": [
+      {
+        "fap": "R2Z83",
+        "effectif_part": 32.59,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1405": {
+    "code_rome": "D1405",
+    "intitule": "Conseiller / Conseillère en information médicale",
+    "effectif_milliers": 147.9,
+    "faps": [
+      {
+        "fap": "R2Z80",
+        "effectif_part": 147.94,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1406": {
+    "code_rome": "D1406",
+    "intitule": "Directeur / Directrice des ventes",
+    "effectif_milliers": 29.4,
+    "faps": [
+      {
+        "fap": "R4Z90",
+        "effectif_part": 29.45,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "D1407": {
+    "code_rome": "D1407",
+    "intitule": "Technico-commercial / Technico-commerciale",
+    "effectif_milliers": 206.5,
+    "faps": [
+      {
+        "fap": "R2Z80",
+        "effectif_part": 147.94,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "R4Z91",
+        "effectif_part": 58.61,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1408": {
+    "code_rome": "D1408",
+    "intitule": "Conseiller / Conseillère clientèle à distance",
+    "effectif_milliers": 65.1,
+    "faps": [
+      {
+        "fap": "R1Z67",
+        "effectif_part": 65.12,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "D1501": {
+    "code_rome": "D1501",
+    "intitule": "Animateur / Animatrice des ventes",
+    "effectif_milliers": 88.2,
+    "faps": [
+      {
+        "fap": "R0Z60",
+        "effectif_part": 55.65,
+        "nb_rome_partage": 2
+      },
+      {
+        "fap": "R2Z83",
+        "effectif_part": 32.59,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1502": {
+    "code_rome": "D1502",
+    "intitule": "Chef / Cheffe de rayon produits alimentaires",
+    "effectif_milliers": 104.0,
+    "faps": [
+      {
+        "fap": "R3Z80",
+        "effectif_part": 103.96,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "D1503": {
+    "code_rome": "D1503",
+    "intitule": "Chef / Cheffe de rayon de produits non alimentaires",
+    "effectif_milliers": 104.0,
+    "faps": [
+      {
+        "fap": "R3Z80",
+        "effectif_part": 103.96,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "D1504": {
+    "code_rome": "D1504",
+    "intitule": "Directeur / Directrice de magasin de grande distribution",
+    "effectif_milliers": 22.8,
+    "faps": [
+      {
+        "fap": "R4Z92",
+        "effectif_part": 22.76,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "D1505": {
+    "code_rome": "D1505",
+    "intitule": "Hôte / Hôtesse de caisse",
+    "effectif_milliers": 193.9,
+    "faps": [
+      {
+        "fap": "R0Z61",
+        "effectif_part": 193.92,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "D1506": {
+    "code_rome": "D1506",
+    "intitule": "Merchandiser",
+    "effectif_milliers": 133.4,
+    "faps": [
+      {
+        "fap": "R3Z80",
+        "effectif_part": 103.96,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "R4Z90",
+        "effectif_part": 29.45,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "D1507": {
+    "code_rome": "D1507",
+    "intitule": "Employé / Employée de rayon libre-service",
+    "effectif_milliers": 55.6,
+    "faps": [
+      {
+        "fap": "R0Z60",
+        "effectif_part": 55.65,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "D1508": {
+    "code_rome": "D1508",
+    "intitule": "Responsable de caisses",
+    "effectif_milliers": 104.0,
+    "faps": [
+      {
+        "fap": "R3Z80",
+        "effectif_part": 103.96,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "D1509": {
+    "code_rome": "D1509",
+    "intitule": "Responsable de département en grande distribution",
+    "effectif_milliers": 22.8,
+    "faps": [
+      {
+        "fap": "R4Z92",
+        "effectif_part": 22.76,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "E1101": {
+    "code_rome": "E1101",
+    "intitule": "Community manager",
+    "effectif_milliers": 20.4,
+    "faps": [
+      {
+        "fap": "U0Z80",
+        "effectif_part": 9.6,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "U0Z90",
+        "effectif_part": 10.82,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "E1102": {
+    "code_rome": "E1102",
+    "intitule": "Ecrivain / Ecrivaine",
+    "effectif_milliers": 10.2,
+    "faps": [
+      {
+        "fap": "U1Z92",
+        "effectif_part": 10.22,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "E1103": {
+    "code_rome": "E1103",
+    "intitule": "Chargé / Chargée des relations publiques",
+    "effectif_milliers": 20.4,
+    "faps": [
+      {
+        "fap": "U0Z80",
+        "effectif_part": 9.6,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "U0Z90",
+        "effectif_part": 10.82,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "E1104": {
+    "code_rome": "E1104",
+    "intitule": "Concepteur / Conceptrice de contenus multimedia",
+    "effectif_milliers": 19.2,
+    "faps": [
+      {
+        "fap": "U1Z82",
+        "effectif_part": 19.24,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "E1105": {
+    "code_rome": "E1105",
+    "intitule": "Editeur / Editrice",
+    "effectif_milliers": 30.9,
+    "faps": [
+      {
+        "fap": "U0Z92",
+        "effectif_part": 30.85,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "E1106": {
+    "code_rome": "E1106",
+    "intitule": "Journaliste",
+    "effectif_milliers": 30.9,
+    "faps": [
+      {
+        "fap": "U0Z92",
+        "effectif_part": 30.85,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "E1107": {
+    "code_rome": "E1107",
+    "intitule": "Chef / Cheffe de projet événementiel",
+    "effectif_milliers": 20.4,
+    "faps": [
+      {
+        "fap": "U0Z80",
+        "effectif_part": 9.6,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "U0Z90",
+        "effectif_part": 10.82,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "E1108": {
+    "code_rome": "E1108",
+    "intitule": "Traducteur / Traductrice",
+    "effectif_milliers": 21.7,
+    "faps": [
+      {
+        "fap": "U0Z81",
+        "effectif_part": 21.66,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "E1201": {
+    "code_rome": "E1201",
+    "intitule": "Photographe",
+    "effectif_milliers": 22.1,
+    "faps": [
+      {
+        "fap": "U1Z81",
+        "effectif_part": 22.07,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "E1202": {
+    "code_rome": "E1202",
+    "intitule": "Opérateur / Opératrice de laboratoire cinématographique",
+    "effectif_milliers": 7.1,
+    "faps": [
+      {
+        "fap": "F4Z20",
+        "effectif_part": 0.96,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "F4Z41",
+        "effectif_part": 6.14,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "E1203": {
+    "code_rome": "E1203",
+    "intitule": "Technicien / Technicienne de laboratoire photographique",
+    "effectif_milliers": 7.1,
+    "faps": [
+      {
+        "fap": "F4Z20",
+        "effectif_part": 0.96,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "F4Z41",
+        "effectif_part": 6.14,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "E1204": {
+    "code_rome": "E1204",
+    "intitule": "Technicien / Technicienne d'exploitation cinématographique",
+    "effectif_milliers": 9.9,
+    "faps": [
+      {
+        "fap": "U1Z80",
+        "effectif_part": 9.93,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "E1205": {
+    "code_rome": "E1205",
+    "intitule": "Designer graphique",
+    "effectif_milliers": 19.2,
+    "faps": [
+      {
+        "fap": "U1Z82",
+        "effectif_part": 19.24,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "E1301": {
+    "code_rome": "E1301",
+    "intitule": "Conducteur / Conductrice de machines d'impression",
+    "effectif_milliers": 7.1,
+    "faps": [
+      {
+        "fap": "F4Z20",
+        "effectif_part": 0.96,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "F4Z41",
+        "effectif_part": 6.14,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "E1302": {
+    "code_rome": "E1302",
+    "intitule": "Conducteur / Conductrice de machines de façonnage routage",
+    "effectif_milliers": 7.1,
+    "faps": [
+      {
+        "fap": "F4Z20",
+        "effectif_part": 0.96,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "F4Z41",
+        "effectif_part": 6.14,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "E1303": {
+    "code_rome": "E1303",
+    "intitule": "Chef / Cheffe de fabrication en industrie graphique",
+    "effectif_milliers": 3.4,
+    "faps": [
+      {
+        "fap": "F5Z70",
+        "effectif_part": 3.43,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "E1304": {
+    "code_rome": "E1304",
+    "intitule": "Agent / Agente de façonnage et routage",
+    "effectif_milliers": 7.1,
+    "faps": [
+      {
+        "fap": "F4Z20",
+        "effectif_part": 0.96,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "F4Z41",
+        "effectif_part": 6.14,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "E1305": {
+    "code_rome": "E1305",
+    "intitule": "Préparateur-correcteur / Préparatrice-correctrice en industrie graphique",
+    "effectif_milliers": 3.4,
+    "faps": [
+      {
+        "fap": "F5Z70",
+        "effectif_part": 3.43,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "E1306": {
+    "code_rome": "E1306",
+    "intitule": "Opérateur / Opératrice de prépresse",
+    "effectif_milliers": 7.1,
+    "faps": [
+      {
+        "fap": "F4Z20",
+        "effectif_part": 0.96,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "F4Z41",
+        "effectif_part": 6.14,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "E1307": {
+    "code_rome": "E1307",
+    "intitule": "Reprographe",
+    "effectif_milliers": 7.1,
+    "faps": [
+      {
+        "fap": "F4Z20",
+        "effectif_part": 0.96,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "F4Z41",
+        "effectif_part": 6.14,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "E1308": {
+    "code_rome": "E1308",
+    "intitule": "Technicien / Technicienne des industries graphiques",
+    "effectif_milliers": 3.4,
+    "faps": [
+      {
+        "fap": "F5Z70",
+        "effectif_part": 3.43,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "E1401": {
+    "code_rome": "E1401",
+    "intitule": "Chef / Cheffe de publicité",
+    "effectif_milliers": 20.4,
+    "faps": [
+      {
+        "fap": "U0Z80",
+        "effectif_part": 9.6,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "U0Z90",
+        "effectif_part": 10.82,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "E1402": {
+    "code_rome": "E1402",
+    "intitule": "Média planneur / Média planneuse",
+    "effectif_milliers": 20.4,
+    "faps": [
+      {
+        "fap": "U0Z80",
+        "effectif_part": 9.6,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "U0Z90",
+        "effectif_part": 10.82,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "F1101": {
+    "code_rome": "F1101",
+    "intitule": "Architecte du bâtiment",
+    "effectif_milliers": 79.0,
+    "faps": [
+      {
+        "fap": "A1Z41",
+        "effectif_part": 47.77,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "B7Z90",
+        "effectif_part": 31.24,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "F1102": {
+    "code_rome": "F1102",
+    "intitule": "Architecte d'intérieur",
+    "effectif_milliers": 50.5,
+    "faps": [
+      {
+        "fap": "B7Z90",
+        "effectif_part": 31.24,
+        "nb_rome_partage": 2
+      },
+      {
+        "fap": "U1Z82",
+        "effectif_part": 19.24,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "F1103": {
+    "code_rome": "F1103",
+    "intitule": "Diagnostiqueur / Diagnostiqueuse immobilier",
+    "effectif_milliers": 48.8,
+    "faps": [
+      {
+        "fap": "B6Z71",
+        "effectif_part": 34.64,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "B7Z91",
+        "effectif_part": 14.14,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "F1104": {
+    "code_rome": "F1104",
+    "intitule": "Dessinateur-projeteur / Dessinatrice-projeteuse de la construction",
+    "effectif_milliers": 20.0,
+    "faps": [
+      {
+        "fap": "B6Z72",
+        "effectif_part": 20.0,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "F1105": {
+    "code_rome": "F1105",
+    "intitule": "Géologue",
+    "effectif_milliers": 48.8,
+    "faps": [
+      {
+        "fap": "B6Z71",
+        "effectif_part": 34.64,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "B7Z91",
+        "effectif_part": 14.14,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "F1106": {
+    "code_rome": "F1106",
+    "intitule": "Ingénieur / Ingénieure d'études de prix BTP",
+    "effectif_milliers": 48.8,
+    "faps": [
+      {
+        "fap": "B6Z71",
+        "effectif_part": 34.64,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "B7Z91",
+        "effectif_part": 14.14,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "F1107": {
+    "code_rome": "F1107",
+    "intitule": "Géomètre-topographe",
+    "effectif_milliers": 14.0,
+    "faps": [
+      {
+        "fap": "B6Z70",
+        "effectif_part": 13.98,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "F1108": {
+    "code_rome": "F1108",
+    "intitule": "Métreur / Métreuse de la construction",
+    "effectif_milliers": 48.8,
+    "faps": [
+      {
+        "fap": "B6Z71",
+        "effectif_part": 34.64,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "B7Z91",
+        "effectif_part": 14.14,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "F1201": {
+    "code_rome": "F1201",
+    "intitule": "Conducteur / Conductrice de travaux du bâtiment",
+    "effectif_milliers": 61.2,
+    "faps": [
+      {
+        "fap": "B6Z73",
+        "effectif_part": 47.1,
+        "nb_rome_partage": 2
+      },
+      {
+        "fap": "B7Z91",
+        "effectif_part": 14.14,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "F1202": {
+    "code_rome": "F1202",
+    "intitule": "Chef / Cheffe de chantier bâtiment",
+    "effectif_milliers": 61.2,
+    "faps": [
+      {
+        "fap": "B6Z73",
+        "effectif_part": 47.1,
+        "nb_rome_partage": 2
+      },
+      {
+        "fap": "B7Z91",
+        "effectif_part": 14.14,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "F1203": {
+    "code_rome": "F1203",
+    "intitule": "Responsable d'exploitation de gisements et de carrières",
+    "effectif_milliers": 14.1,
+    "faps": [
+      {
+        "fap": "B7Z91",
+        "effectif_part": 14.14,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "F1204": {
+    "code_rome": "F1204",
+    "intitule": "Animateur / Animatrice QSE - Qualité Sécurité Environnement BTP",
+    "effectif_milliers": 48.8,
+    "faps": [
+      {
+        "fap": "B6Z71",
+        "effectif_part": 34.64,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "B7Z91",
+        "effectif_part": 14.14,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "F1301": {
+    "code_rome": "F1301",
+    "intitule": "Grutier / Grutière",
+    "effectif_milliers": 24.3,
+    "faps": [
+      {
+        "fap": "B5Z40",
+        "effectif_part": 24.26,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "F1302": {
+    "code_rome": "F1302",
+    "intitule": "Conducteur / Conductrice d'engins de chantier",
+    "effectif_milliers": 24.3,
+    "faps": [
+      {
+        "fap": "B5Z40",
+        "effectif_part": 24.26,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "F1401": {
+    "code_rome": "F1401",
+    "intitule": "Foreur / Foreuse",
+    "effectif_milliers": 28.5,
+    "faps": [
+      {
+        "fap": "B0Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "B1Z40",
+        "effectif_part": 15.25,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "F1402": {
+    "code_rome": "F1402",
+    "intitule": "Extracteur / Extractrice de roches",
+    "effectif_milliers": 28.5,
+    "faps": [
+      {
+        "fap": "B0Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "B1Z40",
+        "effectif_part": 15.25,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "F1501": {
+    "code_rome": "F1501",
+    "intitule": "Monteur / Monteuse de structures bois",
+    "effectif_milliers": 23.8,
+    "faps": [
+      {
+        "fap": "B0Z21",
+        "effectif_part": 10.89,
+        "nb_rome_partage": 8
+      },
+      {
+        "fap": "B2Z43",
+        "effectif_part": 12.89,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "F1502": {
+    "code_rome": "F1502",
+    "intitule": "Monteur / Monteuse en structures métalliques",
+    "effectif_milliers": 23.7,
+    "faps": [
+      {
+        "fap": "B0Z21",
+        "effectif_part": 10.89,
+        "nb_rome_partage": 8
+      },
+      {
+        "fap": "B2Z42",
+        "effectif_part": 12.77,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "F1503": {
+    "code_rome": "F1503",
+    "intitule": "Charpentier / Charpentière",
+    "effectif_milliers": 23.8,
+    "faps": [
+      {
+        "fap": "B0Z21",
+        "effectif_part": 10.89,
+        "nb_rome_partage": 8
+      },
+      {
+        "fap": "B2Z43",
+        "effectif_part": 12.89,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "F1601": {
+    "code_rome": "F1601",
+    "intitule": "Plâtrier / Plâtrière",
+    "effectif_milliers": 66.8,
+    "faps": [
+      {
+        "fap": "B3Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 9
+      },
+      {
+        "fap": "B4Z44",
+        "effectif_part": 53.5,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "F1602": {
+    "code_rome": "F1602",
+    "intitule": "Electricien / Electricienne du bâtiment",
+    "effectif_milliers": 77.2,
+    "faps": [
+      {
+        "fap": "B3Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 9
+      },
+      {
+        "fap": "B4Z43",
+        "effectif_part": 63.99,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "F1603": {
+    "code_rome": "F1603",
+    "intitule": "Plombier / Plombière sanitaire",
+    "effectif_milliers": 140.5,
+    "faps": [
+      {
+        "fap": "B3Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 9
+      },
+      {
+        "fap": "B4Z41",
+        "effectif_part": 127.25,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "F1604": {
+    "code_rome": "F1604",
+    "intitule": "Plaquiste",
+    "effectif_milliers": 45.0,
+    "faps": [
+      {
+        "fap": "B3Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 9
+      },
+      {
+        "fap": "B4Z42",
+        "effectif_part": 31.74,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "F1605": {
+    "code_rome": "F1605",
+    "intitule": "Monteur / Monteuse de réseaux électriques",
+    "effectif_milliers": 77.2,
+    "faps": [
+      {
+        "fap": "B3Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 9
+      },
+      {
+        "fap": "B4Z43",
+        "effectif_part": 63.99,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "F1606": {
+    "code_rome": "F1606",
+    "intitule": "Peintre en bâtiment",
+    "effectif_milliers": 66.8,
+    "faps": [
+      {
+        "fap": "B3Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 9
+      },
+      {
+        "fap": "B4Z44",
+        "effectif_part": 53.5,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "F1607": {
+    "code_rome": "F1607",
+    "intitule": "Menuisier / Menuisière aluminium",
+    "effectif_milliers": 45.0,
+    "faps": [
+      {
+        "fap": "B3Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 9
+      },
+      {
+        "fap": "B4Z42",
+        "effectif_part": 31.74,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "F1608": {
+    "code_rome": "F1608",
+    "intitule": "Carreleur / Carreleuse",
+    "effectif_milliers": 73.4,
+    "faps": [
+      {
+        "fap": "B0Z21",
+        "effectif_part": 10.89,
+        "nb_rome_partage": 8
+      },
+      {
+        "fap": "B2Z40",
+        "effectif_part": 62.53,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "F1609": {
+    "code_rome": "F1609",
+    "intitule": "Solier / Solière",
+    "effectif_milliers": 66.8,
+    "faps": [
+      {
+        "fap": "B3Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 9
+      },
+      {
+        "fap": "B4Z44",
+        "effectif_part": 53.5,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "F1610": {
+    "code_rome": "F1610",
+    "intitule": "Installateur mainteneur / Installatrice mainteneuse en systèmes solaires, thermiques et photovoltaïques",
+    "effectif_milliers": 55.4,
+    "faps": [
+      {
+        "fap": "B0Z21",
+        "effectif_part": 10.89,
+        "nb_rome_partage": 8
+      },
+      {
+        "fap": "B2Z44",
+        "effectif_part": 44.47,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "F1611": {
+    "code_rome": "F1611",
+    "intitule": "Façadier / Façadière itéiste",
+    "effectif_milliers": 73.4,
+    "faps": [
+      {
+        "fap": "B0Z21",
+        "effectif_part": 10.89,
+        "nb_rome_partage": 8
+      },
+      {
+        "fap": "B2Z40",
+        "effectif_part": 62.53,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "F1612": {
+    "code_rome": "F1612",
+    "intitule": "Tailleur / Tailleuse de pierre",
+    "effectif_milliers": 16.7,
+    "faps": [
+      {
+        "fap": "B2Z41",
+        "effectif_part": 16.71,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "F1613": {
+    "code_rome": "F1613",
+    "intitule": "Etancheur / Etancheuse",
+    "effectif_milliers": 73.4,
+    "faps": [
+      {
+        "fap": "B0Z21",
+        "effectif_part": 10.89,
+        "nb_rome_partage": 8
+      },
+      {
+        "fap": "B2Z40",
+        "effectif_part": 62.53,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "F1701": {
+    "code_rome": "F1701",
+    "intitule": "Coffreur / Coffreuse",
+    "effectif_milliers": 28.5,
+    "faps": [
+      {
+        "fap": "B0Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "B1Z40",
+        "effectif_part": 15.25,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "F1702": {
+    "code_rome": "F1702",
+    "intitule": "Ouvrier / Ouvrière en voiries",
+    "effectif_milliers": 28.5,
+    "faps": [
+      {
+        "fap": "B0Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "B1Z40",
+        "effectif_part": 15.25,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "F1703": {
+    "code_rome": "F1703",
+    "intitule": "Maçon / Maçonne",
+    "effectif_milliers": 73.4,
+    "faps": [
+      {
+        "fap": "B0Z21",
+        "effectif_part": 10.89,
+        "nb_rome_partage": 8
+      },
+      {
+        "fap": "B2Z40",
+        "effectif_part": 62.53,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "F1704": {
+    "code_rome": "F1704",
+    "intitule": "Man½uvre bâtiment",
+    "effectif_milliers": 13.3,
+    "faps": [
+      {
+        "fap": "B0Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "F1705": {
+    "code_rome": "F1705",
+    "intitule": "Poseur / Poseuse de canalisations",
+    "effectif_milliers": 28.5,
+    "faps": [
+      {
+        "fap": "B0Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "B1Z40",
+        "effectif_part": 15.25,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "F1706": {
+    "code_rome": "F1706",
+    "intitule": "Armaturier / Armaturière de l'industrie du béton",
+    "effectif_milliers": 13.8,
+    "faps": [
+      {
+        "fap": "E0Z22",
+        "effectif_part": 5.8,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "E1Z43",
+        "effectif_part": 7.96,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "G1101": {
+    "code_rome": "G1101",
+    "intitule": "Agent / Agente d'accueil touristique",
+    "effectif_milliers": 7.2,
+    "faps": [
+      {
+        "fap": "J5Z62",
+        "effectif_part": 7.22,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "G1102": {
+    "code_rome": "G1102",
+    "intitule": "Chargé / Chargée de promotion touristique",
+    "effectif_milliers": 6.7,
+    "faps": [
+      {
+        "fap": "J5Z80",
+        "effectif_part": 6.71,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "G1201": {
+    "code_rome": "G1201",
+    "intitule": "Guide-accompagnateur / Guide-accompagnatrice",
+    "effectif_milliers": 15.3,
+    "faps": [
+      {
+        "fap": "J5Z60",
+        "effectif_part": 15.32,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "G1202": {
+    "code_rome": "G1202",
+    "intitule": "Animateur / Animatrice d'atelier artistique ou ludique",
+    "effectif_milliers": 62.8,
+    "faps": [
+      {
+        "fap": "V5Z81",
+        "effectif_part": 62.82,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "G1203": {
+    "code_rome": "G1203",
+    "intitule": "Animateur / Animatrice jeunesse",
+    "effectif_milliers": 62.8,
+    "faps": [
+      {
+        "fap": "V5Z81",
+        "effectif_part": 62.82,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "G1204": {
+    "code_rome": "G1204",
+    "intitule": "Educateur sportif / Educatrice sportive",
+    "effectif_milliers": 55.1,
+    "faps": [
+      {
+        "fap": "V5Z82",
+        "effectif_part": 55.1,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "G1205": {
+    "code_rome": "G1205",
+    "intitule": "Opérateur / Opératrice d'attraction",
+    "effectif_milliers": 33.1,
+    "faps": [
+      {
+        "fap": "T6Z61",
+        "effectif_part": 33.1,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "G1206": {
+    "code_rome": "G1206",
+    "intitule": "Croupier / Croupière",
+    "effectif_milliers": 33.1,
+    "faps": [
+      {
+        "fap": "T6Z61",
+        "effectif_part": 33.1,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "G1301": {
+    "code_rome": "G1301",
+    "intitule": "Concepteur / Conceptrice de produits touristiques",
+    "effectif_milliers": 6.7,
+    "faps": [
+      {
+        "fap": "J5Z80",
+        "effectif_part": 6.71,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "G1302": {
+    "code_rome": "G1302",
+    "intitule": "Yield manager",
+    "effectif_milliers": 16.4,
+    "faps": [
+      {
+        "fap": "J6Z92",
+        "effectif_part": 16.41,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "G1303": {
+    "code_rome": "G1303",
+    "intitule": "Conseiller / Conseillère en voyages",
+    "effectif_milliers": 13.9,
+    "faps": [
+      {
+        "fap": "J5Z62",
+        "effectif_part": 7.22,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "J5Z80",
+        "effectif_part": 6.71,
+        "nb_rome_partage": 11
+      }
+    ]
+  },
+  "G1401": {
+    "code_rome": "G1401",
+    "intitule": "Adjoint / Adjointe de direction en hôtellerie-restauration",
+    "effectif_milliers": 13.4,
+    "faps": [
+      {
+        "fap": "S3Z90",
+        "effectif_part": 13.36,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "G1402": {
+    "code_rome": "G1402",
+    "intitule": "Directeur / Directrice d'établissement en hôtellerie-restauration",
+    "effectif_milliers": 13.4,
+    "faps": [
+      {
+        "fap": "S3Z90",
+        "effectif_part": 13.36,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "G1403": {
+    "code_rome": "G1403",
+    "intitule": "Directeur / Directrice de structure touristique",
+    "effectif_milliers": 13.4,
+    "faps": [
+      {
+        "fap": "S3Z90",
+        "effectif_part": 13.36,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "G1404": {
+    "code_rome": "G1404",
+    "intitule": "Responsable d'établissement de restauration collective",
+    "effectif_milliers": 13.4,
+    "faps": [
+      {
+        "fap": "S3Z90",
+        "effectif_part": 13.36,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "G1501": {
+    "code_rome": "G1501",
+    "intitule": "Employé / Employée d'étage",
+    "effectif_milliers": 23.3,
+    "faps": [
+      {
+        "fap": "S2Z60",
+        "effectif_part": 23.29,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "G1502": {
+    "code_rome": "G1502",
+    "intitule": "Employé / Employée d'hôtel",
+    "effectif_milliers": 23.3,
+    "faps": [
+      {
+        "fap": "S2Z60",
+        "effectif_part": 23.29,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "G1503": {
+    "code_rome": "G1503",
+    "intitule": "Gouvernant / Gouvernante d'hôtel",
+    "effectif_milliers": 10.6,
+    "faps": [
+      {
+        "fap": "S2Z81",
+        "effectif_part": 10.56,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "G1601": {
+    "code_rome": "G1601",
+    "intitule": "Chef / Cheffe de cuisine",
+    "effectif_milliers": 34.8,
+    "faps": [
+      {
+        "fap": "S1Z80",
+        "effectif_part": 34.85,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "G1602": {
+    "code_rome": "G1602",
+    "intitule": "Commis / Commise de cuisine",
+    "effectif_milliers": 222.9,
+    "faps": [
+      {
+        "fap": "S1Z40",
+        "effectif_part": 222.92,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "G1603": {
+    "code_rome": "G1603",
+    "intitule": "Equipier polyvalent / Equipière polyvalente de restauration rapide",
+    "effectif_milliers": 38.2,
+    "faps": [
+      {
+        "fap": "S1Z20",
+        "effectif_part": 38.22,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "G1604": {
+    "code_rome": "G1604",
+    "intitule": "Pizzaïolo / Pizzaïola",
+    "effectif_milliers": 38.2,
+    "faps": [
+      {
+        "fap": "S1Z20",
+        "effectif_part": 38.22,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "G1605": {
+    "code_rome": "G1605",
+    "intitule": "Plongeur officier / Plongeuse officière de cuisine",
+    "effectif_milliers": 38.2,
+    "faps": [
+      {
+        "fap": "S1Z20",
+        "effectif_part": 38.22,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "G1701": {
+    "code_rome": "G1701",
+    "intitule": "Concierge d'hôtel",
+    "effectif_milliers": 10.6,
+    "faps": [
+      {
+        "fap": "S2Z81",
+        "effectif_part": 10.56,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "G1702": {
+    "code_rome": "G1702",
+    "intitule": "Bagagiste en établissement hôtelier",
+    "effectif_milliers": 23.3,
+    "faps": [
+      {
+        "fap": "S2Z60",
+        "effectif_part": 23.29,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "G1703": {
+    "code_rome": "G1703",
+    "intitule": "Réceptionniste",
+    "effectif_milliers": 23.3,
+    "faps": [
+      {
+        "fap": "S2Z60",
+        "effectif_part": 23.29,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "G1801": {
+    "code_rome": "G1801",
+    "intitule": "Barman / Barmaid",
+    "effectif_milliers": 124.7,
+    "faps": [
+      {
+        "fap": "S2Z61",
+        "effectif_part": 124.71,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "G1802": {
+    "code_rome": "G1802",
+    "intitule": "Maître / Maîtresse d'hôtel",
+    "effectif_milliers": 25.4,
+    "faps": [
+      {
+        "fap": "S2Z80",
+        "effectif_part": 25.44,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "G1803": {
+    "code_rome": "G1803",
+    "intitule": "Serveur / Serveuse en restauration",
+    "effectif_milliers": 124.7,
+    "faps": [
+      {
+        "fap": "S2Z61",
+        "effectif_part": 124.71,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "G1804": {
+    "code_rome": "G1804",
+    "intitule": "Sommelier / Sommelière",
+    "effectif_milliers": 25.4,
+    "faps": [
+      {
+        "fap": "S2Z80",
+        "effectif_part": 25.44,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "H1101": {
+    "code_rome": "H1101",
+    "intitule": "Ingénieur / Ingénieure support technique",
+    "effectif_milliers": 24.1,
+    "faps": [
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      },
+      {
+        "fap": "H0Z91",
+        "effectif_part": 11.59,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "H1102": {
+    "code_rome": "H1102",
+    "intitule": "Ingénieur / Ingénieure d'affaires en industrie",
+    "effectif_milliers": 58.6,
+    "faps": [
+      {
+        "fap": "R4Z91",
+        "effectif_part": 58.61,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H1201": {
+    "code_rome": "H1201",
+    "intitule": "Technicien / Technicienne coloriste en industrie",
+    "effectif_milliers": 24.9,
+    "faps": [
+      {
+        "fap": "E1Z46",
+        "effectif_part": 24.91,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "H1202": {
+    "code_rome": "H1202",
+    "intitule": "Dessinateur / Dessinatrice en électricité-électronique",
+    "effectif_milliers": 8.8,
+    "faps": [
+      {
+        "fap": "C2Z71",
+        "effectif_part": 8.82,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "H1203": {
+    "code_rome": "H1203",
+    "intitule": "Dessinateur-projeteur / Dessinatrice-projeteuse en mécanique",
+    "effectif_milliers": 35.7,
+    "faps": [
+      {
+        "fap": "D6Z71",
+        "effectif_part": 35.72,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "H1204": {
+    "code_rome": "H1204",
+    "intitule": "Designer",
+    "effectif_milliers": 19.2,
+    "faps": [
+      {
+        "fap": "U1Z82",
+        "effectif_part": 19.24,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "H1205": {
+    "code_rome": "H1205",
+    "intitule": "Modéliste industriel / Modéliste industrielle",
+    "effectif_milliers": 3.4,
+    "faps": [
+      {
+        "fap": "F5Z70",
+        "effectif_part": 3.43,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "H1206": {
+    "code_rome": "H1206",
+    "intitule": "Ingénieur / Ingénieure R&D en industrie",
+    "effectif_milliers": 100.3,
+    "faps": [
+      {
+        "fap": "N0Z90",
+        "effectif_part": 100.34,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H1207": {
+    "code_rome": "H1207",
+    "intitule": "Rédacteur / Rédactrice technique",
+    "effectif_milliers": 35.0,
+    "faps": [
+      {
+        "fap": "C2Z70",
+        "effectif_part": 34.97,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H1208": {
+    "code_rome": "H1208",
+    "intitule": "Automaticien / Automaticienne en bureau d'études",
+    "effectif_milliers": 12.5,
+    "faps": [
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "H1209": {
+    "code_rome": "H1209",
+    "intitule": "Technicien / Technicienne en électricité et électronique études et développement",
+    "effectif_milliers": 35.0,
+    "faps": [
+      {
+        "fap": "C2Z70",
+        "effectif_part": 34.97,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H1210": {
+    "code_rome": "H1210",
+    "intitule": "Technicien / Technicienne R&D",
+    "effectif_milliers": 28.2,
+    "faps": [
+      {
+        "fap": "E2Z70",
+        "effectif_part": 28.2,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "H1301": {
+    "code_rome": "H1301",
+    "intitule": "Inspecteur / Inspectrice de conformité",
+    "effectif_milliers": 109.3,
+    "faps": [
+      {
+        "fap": "G1Z71",
+        "effectif_part": 64.21,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "H0Z90",
+        "effectif_part": 45.04,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H1302": {
+    "code_rome": "H1302",
+    "intitule": "Ingénieur / Ingénieure Hygiène, Sécurité et Environnement en industrie (HSE)",
+    "effectif_milliers": 11.6,
+    "faps": [
+      {
+        "fap": "H0Z91",
+        "effectif_part": 11.59,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "H1303": {
+    "code_rome": "H1303",
+    "intitule": "Technicien / Technicienne en Hygiène, Sécurité, Environnement industriel (HSE)",
+    "effectif_milliers": 12.5,
+    "faps": [
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "H1401": {
+    "code_rome": "H1401",
+    "intitule": "Responsable ordonnancement-lancement-planification en industrie",
+    "effectif_milliers": 27.4,
+    "faps": [
+      {
+        "fap": "H0Z92",
+        "effectif_part": 27.37,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "H1402": {
+    "code_rome": "H1402",
+    "intitule": "Ingénieur / Ingénieure méthodes et process",
+    "effectif_milliers": 27.4,
+    "faps": [
+      {
+        "fap": "H0Z92",
+        "effectif_part": 27.37,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "H1403": {
+    "code_rome": "H1403",
+    "intitule": "Gestionnaire de flux de production",
+    "effectif_milliers": 6.8,
+    "faps": [
+      {
+        "fap": "J4Z80",
+        "effectif_part": 6.81,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "H1404": {
+    "code_rome": "H1404",
+    "intitule": "Technicien / Technicienne méthodes",
+    "effectif_milliers": 28.2,
+    "faps": [
+      {
+        "fap": "E2Z70",
+        "effectif_part": 28.2,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "H1501": {
+    "code_rome": "H1501",
+    "intitule": "Responsable de laboratoire d'analyse industrielle",
+    "effectif_milliers": 27.4,
+    "faps": [
+      {
+        "fap": "H0Z92",
+        "effectif_part": 27.37,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "H1502": {
+    "code_rome": "H1502",
+    "intitule": "Responsable qualité en industrie",
+    "effectif_milliers": 27.4,
+    "faps": [
+      {
+        "fap": "H0Z92",
+        "effectif_part": 27.37,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "H1503": {
+    "code_rome": "H1503",
+    "intitule": "Technicien / Technicienne de laboratoire d'analyse industrielle",
+    "effectif_milliers": 53.1,
+    "faps": [
+      {
+        "fap": "E1Z46",
+        "effectif_part": 24.91,
+        "nb_rome_partage": 2
+      },
+      {
+        "fap": "E2Z70",
+        "effectif_part": 28.2,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "H1504": {
+    "code_rome": "H1504",
+    "intitule": "Contrôleur / Contrôleuse technique en électricité-électronique",
+    "effectif_milliers": 43.0,
+    "faps": [
+      {
+        "fap": "C1Z40",
+        "effectif_part": 8.03,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "C2Z70",
+        "effectif_part": 34.97,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H1505": {
+    "code_rome": "H1505",
+    "intitule": "Nez",
+    "effectif_milliers": 73.2,
+    "faps": [
+      {
+        "fap": "E2Z70",
+        "effectif_part": 28.2,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "H0Z90",
+        "effectif_part": 45.04,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H1506": {
+    "code_rome": "H1506",
+    "intitule": "Contrôleur / Contrôleuse technique en métallurgie",
+    "effectif_milliers": 71.1,
+    "faps": [
+      {
+        "fap": "D4Z40",
+        "effectif_part": 34.46,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "D6Z70",
+        "effectif_part": 36.66,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "H2101": {
+    "code_rome": "H2101",
+    "intitule": "Ouvrier / Ouvrière d'abattoir",
+    "effectif_milliers": 70.2,
+    "faps": [
+      {
+        "fap": "E0Z21",
+        "effectif_part": 24.48,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "S0Z40",
+        "effectif_part": 45.74,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "H2102": {
+    "code_rome": "H2102",
+    "intitule": "Conducteur / Conductrice de ligne en industrie alimentaire",
+    "effectif_milliers": 51.9,
+    "faps": [
+      {
+        "fap": "E0Z21",
+        "effectif_part": 24.48,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "E1Z42",
+        "effectif_part": 27.37,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2201": {
+    "code_rome": "H2201",
+    "intitule": "Assembleur / Assembleuse d'ouvrages en bois",
+    "effectif_milliers": 23.7,
+    "faps": [
+      {
+        "fap": "F2Z20",
+        "effectif_part": 4.42,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "F3Z41",
+        "effectif_part": 19.28,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2202": {
+    "code_rome": "H2202",
+    "intitule": "Conducteur / Conductrice de machines à bois",
+    "effectif_milliers": 23.7,
+    "faps": [
+      {
+        "fap": "F2Z20",
+        "effectif_part": 4.42,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "F3Z41",
+        "effectif_part": 19.28,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2203": {
+    "code_rome": "H2203",
+    "intitule": "Machiniste en fabrications de panneaux de bois",
+    "effectif_milliers": 3.0,
+    "faps": [
+      {
+        "fap": "E0Z23",
+        "effectif_part": 0.97,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "E1Z44",
+        "effectif_part": 2.02,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2204": {
+    "code_rome": "H2204",
+    "intitule": "Contremaître / Contremaîtresse en menuiserie",
+    "effectif_milliers": 3.4,
+    "faps": [
+      {
+        "fap": "F5Z70",
+        "effectif_part": 3.43,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "H2205": {
+    "code_rome": "H2205",
+    "intitule": "Ouvrier / Ouvrière de scierie",
+    "effectif_milliers": 23.7,
+    "faps": [
+      {
+        "fap": "F2Z20",
+        "effectif_part": 4.42,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "F3Z41",
+        "effectif_part": 19.28,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2206": {
+    "code_rome": "H2206",
+    "intitule": "Menuisier / Menuisière",
+    "effectif_milliers": 45.0,
+    "faps": [
+      {
+        "fap": "B3Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 9
+      },
+      {
+        "fap": "B4Z42",
+        "effectif_part": 31.74,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2207": {
+    "code_rome": "H2207",
+    "intitule": "Ebéniste",
+    "effectif_milliers": 11.4,
+    "faps": [
+      {
+        "fap": "F2Z20",
+        "effectif_part": 4.42,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "F3Z40",
+        "effectif_part": 6.98,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2208": {
+    "code_rome": "H2208",
+    "intitule": "Façonnier / Façonnière d'ouvrages décoratifs en bois et matériaux associés",
+    "effectif_milliers": 11.4,
+    "faps": [
+      {
+        "fap": "F2Z20",
+        "effectif_part": 4.42,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "F3Z40",
+        "effectif_part": 6.98,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2209": {
+    "code_rome": "H2209",
+    "intitule": "Dessinateur / Dessinatrice de structures en bois",
+    "effectif_milliers": 3.4,
+    "faps": [
+      {
+        "fap": "F5Z70",
+        "effectif_part": 3.43,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "H2301": {
+    "code_rome": "H2301",
+    "intitule": "Conducteur / Conductrice de ligne en industrie chimique",
+    "effectif_milliers": 44.1,
+    "faps": [
+      {
+        "fap": "E0Z20",
+        "effectif_part": 22.76,
+        "nb_rome_partage": 2
+      },
+      {
+        "fap": "E1Z41",
+        "effectif_part": 21.32,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2401": {
+    "code_rome": "H2401",
+    "intitule": "Opérateur / Opératrice de fabrication industrie des cuirs, peaux et matériaux associés",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2402": {
+    "code_rome": "H2402",
+    "intitule": "Couturier industriel / Couturière industrielle de l'habillement",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2403": {
+    "code_rome": "H2403",
+    "intitule": "Conducteur / Conductrice de machines de fabrication de produits textiles",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2404": {
+    "code_rome": "H2404",
+    "intitule": "Conducteur / Conductrice de machine de production et transformation des fils",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2405": {
+    "code_rome": "H2405",
+    "intitule": "Conducteur / Conductrice de ligne de production de textiles non-tissés",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2406": {
+    "code_rome": "H2406",
+    "intitule": "Conducteur / Conductrice de machines de traitement textile",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2407": {
+    "code_rome": "H2407",
+    "intitule": "Opérateur / Opératrice sur machine de transformation et de finition des cuirs et peaux",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2408": {
+    "code_rome": "H2408",
+    "intitule": "Imprimeur / Imprimeuse textile",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2409": {
+    "code_rome": "H2409",
+    "intitule": "Coupeur / Coupeuse en industrie textile et matériaux souples",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2410": {
+    "code_rome": "H2410",
+    "intitule": "Opérateur / Opératrice de finition en industrie du textile",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2411": {
+    "code_rome": "H2411",
+    "intitule": "Monteur / Monteuse prototypiste cuir et matériaux souples",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2412": {
+    "code_rome": "H2412",
+    "intitule": "Patronnier / Patronnière",
+    "effectif_milliers": 4.9,
+    "faps": [
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      },
+      {
+        "fap": "F5Z70",
+        "effectif_part": 3.43,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "H2413": {
+    "code_rome": "H2413",
+    "intitule": "Opérateur / Opératrice de préparation en industrie textile",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2414": {
+    "code_rome": "H2414",
+    "intitule": "Opérateur / Opératrice de préparation ou de finition sur articles de cuirs, peaux ou matériaux associés",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2415": {
+    "code_rome": "H2415",
+    "intitule": "Contrôleur / Contrôleuse en industrie textile",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "H2501": {
+    "code_rome": "H2501",
+    "intitule": "Chef / Cheffe d'atelier production électricité-électronique",
+    "effectif_milliers": 10.2,
+    "faps": [
+      {
+        "fap": "C2Z80",
+        "effectif_part": 10.18,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "H2502": {
+    "code_rome": "H2502",
+    "intitule": "Responsable d'unité de production industrielle",
+    "effectif_milliers": 45.0,
+    "faps": [
+      {
+        "fap": "H0Z90",
+        "effectif_part": 45.04,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2503": {
+    "code_rome": "H2503",
+    "intitule": "Responsable d'îlot de production",
+    "effectif_milliers": 42.6,
+    "faps": [
+      {
+        "fap": "D6Z80",
+        "effectif_part": 42.63,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "H2504": {
+    "code_rome": "H2504",
+    "intitule": "Chef / Cheffe d'équipe en industrie",
+    "effectif_milliers": 79.9,
+    "faps": [
+      {
+        "fap": "E2Z80",
+        "effectif_part": 79.85,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "H2505": {
+    "code_rome": "H2505",
+    "intitule": "Chef / Cheffe d'équipe et d'atelier textile",
+    "effectif_milliers": 3.4,
+    "faps": [
+      {
+        "fap": "F5Z70",
+        "effectif_part": 3.43,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "H2601": {
+    "code_rome": "H2601",
+    "intitule": "Bobinier / Bobinière en électricité",
+    "effectif_milliers": 13.7,
+    "faps": [
+      {
+        "fap": "C0Z20",
+        "effectif_part": 5.72,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "C1Z40",
+        "effectif_part": 8.03,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "H2602": {
+    "code_rome": "H2602",
+    "intitule": "Câbleur / Câbleuse d'armoires",
+    "effectif_milliers": 13.7,
+    "faps": [
+      {
+        "fap": "C0Z20",
+        "effectif_part": 5.72,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "C1Z40",
+        "effectif_part": 8.03,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "H2603": {
+    "code_rome": "H2603",
+    "intitule": "Opérateur / Opératrice sur machines automatisées en production électrique",
+    "effectif_milliers": 13.7,
+    "faps": [
+      {
+        "fap": "C0Z20",
+        "effectif_part": 5.72,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "C1Z40",
+        "effectif_part": 8.03,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "H2604": {
+    "code_rome": "H2604",
+    "intitule": "Assembleur / Assembleuse en produits électriques et électroniques",
+    "effectif_milliers": 13.7,
+    "faps": [
+      {
+        "fap": "C0Z20",
+        "effectif_part": 5.72,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "C1Z40",
+        "effectif_part": 8.03,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "H2605": {
+    "code_rome": "H2605",
+    "intitule": "Monteur-câbleur / Monteuse-câbleuse en électronique",
+    "effectif_milliers": 13.7,
+    "faps": [
+      {
+        "fap": "C0Z20",
+        "effectif_part": 5.72,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "C1Z40",
+        "effectif_part": 8.03,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "H2701": {
+    "code_rome": "H2701",
+    "intitule": "Technicien / Technicienne énergie",
+    "effectif_milliers": 11.4,
+    "faps": [
+      {
+        "fap": "E1Z40",
+        "effectif_part": 11.42,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2801": {
+    "code_rome": "H2801",
+    "intitule": "Agent / Agente de fabrication du verre",
+    "effectif_milliers": 13.8,
+    "faps": [
+      {
+        "fap": "E0Z22",
+        "effectif_part": 5.8,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "E1Z43",
+        "effectif_part": 7.96,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "H2802": {
+    "code_rome": "H2802",
+    "intitule": "Opérateur / Opératrice de fabrication en matériaux de construction",
+    "effectif_milliers": 8.0,
+    "faps": [
+      {
+        "fap": "E1Z43",
+        "effectif_part": 7.96,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "H2803": {
+    "code_rome": "H2803",
+    "intitule": "Opérateur / Opératrice en Industrie Céramique",
+    "effectif_milliers": 13.8,
+    "faps": [
+      {
+        "fap": "E0Z22",
+        "effectif_part": 5.8,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "E1Z43",
+        "effectif_part": 7.96,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "H2804": {
+    "code_rome": "H2804",
+    "intitule": "Pilote de centrale de béton",
+    "effectif_milliers": 11.4,
+    "faps": [
+      {
+        "fap": "E1Z40",
+        "effectif_part": 11.42,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2805": {
+    "code_rome": "H2805",
+    "intitule": "Technicien / Technicienne de l'industrie du verre",
+    "effectif_milliers": 11.4,
+    "faps": [
+      {
+        "fap": "E1Z40",
+        "effectif_part": 11.42,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2901": {
+    "code_rome": "H2901",
+    "intitule": "Ajusteur-monteur / Ajusteuse-monteuse",
+    "effectif_milliers": 48.0,
+    "faps": [
+      {
+        "fap": "D3Z20",
+        "effectif_part": 13.51,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "D4Z40",
+        "effectif_part": 34.46,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2902": {
+    "code_rome": "H2902",
+    "intitule": "Chaudronnier / Chaudronnière",
+    "effectif_milliers": 37.0,
+    "faps": [
+      {
+        "fap": "D0Z20",
+        "effectif_part": 6.16,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "D2Z40",
+        "effectif_part": 30.83,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2903": {
+    "code_rome": "H2903",
+    "intitule": "Tourneur-fraiseur / Tourneuse-fraiseuse",
+    "effectif_milliers": 19.7,
+    "faps": [
+      {
+        "fap": "D0Z20",
+        "effectif_part": 6.16,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "D1Z41",
+        "effectif_part": 13.56,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "H2904": {
+    "code_rome": "H2904",
+    "intitule": "Forgeron industriel / Forgeronne industrielle",
+    "effectif_milliers": 37.0,
+    "faps": [
+      {
+        "fap": "D0Z20",
+        "effectif_part": 6.16,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "D2Z40",
+        "effectif_part": 30.83,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2905": {
+    "code_rome": "H2905",
+    "intitule": "Cisailleur / Cisailleuse en métallurgie",
+    "effectif_milliers": 19.7,
+    "faps": [
+      {
+        "fap": "D0Z20",
+        "effectif_part": 6.16,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "D1Z41",
+        "effectif_part": 13.56,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "H2906": {
+    "code_rome": "H2906",
+    "intitule": "Opérateur / Opératrice en fabrication mécanique",
+    "effectif_milliers": 19.7,
+    "faps": [
+      {
+        "fap": "D0Z20",
+        "effectif_part": 6.16,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "D1Z41",
+        "effectif_part": 13.56,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "H2907": {
+    "code_rome": "H2907",
+    "intitule": "Fondeur / Fondeuse en métallurgie",
+    "effectif_milliers": 13.8,
+    "faps": [
+      {
+        "fap": "E0Z22",
+        "effectif_part": 5.8,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "E1Z43",
+        "effectif_part": 7.96,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "H2908": {
+    "code_rome": "H2908",
+    "intitule": "Modeleur / Modeleuse",
+    "effectif_milliers": 50.2,
+    "faps": [
+      {
+        "fap": "D1Z41",
+        "effectif_part": 13.56,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "D6Z70",
+        "effectif_part": 36.66,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "H2909": {
+    "code_rome": "H2909",
+    "intitule": "Assembleur monteur / Assembleuse monteuse",
+    "effectif_milliers": 48.0,
+    "faps": [
+      {
+        "fap": "D3Z20",
+        "effectif_part": 13.51,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "D4Z40",
+        "effectif_part": 34.46,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H2910": {
+    "code_rome": "H2910",
+    "intitule": "Mouleur noyauteur / Mouleuse noyauteuse",
+    "effectif_milliers": 50.2,
+    "faps": [
+      {
+        "fap": "D1Z41",
+        "effectif_part": 13.56,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "D6Z70",
+        "effectif_part": 36.66,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "H2911": {
+    "code_rome": "H2911",
+    "intitule": "Métallier / Métallière",
+    "effectif_milliers": 44.3,
+    "faps": [
+      {
+        "fap": "D2Z40",
+        "effectif_part": 30.83,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "D3Z20",
+        "effectif_part": 13.51,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "H2912": {
+    "code_rome": "H2912",
+    "intitule": "Régleur / Régleuse d'équipements industriels",
+    "effectif_milliers": 102.2,
+    "faps": [
+      {
+        "fap": "D1Z40",
+        "effectif_part": 22.87,
+        "nb_rome_partage": 1
+      },
+      {
+        "fap": "D6Z70",
+        "effectif_part": 36.66,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "D6Z80",
+        "effectif_part": 42.63,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "H2913": {
+    "code_rome": "H2913",
+    "intitule": "Soudeur / Soudeuse",
+    "effectif_milliers": 56.0,
+    "faps": [
+      {
+        "fap": "D2Z42",
+        "effectif_part": 42.5,
+        "nb_rome_partage": 1
+      },
+      {
+        "fap": "D3Z20",
+        "effectif_part": 13.51,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "H2914": {
+    "code_rome": "H2914",
+    "intitule": "Tuyauteur / Tuyauteuse",
+    "effectif_milliers": 17.2,
+    "faps": [
+      {
+        "fap": "D0Z20",
+        "effectif_part": 6.16,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "D2Z41",
+        "effectif_part": 11.06,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "H3101": {
+    "code_rome": "H3101",
+    "intitule": "Conducteur / Conductrice de machines à papier ou carton",
+    "effectif_milliers": 3.0,
+    "faps": [
+      {
+        "fap": "E0Z23",
+        "effectif_part": 0.97,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "E1Z44",
+        "effectif_part": 2.02,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H3102": {
+    "code_rome": "H3102",
+    "intitule": "Conducteur / Conductrice d'installation de pâte à papier",
+    "effectif_milliers": 3.0,
+    "faps": [
+      {
+        "fap": "E0Z23",
+        "effectif_part": 0.97,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "E1Z44",
+        "effectif_part": 2.02,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H3201": {
+    "code_rome": "H3201",
+    "intitule": "Plasturgiste",
+    "effectif_milliers": 44.1,
+    "faps": [
+      {
+        "fap": "E0Z20",
+        "effectif_part": 22.76,
+        "nb_rome_partage": 2
+      },
+      {
+        "fap": "E1Z41",
+        "effectif_part": 21.32,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H3202": {
+    "code_rome": "H3202",
+    "intitule": "Monteur régleur / Monteuse régleuse en plasturgie",
+    "effectif_milliers": 49.5,
+    "faps": [
+      {
+        "fap": "E1Z41",
+        "effectif_part": 21.32,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "E2Z70",
+        "effectif_part": 28.2,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "H3203": {
+    "code_rome": "H3203",
+    "intitule": "Mouleur-stratifieur / Mouleuse-stratifieuse",
+    "effectif_milliers": 19.7,
+    "faps": [
+      {
+        "fap": "D0Z20",
+        "effectif_part": 6.16,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "D1Z41",
+        "effectif_part": 13.56,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "H3301": {
+    "code_rome": "H3301",
+    "intitule": "Conducteur / Conductrice de ligne de conditionnement",
+    "effectif_milliers": 12.8,
+    "faps": [
+      {
+        "fap": "E0Z24",
+        "effectif_part": 7.07,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "E1Z47",
+        "effectif_part": 5.78,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "H3302": {
+    "code_rome": "H3302",
+    "intitule": "Agent / Agente de conditionnement",
+    "effectif_milliers": 7.1,
+    "faps": [
+      {
+        "fap": "E0Z24",
+        "effectif_part": 7.07,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "H3303": {
+    "code_rome": "H3303",
+    "intitule": "Cuisinier / Cuisinière en industrie chimique",
+    "effectif_milliers": 12.8,
+    "faps": [
+      {
+        "fap": "E0Z24",
+        "effectif_part": 7.07,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "E1Z47",
+        "effectif_part": 5.78,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "H3401": {
+    "code_rome": "H3401",
+    "intitule": "Opérateur / Opératrice de traitement d'abrasion de surface",
+    "effectif_milliers": 18.2,
+    "faps": [
+      {
+        "fap": "D3Z20",
+        "effectif_part": 13.51,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "D4Z41",
+        "effectif_part": 4.64,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "H3402": {
+    "code_rome": "H3402",
+    "intitule": "Agent / Agente de traitement de surface",
+    "effectif_milliers": 18.2,
+    "faps": [
+      {
+        "fap": "D3Z20",
+        "effectif_part": 13.51,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "D4Z41",
+        "effectif_part": 4.64,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "H3403": {
+    "code_rome": "H3403",
+    "intitule": "Opérateur / Opératrice de traitement thermique",
+    "effectif_milliers": 18.2,
+    "faps": [
+      {
+        "fap": "D3Z20",
+        "effectif_part": 13.51,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "D4Z41",
+        "effectif_part": 4.64,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "H3404": {
+    "code_rome": "H3404",
+    "intitule": "Peintre industriel / Peintre industrielle",
+    "effectif_milliers": 18.2,
+    "faps": [
+      {
+        "fap": "D3Z20",
+        "effectif_part": 13.51,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "D4Z41",
+        "effectif_part": 4.64,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "I1101": {
+    "code_rome": "I1101",
+    "intitule": "Directeur / Directrice de la gestion technique des bâtiments",
+    "effectif_milliers": 14.1,
+    "faps": [
+      {
+        "fap": "B7Z91",
+        "effectif_part": 14.14,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "I1102": {
+    "code_rome": "I1102",
+    "intitule": "Ingénieur / Ingénieure de maintenance industrielle",
+    "effectif_milliers": 11.6,
+    "faps": [
+      {
+        "fap": "H0Z91",
+        "effectif_part": 11.59,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "I1103": {
+    "code_rome": "I1103",
+    "intitule": "Chef / Cheffe d'atelier après-vente des véhicules (auto, moto, VTR)",
+    "effectif_milliers": 64.2,
+    "faps": [
+      {
+        "fap": "G1Z71",
+        "effectif_part": 64.21,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "I1201": {
+    "code_rome": "I1201",
+    "intitule": "Agent / Agente technique d'affichage",
+    "effectif_milliers": 8.5,
+    "faps": [
+      {
+        "fap": "T4Z62",
+        "effectif_part": 8.52,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "I1202": {
+    "code_rome": "I1202",
+    "intitule": "Agent / Agente d'exploitation de la voirie",
+    "effectif_milliers": 8.5,
+    "faps": [
+      {
+        "fap": "T4Z62",
+        "effectif_part": 8.52,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "I1203": {
+    "code_rome": "I1203",
+    "intitule": "Agent / Agente d'entretien du bâtiment",
+    "effectif_milliers": 88.6,
+    "faps": [
+      {
+        "fap": "G0A43",
+        "effectif_part": 67.23,
+        "nb_rome_partage": 1
+      },
+      {
+        "fap": "G1Z80",
+        "effectif_part": 21.41,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "I1301": {
+    "code_rome": "I1301",
+    "intitule": "Ascensoriste",
+    "effectif_milliers": 12.5,
+    "faps": [
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1302": {
+    "code_rome": "I1302",
+    "intitule": "Technicien / Technicienne de maintenance d'installations automatisées",
+    "effectif_milliers": 12.5,
+    "faps": [
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1303": {
+    "code_rome": "I1303",
+    "intitule": "Technicien / Technicienne de maintenance de distributeurs automatiques",
+    "effectif_milliers": 16.7,
+    "faps": [
+      {
+        "fap": "G0A41",
+        "effectif_part": 16.74,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "I1304": {
+    "code_rome": "I1304",
+    "intitule": "Technicien / Technicienne de maintenance industrielle",
+    "effectif_milliers": 12.5,
+    "faps": [
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1305": {
+    "code_rome": "I1305",
+    "intitule": "Technicien / Technicienne installation et maintenance électronique",
+    "effectif_milliers": 12.5,
+    "faps": [
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1306": {
+    "code_rome": "I1306",
+    "intitule": "Frigoriste",
+    "effectif_milliers": 12.5,
+    "faps": [
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1307": {
+    "code_rome": "I1307",
+    "intitule": "Antenniste",
+    "effectif_milliers": 12.5,
+    "faps": [
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1308": {
+    "code_rome": "I1308",
+    "intitule": "Chauffagiste",
+    "effectif_milliers": 12.5,
+    "faps": [
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1309": {
+    "code_rome": "I1309",
+    "intitule": "Electricien / Electricienne de maintenance",
+    "effectif_milliers": 29.3,
+    "faps": [
+      {
+        "fap": "G0A41",
+        "effectif_part": 16.74,
+        "nb_rome_partage": 2
+      },
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1310": {
+    "code_rome": "I1310",
+    "intitule": "Mécanicien / Mécanicienne de maintenance industrielle",
+    "effectif_milliers": 30.6,
+    "faps": [
+      {
+        "fap": "G0A40",
+        "effectif_part": 18.05,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1401": {
+    "code_rome": "I1401",
+    "intitule": "Technicien / Technicienne de maintenance en informatique",
+    "effectif_milliers": 54.9,
+    "faps": [
+      {
+        "fap": "M1Z81",
+        "effectif_part": 32.07,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "M2Z91",
+        "effectif_part": 22.88,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "I1402": {
+    "code_rome": "I1402",
+    "intitule": "Technicien / Technicienne de maintenance en appareils électroménagers",
+    "effectif_milliers": 13.0,
+    "faps": [
+      {
+        "fap": "G0A42",
+        "effectif_part": 13.04,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "I1501": {
+    "code_rome": "I1501",
+    "intitule": "Cordiste",
+    "effectif_milliers": 226.2,
+    "faps": [
+      {
+        "fap": "T4Z60",
+        "effectif_part": 226.15,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "I1502": {
+    "code_rome": "I1502",
+    "intitule": "Scaphandrier / Scaphandrière",
+    "effectif_milliers": 28.5,
+    "faps": [
+      {
+        "fap": "B0Z20",
+        "effectif_part": 13.25,
+        "nb_rome_partage": 7
+      },
+      {
+        "fap": "B1Z40",
+        "effectif_part": 15.25,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "I1503": {
+    "code_rome": "I1503",
+    "intitule": "Technicien / Technicienne en risques technologiques",
+    "effectif_milliers": 21.1,
+    "faps": [
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      },
+      {
+        "fap": "T4Z62",
+        "effectif_part": 8.52,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "I1601": {
+    "code_rome": "I1601",
+    "intitule": "Préparateur / Préparatrice de bateau",
+    "effectif_milliers": 30.6,
+    "faps": [
+      {
+        "fap": "G0A40",
+        "effectif_part": 18.05,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1602": {
+    "code_rome": "I1602",
+    "intitule": "Mécanicien / Mécanicienne avion",
+    "effectif_milliers": 30.6,
+    "faps": [
+      {
+        "fap": "G0A40",
+        "effectif_part": 18.05,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1603": {
+    "code_rome": "I1603",
+    "intitule": "Mécanicien-réparateur / Mécanicienne-réparatrice en matériels agricoles",
+    "effectif_milliers": 72.4,
+    "faps": [
+      {
+        "fap": "D3Z20",
+        "effectif_part": 13.51,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "G0B41",
+        "effectif_part": 46.34,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1604": {
+    "code_rome": "I1604",
+    "intitule": "Mécanicien / Mécanicienne automobile",
+    "effectif_milliers": 72.4,
+    "faps": [
+      {
+        "fap": "D3Z20",
+        "effectif_part": 13.51,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "G0B41",
+        "effectif_part": 46.34,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1605": {
+    "code_rome": "I1605",
+    "intitule": "Mécanicien / Mécanicienne en mécanique marine ou navale",
+    "effectif_milliers": 30.6,
+    "faps": [
+      {
+        "fap": "G0A40",
+        "effectif_part": 18.05,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "I1606": {
+    "code_rome": "I1606",
+    "intitule": "Carrossier-peintre / Carrossière-peintre",
+    "effectif_milliers": 54.2,
+    "faps": [
+      {
+        "fap": "D3Z20",
+        "effectif_part": 13.51,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "G0B40",
+        "effectif_part": 40.69,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "I1607": {
+    "code_rome": "I1607",
+    "intitule": "Mécanicien / Mécanicienne motocycles",
+    "effectif_milliers": 72.4,
+    "faps": [
+      {
+        "fap": "D3Z20",
+        "effectif_part": 13.51,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "G0B41",
+        "effectif_part": 46.34,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      }
+    ]
+  },
+  "J1101": {
+    "code_rome": "J1101",
+    "intitule": "Médecin du travail et de prévention",
+    "effectif_milliers": 86.7,
+    "faps": [
+      {
+        "fap": "V2Z90",
+        "effectif_part": 86.74,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "J1102": {
+    "code_rome": "J1102",
+    "intitule": "Médecin généraliste",
+    "effectif_milliers": 86.7,
+    "faps": [
+      {
+        "fap": "V2Z90",
+        "effectif_part": 86.74,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "J1103": {
+    "code_rome": "J1103",
+    "intitule": "Dentiste",
+    "effectif_milliers": 39.1,
+    "faps": [
+      {
+        "fap": "V2Z91",
+        "effectif_part": 39.09,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "J1104": {
+    "code_rome": "J1104",
+    "intitule": "Homme sage-femme / Sage-femme",
+    "effectif_milliers": 24.8,
+    "faps": [
+      {
+        "fap": "V1Z81",
+        "effectif_part": 24.82,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "J1201": {
+    "code_rome": "J1201",
+    "intitule": "Biologiste médical / Biologiste médicale",
+    "effectif_milliers": 35.5,
+    "faps": [
+      {
+        "fap": "V2Z93",
+        "effectif_part": 35.49,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "J1202": {
+    "code_rome": "J1202",
+    "intitule": "Pharmacien / Pharmacienne",
+    "effectif_milliers": 35.5,
+    "faps": [
+      {
+        "fap": "V2Z93",
+        "effectif_part": 35.49,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "J1301": {
+    "code_rome": "J1301",
+    "intitule": "Agent / Agente de service hospitalier (ASH)",
+    "effectif_milliers": 315.2,
+    "faps": [
+      {
+        "fap": "T4Z61",
+        "effectif_part": 315.24,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "J1302": {
+    "code_rome": "J1302",
+    "intitule": "Technicien / Technicienne de laboratoires d'analyses médicales",
+    "effectif_milliers": 50.7,
+    "faps": [
+      {
+        "fap": "V3Z70",
+        "effectif_part": 50.7,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "J1303": {
+    "code_rome": "J1303",
+    "intitule": "Assistant / Assistante médico-technique",
+    "effectif_milliers": 145.4,
+    "faps": [
+      {
+        "fap": "V0Z60",
+        "effectif_part": 145.39,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "J1304": {
+    "code_rome": "J1304",
+    "intitule": "Auxiliaire de puériculture",
+    "effectif_milliers": 145.4,
+    "faps": [
+      {
+        "fap": "V0Z60",
+        "effectif_part": 145.39,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "J1305": {
+    "code_rome": "J1305",
+    "intitule": "Ambulancier / Ambulancière",
+    "effectif_milliers": 64.6,
+    "faps": [
+      {
+        "fap": "J3Z40",
+        "effectif_part": 64.63,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "J1306": {
+    "code_rome": "J1306",
+    "intitule": "Manipulateur / Manipulatrice d'électroradiologie médicale",
+    "effectif_milliers": 50.7,
+    "faps": [
+      {
+        "fap": "V3Z70",
+        "effectif_part": 50.7,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "J1307": {
+    "code_rome": "J1307",
+    "intitule": "Préparateur / Préparatrice en pharmacie",
+    "effectif_milliers": 50.7,
+    "faps": [
+      {
+        "fap": "V3Z70",
+        "effectif_part": 50.7,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "J1401": {
+    "code_rome": "J1401",
+    "intitule": "Audioprothésiste",
+    "effectif_milliers": 14.0,
+    "faps": [
+      {
+        "fap": "V3Z71",
+        "effectif_part": 14.0,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "J1402": {
+    "code_rome": "J1402",
+    "intitule": "Diététicien / Diététicienne",
+    "effectif_milliers": 19.5,
+    "faps": [
+      {
+        "fap": "V3Z80",
+        "effectif_part": 19.46,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "J1403": {
+    "code_rome": "J1403",
+    "intitule": "Ergothérapeute",
+    "effectif_milliers": 19.5,
+    "faps": [
+      {
+        "fap": "V3Z80",
+        "effectif_part": 19.46,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "J1404": {
+    "code_rome": "J1404",
+    "intitule": "Kinésithérapeute",
+    "effectif_milliers": 19.5,
+    "faps": [
+      {
+        "fap": "V3Z80",
+        "effectif_part": 19.46,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "J1405": {
+    "code_rome": "J1405",
+    "intitule": "Opticien / Opticienne",
+    "effectif_milliers": 14.0,
+    "faps": [
+      {
+        "fap": "V3Z71",
+        "effectif_part": 14.0,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "J1406": {
+    "code_rome": "J1406",
+    "intitule": "Orthophoniste",
+    "effectif_milliers": 19.5,
+    "faps": [
+      {
+        "fap": "V3Z80",
+        "effectif_part": 19.46,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "J1407": {
+    "code_rome": "J1407",
+    "intitule": "Orthoptiste",
+    "effectif_milliers": 19.5,
+    "faps": [
+      {
+        "fap": "V3Z80",
+        "effectif_part": 19.46,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "J1408": {
+    "code_rome": "J1408",
+    "intitule": "Ostéopathe",
+    "effectif_milliers": 19.5,
+    "faps": [
+      {
+        "fap": "V3Z80",
+        "effectif_part": 19.46,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "J1409": {
+    "code_rome": "J1409",
+    "intitule": "Pédicure-podologue",
+    "effectif_milliers": 19.5,
+    "faps": [
+      {
+        "fap": "V3Z80",
+        "effectif_part": 19.46,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "J1410": {
+    "code_rome": "J1410",
+    "intitule": "Prothésiste dentaire",
+    "effectif_milliers": 14.0,
+    "faps": [
+      {
+        "fap": "V3Z71",
+        "effectif_part": 14.0,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "J1411": {
+    "code_rome": "J1411",
+    "intitule": "Orthoprothésiste",
+    "effectif_milliers": 14.0,
+    "faps": [
+      {
+        "fap": "V3Z71",
+        "effectif_part": 14.0,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "J1412": {
+    "code_rome": "J1412",
+    "intitule": "Psychomotricien / Psychomotricienne",
+    "effectif_milliers": 19.5,
+    "faps": [
+      {
+        "fap": "V3Z80",
+        "effectif_part": 19.46,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "J1501": {
+    "code_rome": "J1501",
+    "intitule": "Aide-soignant / Aide-soignante",
+    "effectif_milliers": 145.4,
+    "faps": [
+      {
+        "fap": "V0Z60",
+        "effectif_part": 145.39,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "J1502": {
+    "code_rome": "J1502",
+    "intitule": "Cadre de santé d'unité de soins ou de service paramédical",
+    "effectif_milliers": 103.1,
+    "faps": [
+      {
+        "fap": "V1Z80",
+        "effectif_part": 103.12,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "J1503": {
+    "code_rome": "J1503",
+    "intitule": "Infirmier / Infirmière anesthésiste (IADE)",
+    "effectif_milliers": 103.1,
+    "faps": [
+      {
+        "fap": "V1Z80",
+        "effectif_part": 103.12,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "J1504": {
+    "code_rome": "J1504",
+    "intitule": "Infirmier / Infirmière de bloc opératoire (IBODE)",
+    "effectif_milliers": 103.1,
+    "faps": [
+      {
+        "fap": "V1Z80",
+        "effectif_part": 103.12,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "J1505": {
+    "code_rome": "J1505",
+    "intitule": "Infirmier / Infirmière de prévention",
+    "effectif_milliers": 103.1,
+    "faps": [
+      {
+        "fap": "V1Z80",
+        "effectif_part": 103.12,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "J1506": {
+    "code_rome": "J1506",
+    "intitule": "Infirmier / Infirmière en soins généraux (IDE)",
+    "effectif_milliers": 103.1,
+    "faps": [
+      {
+        "fap": "V1Z80",
+        "effectif_part": 103.12,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "J1507": {
+    "code_rome": "J1507",
+    "intitule": "Puériculteur / Puéricultrice",
+    "effectif_milliers": 103.1,
+    "faps": [
+      {
+        "fap": "V1Z80",
+        "effectif_part": 103.12,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "K1101": {
+    "code_rome": "K1101",
+    "intitule": "Médiateur familial / Médiatrice familiale",
+    "effectif_milliers": 23.7,
+    "faps": [
+      {
+        "fap": "V4Z85",
+        "effectif_part": 23.67,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "K1102": {
+    "code_rome": "K1102",
+    "intitule": "Mandataire judiciaire à la protection des majeurs (MJPM)",
+    "effectif_milliers": 23.7,
+    "faps": [
+      {
+        "fap": "V4Z85",
+        "effectif_part": 23.67,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "K1103": {
+    "code_rome": "K1103",
+    "intitule": "Conseiller / Conseillère en développement personnel",
+    "effectif_milliers": 33.1,
+    "faps": [
+      {
+        "fap": "T6Z61",
+        "effectif_part": 33.1,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "K1104": {
+    "code_rome": "K1104",
+    "intitule": "Psychologue",
+    "effectif_milliers": 67.4,
+    "faps": [
+      {
+        "fap": "V3Z90",
+        "effectif_part": 67.38,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "K1201": {
+    "code_rome": "K1201",
+    "intitule": "Assistant social / Assistante sociale",
+    "effectif_milliers": 23.7,
+    "faps": [
+      {
+        "fap": "V4Z85",
+        "effectif_part": 23.67,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "K1202": {
+    "code_rome": "K1202",
+    "intitule": "Educateur / Educatrice de jeunes enfants",
+    "effectif_milliers": 64.3,
+    "faps": [
+      {
+        "fap": "V4Z83",
+        "effectif_part": 64.25,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "K1203": {
+    "code_rome": "K1203",
+    "intitule": "Educateur technique spécialisé / Educatrice technique spécialisée",
+    "effectif_milliers": 64.3,
+    "faps": [
+      {
+        "fap": "V4Z83",
+        "effectif_part": 64.25,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "K1204": {
+    "code_rome": "K1204",
+    "intitule": "Médiateur social / Médiatrice sociale",
+    "effectif_milliers": 64.3,
+    "faps": [
+      {
+        "fap": "V4Z83",
+        "effectif_part": 64.25,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "K1205": {
+    "code_rome": "K1205",
+    "intitule": "Agent / Agente d'accueil social",
+    "effectif_milliers": 23.7,
+    "faps": [
+      {
+        "fap": "V4Z85",
+        "effectif_part": 23.67,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "K1206": {
+    "code_rome": "K1206",
+    "intitule": "Animateur coordinateur socioculturel / Animatrice coordinatrice socioculturelle",
+    "effectif_milliers": 62.8,
+    "faps": [
+      {
+        "fap": "V5Z81",
+        "effectif_part": 62.82,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "K1207": {
+    "code_rome": "K1207",
+    "intitule": "Educateur spécialisé / Educatrice spécialisée",
+    "effectif_milliers": 64.3,
+    "faps": [
+      {
+        "fap": "V4Z83",
+        "effectif_part": 64.25,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "K1301": {
+    "code_rome": "K1301",
+    "intitule": "Educateur / Educatrice en locomotion",
+    "effectif_milliers": 145.4,
+    "faps": [
+      {
+        "fap": "V0Z60",
+        "effectif_part": 145.39,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "K1302": {
+    "code_rome": "K1302",
+    "intitule": "Assistant / Assistante de vie dépendance",
+    "effectif_milliers": 278.8,
+    "faps": [
+      {
+        "fap": "T2A60",
+        "effectif_part": 278.81,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K1303": {
+    "code_rome": "K1303",
+    "intitule": "Garde d'enfant",
+    "effectif_milliers": 421.8,
+    "faps": [
+      {
+        "fap": "T2B60",
+        "effectif_part": 421.81,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "K1304": {
+    "code_rome": "K1304",
+    "intitule": "Employé familial / Employée familiale",
+    "effectif_milliers": 167.0,
+    "faps": [
+      {
+        "fap": "T1Z60",
+        "effectif_part": 167.04,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "K1305": {
+    "code_rome": "K1305",
+    "intitule": "Technicien / Technicienne d'Intervention Sociale et Familiale (TISF)",
+    "effectif_milliers": 278.8,
+    "faps": [
+      {
+        "fap": "T2A60",
+        "effectif_part": 278.81,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K1401": {
+    "code_rome": "K1401",
+    "intitule": "Cadre Dirigeant / Dirigeante d'administration centrale",
+    "effectif_milliers": 41.7,
+    "faps": [
+      {
+        "fap": "P2Z90",
+        "effectif_part": 41.68,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "K1402": {
+    "code_rome": "K1402",
+    "intitule": "Médecin conseil",
+    "effectif_milliers": 86.7,
+    "faps": [
+      {
+        "fap": "V2Z90",
+        "effectif_part": 86.74,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "K1403": {
+    "code_rome": "K1403",
+    "intitule": "Directeur / Directrice de structure de santé, sociale ou pénitentiaire",
+    "effectif_milliers": 41.7,
+    "faps": [
+      {
+        "fap": "P2Z90",
+        "effectif_part": 41.68,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "K1404": {
+    "code_rome": "K1404",
+    "intitule": "Chargé / Chargée de mission développement territorial",
+    "effectif_milliers": 41.7,
+    "faps": [
+      {
+        "fap": "P2Z90",
+        "effectif_part": 41.68,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "K1405": {
+    "code_rome": "K1405",
+    "intitule": "Préfet / Préfète",
+    "effectif_milliers": 41.7,
+    "faps": [
+      {
+        "fap": "P2Z90",
+        "effectif_part": 41.68,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "K1501": {
+    "code_rome": "K1501",
+    "intitule": "Agent / Agente d'administration principal(e) des douanes",
+    "effectif_milliers": 23.8,
+    "faps": [
+      {
+        "fap": "P0Z60",
+        "effectif_part": 23.8,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "K1502": {
+    "code_rome": "K1502",
+    "intitule": "Inspecteur / Inspectrice du travail",
+    "effectif_milliers": 379.1,
+    "faps": [
+      {
+        "fap": "P1Z81",
+        "effectif_part": 337.44,
+        "nb_rome_partage": 1
+      },
+      {
+        "fap": "P2Z90",
+        "effectif_part": 41.68,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "K1503": {
+    "code_rome": "K1503",
+    "intitule": "Contrôleur / Contrôleuse des impôts",
+    "effectif_milliers": 56.6,
+    "faps": [
+      {
+        "fap": "P1Z80",
+        "effectif_part": 14.96,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "P2Z90",
+        "effectif_part": 41.68,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "K1504": {
+    "code_rome": "K1504",
+    "intitule": "Percepteur / Perceptrice des impôts et du Trésor Public",
+    "effectif_milliers": 56.6,
+    "faps": [
+      {
+        "fap": "P1Z80",
+        "effectif_part": 14.96,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "P2Z90",
+        "effectif_part": 41.68,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "K1505": {
+    "code_rome": "K1505",
+    "intitule": "Inspecteur / Inspectrice des douanes",
+    "effectif_milliers": 56.6,
+    "faps": [
+      {
+        "fap": "P1Z80",
+        "effectif_part": 14.96,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "P2Z90",
+        "effectif_part": 41.68,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "K1601": {
+    "code_rome": "K1601",
+    "intitule": "Documentaliste",
+    "effectif_milliers": 7.7,
+    "faps": [
+      {
+        "fap": "U0Z91",
+        "effectif_part": 7.72,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "K1602": {
+    "code_rome": "K1602",
+    "intitule": "Conservateur / Conservatrice du patrimoine",
+    "effectif_milliers": 41.7,
+    "faps": [
+      {
+        "fap": "P2Z90",
+        "effectif_part": 41.68,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "K1701": {
+    "code_rome": "K1701",
+    "intitule": "Combattant / Combattante en milieu terrestre",
+    "effectif_milliers": 90.6,
+    "faps": [
+      {
+        "fap": "P4Z60",
+        "effectif_part": 90.64,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "K1702": {
+    "code_rome": "K1702",
+    "intitule": "Responsable de sécurité civile et de secours",
+    "effectif_milliers": 18.0,
+    "faps": [
+      {
+        "fap": "P4Z80",
+        "effectif_part": 17.99,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "K1703": {
+    "code_rome": "K1703",
+    "intitule": "Responsable Opérationnel / Opérationnelle de la défense",
+    "effectif_milliers": 18.0,
+    "faps": [
+      {
+        "fap": "P4Z80",
+        "effectif_part": 17.99,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "K1704": {
+    "code_rome": "K1704",
+    "intitule": "Officier / Officière de police",
+    "effectif_milliers": 18.0,
+    "faps": [
+      {
+        "fap": "P4Z80",
+        "effectif_part": 17.99,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "K1705": {
+    "code_rome": "K1705",
+    "intitule": "Secouriste",
+    "effectif_milliers": 90.6,
+    "faps": [
+      {
+        "fap": "P4Z60",
+        "effectif_part": 90.64,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "K1706": {
+    "code_rome": "K1706",
+    "intitule": "Agent / Agente de la force publique",
+    "effectif_milliers": 90.6,
+    "faps": [
+      {
+        "fap": "P4Z60",
+        "effectif_part": 90.64,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "K1707": {
+    "code_rome": "K1707",
+    "intitule": "Policier municipal / Policière municipale",
+    "effectif_milliers": 25.4,
+    "faps": [
+      {
+        "fap": "P4Z61",
+        "effectif_part": 25.43,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "K1801": {
+    "code_rome": "K1801",
+    "intitule": "Conseiller / Conseillère en insertion professionnelle",
+    "effectif_milliers": 3.9,
+    "faps": [
+      {
+        "fap": "V4Z80",
+        "effectif_part": 3.9,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K1802": {
+    "code_rome": "K1802",
+    "intitule": "Chargé / Chargée de développement économique et local",
+    "effectif_milliers": 41.7,
+    "faps": [
+      {
+        "fap": "P2Z90",
+        "effectif_part": 41.68,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "K1901": {
+    "code_rome": "K1901",
+    "intitule": "Notaire",
+    "effectif_milliers": 46.5,
+    "faps": [
+      {
+        "fap": "P3Z90",
+        "effectif_part": 46.52,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K1902": {
+    "code_rome": "K1902",
+    "intitule": "Clerc de notaire",
+    "effectif_milliers": 46.5,
+    "faps": [
+      {
+        "fap": "P3Z90",
+        "effectif_part": 46.52,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K1903": {
+    "code_rome": "K1903",
+    "intitule": "Juriste",
+    "effectif_milliers": 36.8,
+    "faps": [
+      {
+        "fap": "L5Z91",
+        "effectif_part": 36.76,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "K1904": {
+    "code_rome": "K1904",
+    "intitule": "Juge",
+    "effectif_milliers": 9.3,
+    "faps": [
+      {
+        "fap": "P3Z91",
+        "effectif_part": 9.31,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "K2101": {
+    "code_rome": "K2101",
+    "intitule": "Conseiller consultant / Conseillère consultante en formation",
+    "effectif_milliers": 26.7,
+    "faps": [
+      {
+        "fap": "L5Z92",
+        "effectif_part": 26.66,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "K2102": {
+    "code_rome": "K2102",
+    "intitule": "Coordinateur / Coordinatrice pédagogique",
+    "effectif_milliers": 26.7,
+    "faps": [
+      {
+        "fap": "L5Z92",
+        "effectif_part": 26.66,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "K2103": {
+    "code_rome": "K2103",
+    "intitule": "Chef / Cheffe d'établissement d'enseignement",
+    "effectif_milliers": 41.8,
+    "faps": [
+      {
+        "fap": "W0Z91",
+        "effectif_part": 41.79,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "K2104": {
+    "code_rome": "K2104",
+    "intitule": "Surveillant / Surveillante en milieu scolaire",
+    "effectif_milliers": 111.6,
+    "faps": [
+      {
+        "fap": "V5Z84",
+        "effectif_part": 111.65,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "K2105": {
+    "code_rome": "K2105",
+    "intitule": "Professeur / Professeure de musique",
+    "effectif_milliers": 13.3,
+    "faps": [
+      {
+        "fap": "U1Z91",
+        "effectif_part": 13.26,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "K2106": {
+    "code_rome": "K2106",
+    "intitule": "Professeur / Professeure des écoles",
+    "effectif_milliers": 395.6,
+    "faps": [
+      {
+        "fap": "W0Z80",
+        "effectif_part": 395.57,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "K2107": {
+    "code_rome": "K2107",
+    "intitule": "Professeur / Professeure de collège et de lycée",
+    "effectif_milliers": 250.4,
+    "faps": [
+      {
+        "fap": "W0Z90",
+        "effectif_part": 250.36,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K2108": {
+    "code_rome": "K2108",
+    "intitule": "Professeur / Professeure des universités",
+    "effectif_milliers": 124.2,
+    "faps": [
+      {
+        "fap": "W0Z92",
+        "effectif_part": 124.16,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "K2109": {
+    "code_rome": "K2109",
+    "intitule": "Professeur / Professeure d'enseignement technologique",
+    "effectif_milliers": 250.4,
+    "faps": [
+      {
+        "fap": "W0Z90",
+        "effectif_part": 250.36,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K2110": {
+    "code_rome": "K2110",
+    "intitule": "Enseignant / Enseignante de la conduite et de la sécurité routière",
+    "effectif_milliers": 79.2,
+    "faps": [
+      {
+        "fap": "W1Z80",
+        "effectif_part": 79.21,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K2111": {
+    "code_rome": "K2111",
+    "intitule": "Formateur / Formatrice",
+    "effectif_milliers": 79.2,
+    "faps": [
+      {
+        "fap": "W1Z80",
+        "effectif_part": 79.21,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K2112": {
+    "code_rome": "K2112",
+    "intitule": "Conseiller / Conseillère d'orientation",
+    "effectif_milliers": 3.9,
+    "faps": [
+      {
+        "fap": "V4Z80",
+        "effectif_part": 3.9,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K2201": {
+    "code_rome": "K2201",
+    "intitule": "Blanchisseur industriel / Blanchisseuse industrielle",
+    "effectif_milliers": 2.4,
+    "faps": [
+      {
+        "fap": "F0Z20",
+        "effectif_part": 0.87,
+        "nb_rome_partage": 20
+      },
+      {
+        "fap": "F1Z40",
+        "effectif_part": 1.5,
+        "nb_rome_partage": 16
+      }
+    ]
+  },
+  "K2202": {
+    "code_rome": "K2202",
+    "intitule": "Laveur / Laveuse de vitres",
+    "effectif_milliers": 226.2,
+    "faps": [
+      {
+        "fap": "T4Z60",
+        "effectif_part": 226.15,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "K2203": {
+    "code_rome": "K2203",
+    "intitule": "Responsable de site nettoyage de locaux",
+    "effectif_milliers": 226.2,
+    "faps": [
+      {
+        "fap": "T4Z60",
+        "effectif_part": 226.15,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "K2204": {
+    "code_rome": "K2204",
+    "intitule": "Agent / Agente de nettoyage industriel",
+    "effectif_milliers": 226.2,
+    "faps": [
+      {
+        "fap": "T4Z60",
+        "effectif_part": 226.15,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "K2301": {
+    "code_rome": "K2301",
+    "intitule": "Agent / Agente d'exploitation des réseaux d'assainissement",
+    "effectif_milliers": 21.1,
+    "faps": [
+      {
+        "fap": "G1Z70",
+        "effectif_part": 12.54,
+        "nb_rome_partage": 22
+      },
+      {
+        "fap": "T4Z62",
+        "effectif_part": 8.52,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "K2302": {
+    "code_rome": "K2302",
+    "intitule": "Responsable de collecte de déchets",
+    "effectif_milliers": 11.6,
+    "faps": [
+      {
+        "fap": "H0Z91",
+        "effectif_part": 11.59,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "K2303": {
+    "code_rome": "K2303",
+    "intitule": "Ripeur / Ripeuse",
+    "effectif_milliers": 8.5,
+    "faps": [
+      {
+        "fap": "T4Z62",
+        "effectif_part": 8.52,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "K2304": {
+    "code_rome": "K2304",
+    "intitule": "Agent / Agente de tri des déchets",
+    "effectif_milliers": 8.5,
+    "faps": [
+      {
+        "fap": "T4Z62",
+        "effectif_part": 8.52,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "K2305": {
+    "code_rome": "K2305",
+    "intitule": "Agent / Agente de désinsectisation",
+    "effectif_milliers": 8.5,
+    "faps": [
+      {
+        "fap": "T4Z62",
+        "effectif_part": 8.52,
+        "nb_rome_partage": 7
+      }
+    ]
+  },
+  "K2306": {
+    "code_rome": "K2306",
+    "intitule": "Responsable de site éco-industriel",
+    "effectif_milliers": 75.8,
+    "faps": [
+      {
+        "fap": "G1Z71",
+        "effectif_part": 64.21,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "H0Z91",
+        "effectif_part": 11.59,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "K2401": {
+    "code_rome": "K2401",
+    "intitule": "Chercheur / Chercheuse en sciences humaines et sociales",
+    "effectif_milliers": 45.6,
+    "faps": [
+      {
+        "fap": "N0Z91",
+        "effectif_part": 45.55,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K2402": {
+    "code_rome": "K2402",
+    "intitule": "Ingénieur / Ingénieure de recherche scientifique",
+    "effectif_milliers": 45.6,
+    "faps": [
+      {
+        "fap": "N0Z91",
+        "effectif_part": 45.55,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K2501": {
+    "code_rome": "K2501",
+    "intitule": "Gardien / Gardienne d'immeuble",
+    "effectif_milliers": 47.2,
+    "faps": [
+      {
+        "fap": "T3Z60",
+        "effectif_part": 47.23,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "K2502": {
+    "code_rome": "K2502",
+    "intitule": "Responsable sécurité de site",
+    "effectif_milliers": 84.9,
+    "faps": [
+      {
+        "fap": "T3Z61",
+        "effectif_part": 84.95,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K2503": {
+    "code_rome": "K2503",
+    "intitule": "Agent / Agente de prévention et de sécurité",
+    "effectif_milliers": 84.9,
+    "faps": [
+      {
+        "fap": "T3Z61",
+        "effectif_part": 84.95,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "K2601": {
+    "code_rome": "K2601",
+    "intitule": "Porteur / Porteuse funéraire",
+    "effectif_milliers": 33.1,
+    "faps": [
+      {
+        "fap": "T6Z61",
+        "effectif_part": 33.1,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "K2602": {
+    "code_rome": "K2602",
+    "intitule": "Conseiller / Conseillère funéraire",
+    "effectif_milliers": 33.1,
+    "faps": [
+      {
+        "fap": "T6Z61",
+        "effectif_part": 33.1,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "K2603": {
+    "code_rome": "K2603",
+    "intitule": "Thanatopracteur / Thanatopractrice",
+    "effectif_milliers": 33.1,
+    "faps": [
+      {
+        "fap": "T6Z61",
+        "effectif_part": 33.1,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "L1101": {
+    "code_rome": "L1101",
+    "intitule": "DJ",
+    "effectif_milliers": 13.3,
+    "faps": [
+      {
+        "fap": "U1Z91",
+        "effectif_part": 13.26,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "L1102": {
+    "code_rome": "L1102",
+    "intitule": "Mannequin",
+    "effectif_milliers": 13.3,
+    "faps": [
+      {
+        "fap": "U1Z91",
+        "effectif_part": 13.26,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "L1103": {
+    "code_rome": "L1103",
+    "intitule": "Animateur / Animatrice d'antenne",
+    "effectif_milliers": 13.3,
+    "faps": [
+      {
+        "fap": "U1Z91",
+        "effectif_part": 13.26,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "L1201": {
+    "code_rome": "L1201",
+    "intitule": "Danseur / Danseuse",
+    "effectif_milliers": 13.3,
+    "faps": [
+      {
+        "fap": "U1Z91",
+        "effectif_part": 13.26,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "L1202": {
+    "code_rome": "L1202",
+    "intitule": "Musicien / Musicienne",
+    "effectif_milliers": 13.3,
+    "faps": [
+      {
+        "fap": "U1Z91",
+        "effectif_part": 13.26,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "L1203": {
+    "code_rome": "L1203",
+    "intitule": "Comédien / Comédienne",
+    "effectif_milliers": 13.3,
+    "faps": [
+      {
+        "fap": "U1Z91",
+        "effectif_part": 13.26,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "L1204": {
+    "code_rome": "L1204",
+    "intitule": "Artiste de cirque",
+    "effectif_milliers": 13.3,
+    "faps": [
+      {
+        "fap": "U1Z91",
+        "effectif_part": 13.26,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "L1301": {
+    "code_rome": "L1301",
+    "intitule": "Metteur / Metteuse en scène",
+    "effectif_milliers": 13.3,
+    "faps": [
+      {
+        "fap": "U1Z91",
+        "effectif_part": 13.26,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "L1302": {
+    "code_rome": "L1302",
+    "intitule": "Producteur / Productrice de film",
+    "effectif_milliers": 9.9,
+    "faps": [
+      {
+        "fap": "U1Z80",
+        "effectif_part": 9.93,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "L1303": {
+    "code_rome": "L1303",
+    "intitule": "Agent / Agente de talent",
+    "effectif_milliers": 10.8,
+    "faps": [
+      {
+        "fap": "U0Z90",
+        "effectif_part": 10.82,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "L1304": {
+    "code_rome": "L1304",
+    "intitule": "Premier assistant réalisateur / Première assistante réalisatrice",
+    "effectif_milliers": 9.9,
+    "faps": [
+      {
+        "fap": "U1Z80",
+        "effectif_part": 9.93,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "L1401": {
+    "code_rome": "L1401",
+    "intitule": "Sportif professionnel / Sportive professionnelle",
+    "effectif_milliers": 55.1,
+    "faps": [
+      {
+        "fap": "V5Z82",
+        "effectif_part": 55.1,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "L1501": {
+    "code_rome": "L1501",
+    "intitule": "Maquilleur / Maquilleuse spectacle",
+    "effectif_milliers": 9.9,
+    "faps": [
+      {
+        "fap": "U1Z80",
+        "effectif_part": 9.93,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "L1502": {
+    "code_rome": "L1502",
+    "intitule": "Costumier / Costumière",
+    "effectif_milliers": 9.9,
+    "faps": [
+      {
+        "fap": "U1Z80",
+        "effectif_part": 9.93,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "L1503": {
+    "code_rome": "L1503",
+    "intitule": "Accessoiriste",
+    "effectif_milliers": 9.9,
+    "faps": [
+      {
+        "fap": "U1Z80",
+        "effectif_part": 9.93,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "L1504": {
+    "code_rome": "L1504",
+    "intitule": "Eclairagiste",
+    "effectif_milliers": 9.9,
+    "faps": [
+      {
+        "fap": "U1Z80",
+        "effectif_part": 9.93,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "L1505": {
+    "code_rome": "L1505",
+    "intitule": "Opérateur / Opératrice de prise de vues",
+    "effectif_milliers": 9.9,
+    "faps": [
+      {
+        "fap": "U1Z80",
+        "effectif_part": 9.93,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "L1506": {
+    "code_rome": "L1506",
+    "intitule": "Machiniste spectacle",
+    "effectif_milliers": 9.9,
+    "faps": [
+      {
+        "fap": "U1Z80",
+        "effectif_part": 9.93,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "L1507": {
+    "code_rome": "L1507",
+    "intitule": "Monteur / Monteuse vidéo",
+    "effectif_milliers": 9.9,
+    "faps": [
+      {
+        "fap": "U1Z80",
+        "effectif_part": 9.93,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "L1508": {
+    "code_rome": "L1508",
+    "intitule": "Régisseur / Régisseuse du son",
+    "effectif_milliers": 9.9,
+    "faps": [
+      {
+        "fap": "U1Z80",
+        "effectif_part": 9.93,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "L1509": {
+    "code_rome": "L1509",
+    "intitule": "Régisseur / Régisseuse de production",
+    "effectif_milliers": 9.9,
+    "faps": [
+      {
+        "fap": "U1Z80",
+        "effectif_part": 9.93,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "M1101": {
+    "code_rome": "M1101",
+    "intitule": "Acheteur / Acheteuse",
+    "effectif_milliers": 80.3,
+    "faps": [
+      {
+        "fap": "R3Z82",
+        "effectif_part": 50.87,
+        "nb_rome_partage": 2
+      },
+      {
+        "fap": "R4Z90",
+        "effectif_part": 29.45,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "M1102": {
+    "code_rome": "M1102",
+    "intitule": "Responsable des achats",
+    "effectif_milliers": 80.3,
+    "faps": [
+      {
+        "fap": "R3Z82",
+        "effectif_part": 50.87,
+        "nb_rome_partage": 2
+      },
+      {
+        "fap": "R4Z90",
+        "effectif_part": 29.45,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "M1201": {
+    "code_rome": "M1201",
+    "intitule": "Analyste financier / Analyste financière",
+    "effectif_milliers": 60.2,
+    "faps": [
+      {
+        "fap": "L5Z90",
+        "effectif_part": 60.19,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "M1202": {
+    "code_rome": "M1202",
+    "intitule": "Auditeur comptable et financier / Auditrice comptable et financière",
+    "effectif_milliers": 60.2,
+    "faps": [
+      {
+        "fap": "L5Z90",
+        "effectif_part": 60.19,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "M1203": {
+    "code_rome": "M1203",
+    "intitule": "Comptable",
+    "effectif_milliers": 497.9,
+    "faps": [
+      {
+        "fap": "L1Z60",
+        "effectif_part": 284.14,
+        "nb_rome_partage": 1
+      },
+      {
+        "fap": "L4Z81",
+        "effectif_part": 153.56,
+        "nb_rome_partage": 1
+      },
+      {
+        "fap": "L5Z90",
+        "effectif_part": 60.19,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "M1204": {
+    "code_rome": "M1204",
+    "intitule": "Contrôleur / Contrôleuse de gestion",
+    "effectif_milliers": 60.2,
+    "faps": [
+      {
+        "fap": "L5Z90",
+        "effectif_part": 60.19,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "M1205": {
+    "code_rome": "M1205",
+    "intitule": "Directeur / Directrice des services administratifs et financiers",
+    "effectif_milliers": 60.2,
+    "faps": [
+      {
+        "fap": "L5Z90",
+        "effectif_part": 60.19,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "M1206": {
+    "code_rome": "M1206",
+    "intitule": "Responsable comptabilité",
+    "effectif_milliers": 60.2,
+    "faps": [
+      {
+        "fap": "L5Z90",
+        "effectif_part": 60.19,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "M1207": {
+    "code_rome": "M1207",
+    "intitule": "Trésorier / Trésorière",
+    "effectif_milliers": 60.2,
+    "faps": [
+      {
+        "fap": "L5Z90",
+        "effectif_part": 60.19,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "M1301": {
+    "code_rome": "M1301",
+    "intitule": "Dirigeant / Dirigeante d'entreprise privée",
+    "effectif_milliers": 23.5,
+    "faps": [
+      {
+        "fap": "L6Z90",
+        "effectif_part": 23.48,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "M1302": {
+    "code_rome": "M1302",
+    "intitule": "Responsable de Petite ou Moyenne Entreprise -PME-",
+    "effectif_milliers": 159.4,
+    "faps": [
+      {
+        "fap": "L6Z00",
+        "effectif_part": 159.39,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "M1401": {
+    "code_rome": "M1401",
+    "intitule": "Enquêteur / Enquêtrice sondage",
+    "effectif_milliers": 54.8,
+    "faps": [
+      {
+        "fap": "L2Z61",
+        "effectif_part": 54.78,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "M1402": {
+    "code_rome": "M1402",
+    "intitule": "Responsable en organisation en entreprise",
+    "effectif_milliers": 60.2,
+    "faps": [
+      {
+        "fap": "L5Z90",
+        "effectif_part": 60.19,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "M1403": {
+    "code_rome": "M1403",
+    "intitule": "Chargé / Chargée d'études socio-économiques",
+    "effectif_milliers": 60.2,
+    "faps": [
+      {
+        "fap": "L5Z90",
+        "effectif_part": 60.19,
+        "nb_rome_partage": 9
+      }
+    ]
+  },
+  "M1404": {
+    "code_rome": "M1404",
+    "intitule": "Responsable d'enquêtes terrain",
+    "effectif_milliers": 99.6,
+    "faps": [
+      {
+        "fap": "L4Z80",
+        "effectif_part": 99.62,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "M1501": {
+    "code_rome": "M1501",
+    "intitule": "Assistant / Assistante Ressources Humaines (RH)",
+    "effectif_milliers": 154.4,
+    "faps": [
+      {
+        "fap": "L2Z61",
+        "effectif_part": 54.78,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "L4Z80",
+        "effectif_part": 99.62,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "M1502": {
+    "code_rome": "M1502",
+    "intitule": "Chargé / Chargée de recrutement",
+    "effectif_milliers": 26.7,
+    "faps": [
+      {
+        "fap": "L5Z92",
+        "effectif_part": 26.66,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "M1503": {
+    "code_rome": "M1503",
+    "intitule": "Directeur / Directrice des Ressources Humaines (DRH)",
+    "effectif_milliers": 26.7,
+    "faps": [
+      {
+        "fap": "L5Z92",
+        "effectif_part": 26.66,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "M1601": {
+    "code_rome": "M1601",
+    "intitule": "Chargé / Chargée d'accueil",
+    "effectif_milliers": 76.1,
+    "faps": [
+      {
+        "fap": "L2Z60",
+        "effectif_part": 76.1,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "M1602": {
+    "code_rome": "M1602",
+    "intitule": "Agent administratif / Agente administrative",
+    "effectif_milliers": 54.8,
+    "faps": [
+      {
+        "fap": "L2Z61",
+        "effectif_part": 54.78,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "M1603": {
+    "code_rome": "M1603",
+    "intitule": "Facteur / Factrice",
+    "effectif_milliers": 68.5,
+    "faps": [
+      {
+        "fap": "J3Z42",
+        "effectif_part": 68.5,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "M1604": {
+    "code_rome": "M1604",
+    "intitule": "Assistant / Assistante de direction",
+    "effectif_milliers": 27.3,
+    "faps": [
+      {
+        "fap": "L3Z80",
+        "effectif_part": 27.35,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "M1605": {
+    "code_rome": "M1605",
+    "intitule": "Secrétaire technique",
+    "effectif_milliers": 154.4,
+    "faps": [
+      {
+        "fap": "L2Z61",
+        "effectif_part": 54.78,
+        "nb_rome_partage": 5
+      },
+      {
+        "fap": "L4Z80",
+        "effectif_part": 99.62,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "M1606": {
+    "code_rome": "M1606",
+    "intitule": "Opérateur / Opératrice de saisie",
+    "effectif_milliers": 54.8,
+    "faps": [
+      {
+        "fap": "L2Z61",
+        "effectif_part": 54.78,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "M1607": {
+    "code_rome": "M1607",
+    "intitule": "Secrétaire",
+    "effectif_milliers": 122.6,
+    "faps": [
+      {
+        "fap": "L0Z60",
+        "effectif_part": 95.24,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "L3Z80",
+        "effectif_part": 27.35,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "M1608": {
+    "code_rome": "M1608",
+    "intitule": "Secrétaire comptable",
+    "effectif_milliers": 122.6,
+    "faps": [
+      {
+        "fap": "L0Z60",
+        "effectif_part": 95.24,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "L3Z80",
+        "effectif_part": 27.35,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "M1609": {
+    "code_rome": "M1609",
+    "intitule": "Secrétaire médical / Secrétaire médicale",
+    "effectif_milliers": 122.6,
+    "faps": [
+      {
+        "fap": "L0Z60",
+        "effectif_part": 95.24,
+        "nb_rome_partage": 4
+      },
+      {
+        "fap": "L3Z80",
+        "effectif_part": 27.35,
+        "nb_rome_partage": 5
+      }
+    ]
+  },
+  "M1701": {
+    "code_rome": "M1701",
+    "intitule": "Responsable de l'administration des ventes",
+    "effectif_milliers": 29.4,
+    "faps": [
+      {
+        "fap": "R4Z90",
+        "effectif_part": 29.45,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "M1702": {
+    "code_rome": "M1702",
+    "intitule": "Planneur / Planneuse stratégique",
+    "effectif_milliers": 29.4,
+    "faps": [
+      {
+        "fap": "R4Z90",
+        "effectif_part": 29.45,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "M1703": {
+    "code_rome": "M1703",
+    "intitule": "Chef / Cheffe de produit",
+    "effectif_milliers": 29.4,
+    "faps": [
+      {
+        "fap": "R4Z90",
+        "effectif_part": 29.45,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "M1704": {
+    "code_rome": "M1704",
+    "intitule": "Responsable relation client (CRM)",
+    "effectif_milliers": 29.4,
+    "faps": [
+      {
+        "fap": "R4Z90",
+        "effectif_part": 29.45,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "M1705": {
+    "code_rome": "M1705",
+    "intitule": "Responsable marketing",
+    "effectif_milliers": 29.4,
+    "faps": [
+      {
+        "fap": "R4Z90",
+        "effectif_part": 29.45,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "M1706": {
+    "code_rome": "M1706",
+    "intitule": "Chef / Cheffe de promotion des ventes",
+    "effectif_milliers": 58.6,
+    "faps": [
+      {
+        "fap": "R4Z91",
+        "effectif_part": 58.61,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "M1707": {
+    "code_rome": "M1707",
+    "intitule": "Responsable Commercial / Commerciale",
+    "effectif_milliers": 29.4,
+    "faps": [
+      {
+        "fap": "R4Z90",
+        "effectif_part": 29.45,
+        "nb_rome_partage": 10
+      }
+    ]
+  },
+  "M1801": {
+    "code_rome": "M1801",
+    "intitule": "Administrateur / Administratrice de systèmes d'information (SI)",
+    "effectif_milliers": 110.4,
+    "faps": [
+      {
+        "fap": "M0Z60",
+        "effectif_part": 14.56,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "M1Z81",
+        "effectif_part": 32.07,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "M2Z90",
+        "effectif_part": 63.81,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "M1802": {
+    "code_rome": "M1802",
+    "intitule": "Expert / Experte systèmes et réseaux informatiques",
+    "effectif_milliers": 63.8,
+    "faps": [
+      {
+        "fap": "M2Z90",
+        "effectif_part": 63.81,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "M1803": {
+    "code_rome": "M1803",
+    "intitule": "Directeur / Directrice des systèmes d'information -DSI-",
+    "effectif_milliers": 63.8,
+    "faps": [
+      {
+        "fap": "M2Z90",
+        "effectif_part": 63.81,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "M1804": {
+    "code_rome": "M1804",
+    "intitule": "Ingénieur / Ingénieure télécoms",
+    "effectif_milliers": 15.1,
+    "faps": [
+      {
+        "fap": "M2Z92",
+        "effectif_part": 15.1,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "M1805": {
+    "code_rome": "M1805",
+    "intitule": "Développeur / Développeuse informatique",
+    "effectif_milliers": 157.9,
+    "faps": [
+      {
+        "fap": "M0Z60",
+        "effectif_part": 14.56,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "M1Z80",
+        "effectif_part": 79.56,
+        "nb_rome_partage": 1
+      },
+      {
+        "fap": "M2Z90",
+        "effectif_part": 63.81,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "M1806": {
+    "code_rome": "M1806",
+    "intitule": "Consultant fonctionnel / Consultante fonctionnelle des systèmes d'information",
+    "effectif_milliers": 63.8,
+    "faps": [
+      {
+        "fap": "M2Z90",
+        "effectif_part": 63.81,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "M1807": {
+    "code_rome": "M1807",
+    "intitule": "Opérateur / Opératrice télécom aux armées",
+    "effectif_milliers": 15.1,
+    "faps": [
+      {
+        "fap": "M2Z92",
+        "effectif_part": 15.1,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "M1808": {
+    "code_rome": "M1808",
+    "intitule": "Cartographe",
+    "effectif_milliers": 100.3,
+    "faps": [
+      {
+        "fap": "N0Z90",
+        "effectif_part": 100.34,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "M1809": {
+    "code_rome": "M1809",
+    "intitule": "Météorologue",
+    "effectif_milliers": 100.3,
+    "faps": [
+      {
+        "fap": "N0Z90",
+        "effectif_part": 100.34,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "M1810": {
+    "code_rome": "M1810",
+    "intitule": "Technicien / Technicienne d'exploitation informatique",
+    "effectif_milliers": 110.4,
+    "faps": [
+      {
+        "fap": "M0Z60",
+        "effectif_part": 14.56,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "M1Z81",
+        "effectif_part": 32.07,
+        "nb_rome_partage": 3
+      },
+      {
+        "fap": "M2Z90",
+        "effectif_part": 63.81,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "N1101": {
+    "code_rome": "N1101",
+    "intitule": "Cariste",
+    "effectif_milliers": 128.7,
+    "faps": [
+      {
+        "fap": "J0Z20",
+        "effectif_part": 62.6,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "J1Z40",
+        "effectif_part": 66.14,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "N1102": {
+    "code_rome": "N1102",
+    "intitule": "Déménageur / Déménageuse",
+    "effectif_milliers": 128.7,
+    "faps": [
+      {
+        "fap": "J0Z20",
+        "effectif_part": 62.6,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "J1Z40",
+        "effectif_part": 66.14,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "N1103": {
+    "code_rome": "N1103",
+    "intitule": "Préparateur / Préparatrice de commandes",
+    "effectif_milliers": 178.4,
+    "faps": [
+      {
+        "fap": "J0Z20",
+        "effectif_part": 62.6,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "J1Z40",
+        "effectif_part": 66.14,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "J1Z80",
+        "effectif_part": 49.69,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "N1104": {
+    "code_rome": "N1104",
+    "intitule": "Pontier / Pontière",
+    "effectif_milliers": 24.3,
+    "faps": [
+      {
+        "fap": "B5Z40",
+        "effectif_part": 24.26,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "N1105": {
+    "code_rome": "N1105",
+    "intitule": "Manutentionnaire",
+    "effectif_milliers": 128.7,
+    "faps": [
+      {
+        "fap": "J0Z20",
+        "effectif_part": 62.6,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "J1Z40",
+        "effectif_part": 66.14,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "N1201": {
+    "code_rome": "N1201",
+    "intitule": "Affréteur / Affréteuse",
+    "effectif_milliers": 29.9,
+    "faps": [
+      {
+        "fap": "J4Z80",
+        "effectif_part": 6.81,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "J5Z61",
+        "effectif_part": 23.04,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "N1202": {
+    "code_rome": "N1202",
+    "intitule": "Agent / Agente de transit",
+    "effectif_milliers": 29.9,
+    "faps": [
+      {
+        "fap": "J4Z80",
+        "effectif_part": 6.81,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "J5Z61",
+        "effectif_part": 23.04,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "N1301": {
+    "code_rome": "N1301",
+    "intitule": "Responsable logistique",
+    "effectif_milliers": 29.9,
+    "faps": [
+      {
+        "fap": "J4Z80",
+        "effectif_part": 6.81,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "J5Z80",
+        "effectif_part": 6.71,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "J6Z92",
+        "effectif_part": 16.41,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "N1302": {
+    "code_rome": "N1302",
+    "intitule": "Responsable entrepôt logistique",
+    "effectif_milliers": 66.1,
+    "faps": [
+      {
+        "fap": "J1Z80",
+        "effectif_part": 49.69,
+        "nb_rome_partage": 2
+      },
+      {
+        "fap": "J6Z92",
+        "effectif_part": 16.41,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "N1303": {
+    "code_rome": "N1303",
+    "intitule": "Approvisionneur / Approvisionneuse logistique",
+    "effectif_milliers": 6.8,
+    "faps": [
+      {
+        "fap": "J4Z80",
+        "effectif_part": 6.81,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "N2101": {
+    "code_rome": "N2101",
+    "intitule": "Personnel Navigant Commercial - PNC -",
+    "effectif_milliers": 15.3,
+    "faps": [
+      {
+        "fap": "J5Z60",
+        "effectif_part": 15.32,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "N2102": {
+    "code_rome": "N2102",
+    "intitule": "Pilote de ligne",
+    "effectif_milliers": 18.2,
+    "faps": [
+      {
+        "fap": "J6Z91",
+        "effectif_part": 18.22,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "N2201": {
+    "code_rome": "N2201",
+    "intitule": "Agent / Agente d'Escale Commerciale aéroportuaire -AEC-",
+    "effectif_milliers": 7.2,
+    "faps": [
+      {
+        "fap": "J5Z62",
+        "effectif_part": 7.22,
+        "nb_rome_partage": 4
+      }
+    ]
+  },
+  "N2202": {
+    "code_rome": "N2202",
+    "intitule": "Contrôleur aérien / Contrôleuse aérienne",
+    "effectif_milliers": 3.7,
+    "faps": [
+      {
+        "fap": "J6Z90",
+        "effectif_part": 3.65,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "N2203": {
+    "code_rome": "N2203",
+    "intitule": "Agent / Agente de piste",
+    "effectif_milliers": 128.7,
+    "faps": [
+      {
+        "fap": "J0Z20",
+        "effectif_part": 62.6,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "J1Z40",
+        "effectif_part": 66.14,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "N2204": {
+    "code_rome": "N2204",
+    "intitule": "Agent / Agente de trafic aérien",
+    "effectif_milliers": 6.8,
+    "faps": [
+      {
+        "fap": "J4Z80",
+        "effectif_part": 6.81,
+        "nb_rome_partage": 12
+      }
+    ]
+  },
+  "N2205": {
+    "code_rome": "N2205",
+    "intitule": "Chef / Cheffe d'escale",
+    "effectif_milliers": 3.7,
+    "faps": [
+      {
+        "fap": "J6Z90",
+        "effectif_part": 3.65,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "N3101": {
+    "code_rome": "N3101",
+    "intitule": "Officier / Officière de port",
+    "effectif_milliers": 1.4,
+    "faps": [
+      {
+        "fap": "A3Z90",
+        "effectif_part": 1.42,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "N3102": {
+    "code_rome": "N3102",
+    "intitule": "Marin",
+    "effectif_milliers": 3.2,
+    "faps": [
+      {
+        "fap": "A3Z41",
+        "effectif_part": 1.83,
+        "nb_rome_partage": 2
+      },
+      {
+        "fap": "A3Z90",
+        "effectif_part": 1.42,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "N3103": {
+    "code_rome": "N3103",
+    "intitule": "Matelot de la navigation fluviale",
+    "effectif_milliers": 1.8,
+    "faps": [
+      {
+        "fap": "A3Z41",
+        "effectif_part": 1.83,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "N3201": {
+    "code_rome": "N3201",
+    "intitule": "Responsable d'exploitation transport maritime",
+    "effectif_milliers": 17.2,
+    "faps": [
+      {
+        "fap": "J4Z80",
+        "effectif_part": 6.81,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "J5Z80",
+        "effectif_part": 6.71,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "J6Z90",
+        "effectif_part": 3.65,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "N3202": {
+    "code_rome": "N3202",
+    "intitule": "Responsable d'exploitation transport fluvial",
+    "effectif_milliers": 17.2,
+    "faps": [
+      {
+        "fap": "J4Z80",
+        "effectif_part": 6.81,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "J5Z80",
+        "effectif_part": 6.71,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "J6Z90",
+        "effectif_part": 3.65,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "N3203": {
+    "code_rome": "N3203",
+    "intitule": "Ouvrier / Ouvrière de manutention portuaire",
+    "effectif_milliers": 128.7,
+    "faps": [
+      {
+        "fap": "J0Z20",
+        "effectif_part": 62.6,
+        "nb_rome_partage": 6
+      },
+      {
+        "fap": "J1Z40",
+        "effectif_part": 66.14,
+        "nb_rome_partage": 6
+      }
+    ]
+  },
+  "N4101": {
+    "code_rome": "N4101",
+    "intitule": "Conducteur / Conductrice de poids lourd",
+    "effectif_milliers": 345.0,
+    "faps": [
+      {
+        "fap": "J3Z43",
+        "effectif_part": 344.96,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "N4102": {
+    "code_rome": "N4102",
+    "intitule": "Conducteur / Conductrice de transport de particuliers",
+    "effectif_milliers": 64.6,
+    "faps": [
+      {
+        "fap": "J3Z40",
+        "effectif_part": 64.63,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "N4103": {
+    "code_rome": "N4103",
+    "intitule": "Conducteur / Conductrice de bus",
+    "effectif_milliers": 123.4,
+    "faps": [
+      {
+        "fap": "J3Z41",
+        "effectif_part": 123.44,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "N4104": {
+    "code_rome": "N4104",
+    "intitule": "Coursier / Coursière",
+    "effectif_milliers": 68.5,
+    "faps": [
+      {
+        "fap": "J3Z42",
+        "effectif_part": 68.5,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "N4105": {
+    "code_rome": "N4105",
+    "intitule": "Conducteur-livreur / Conductrice-livreuse",
+    "effectif_milliers": 68.5,
+    "faps": [
+      {
+        "fap": "J3Z42",
+        "effectif_part": 68.5,
+        "nb_rome_partage": 3
+      }
+    ]
+  },
+  "N4201": {
+    "code_rome": "N4201",
+    "intitule": "Responsable d'agence transport routier de marchandises",
+    "effectif_milliers": 17.2,
+    "faps": [
+      {
+        "fap": "J4Z80",
+        "effectif_part": 6.81,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "J5Z80",
+        "effectif_part": 6.71,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "J6Z90",
+        "effectif_part": 3.65,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "N4202": {
+    "code_rome": "N4202",
+    "intitule": "Responsable d'exploitation transport routier de personnes",
+    "effectif_milliers": 17.2,
+    "faps": [
+      {
+        "fap": "J4Z80",
+        "effectif_part": 6.81,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "J5Z80",
+        "effectif_part": 6.71,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "J6Z90",
+        "effectif_part": 3.65,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "N4203": {
+    "code_rome": "N4203",
+    "intitule": "Agent / Agente d'exploitation en transport routier de marchandises",
+    "effectif_milliers": 17.2,
+    "faps": [
+      {
+        "fap": "J4Z80",
+        "effectif_part": 6.81,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "J5Z80",
+        "effectif_part": 6.71,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "J6Z90",
+        "effectif_part": 3.65,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "N4204": {
+    "code_rome": "N4204",
+    "intitule": "Agent / Agente d'exploitation transport routier de personnes",
+    "effectif_milliers": 17.2,
+    "faps": [
+      {
+        "fap": "J4Z80",
+        "effectif_part": 6.81,
+        "nb_rome_partage": 12
+      },
+      {
+        "fap": "J5Z80",
+        "effectif_part": 6.71,
+        "nb_rome_partage": 11
+      },
+      {
+        "fap": "J6Z90",
+        "effectif_part": 3.65,
+        "nb_rome_partage": 8
+      }
+    ]
+  },
+  "N4301": {
+    "code_rome": "N4301",
+    "intitule": "Conducteur / Conductrice de train",
+    "effectif_milliers": 14.4,
+    "faps": [
+      {
+        "fap": "J3Z44",
+        "effectif_part": 14.43,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "N4302": {
+    "code_rome": "N4302",
+    "intitule": "Contrôleur / Contrôleuse des transports en commun",
+    "effectif_milliers": 5.9,
+    "faps": [
+      {
+        "fap": "J4Z60",
+        "effectif_part": 5.89,
+        "nb_rome_partage": 1
+      }
+    ]
+  },
+  "N4401": {
+    "code_rome": "N4401",
+    "intitule": "Aiguilleur / Aiguilleure du rail",
+    "effectif_milliers": 8.7,
+    "faps": [
+      {
+        "fap": "J4Z40",
+        "effectif_part": 8.66,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "N4402": {
+    "code_rome": "N4402",
+    "intitule": "Conducteur / Conductrice de remontées mécaniques",
+    "effectif_milliers": 14.4,
+    "faps": [
+      {
+        "fap": "J3Z44",
+        "effectif_part": 14.43,
+        "nb_rome_partage": 2
+      }
+    ]
+  },
+  "N4403": {
+    "code_rome": "N4403",
+    "intitule": "Opérateur / Opératrice ferroviaire",
+    "effectif_milliers": 8.7,
+    "faps": [
+      {
+        "fap": "J4Z40",
+        "effectif_part": 8.66,
+        "nb_rome_partage": 2
+      }
+    ]
+  }
+}

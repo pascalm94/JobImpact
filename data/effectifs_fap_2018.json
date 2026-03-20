@@ -1,0 +1,1583 @@
+{
+  "annee": "2018",
+  "fap87": [
+    {
+      "code": "A0Z",
+      "libelle": "Agriculteurs, éleveurs, sylviculteurs, bûcherons",
+      "effectif_milliers": 447.48633
+    },
+    {
+      "code": "A1Z",
+      "libelle": "Maraîchers, jardiniers, viticulteurs",
+      "effectif_milliers": 320.67283
+    },
+    {
+      "code": "A2Z",
+      "libelle": "Techniciens et cadres de l'agriculture",
+      "effectif_milliers": 65.44006
+    },
+    {
+      "code": "A3Z",
+      "libelle": "Marins, pêcheurs, aquaculteurs",
+      "effectif_milliers": 24.2298
+    },
+    {
+      "code": "B0Z",
+      "libelle": "Ouvriers non qualifiés du gros uvre du bâtiment, des travaux publics, du béton et de l'extraction",
+      "effectif_milliers": 179.85772
+    },
+    {
+      "code": "B1Z",
+      "libelle": "Ouvriers qualifiés des travaux publics, du béton et de l'extraction",
+      "effectif_milliers": 91.47212
+    },
+    {
+      "code": "B2Z",
+      "libelle": "Ouvriers qualifiés du gros uvre du bâtiment",
+      "effectif_milliers": 349.83839
+    },
+    {
+      "code": "B3Z",
+      "libelle": "Ouvriers non qualifiés du second uvre du bâtiment",
+      "effectif_milliers": 119.26412
+    },
+    {
+      "code": "B4Z",
+      "libelle": "Ouvriers qualifiés du second uvre du bâtiment",
+      "effectif_milliers": 510.97221
+    },
+    {
+      "code": "B5Z",
+      "libelle": "Conducteurs d'engins du bâtiment et des travaux publics",
+      "effectif_milliers": 72.77213
+    },
+    {
+      "code": "B6Z",
+      "libelle": "Techniciens et agents de maîtrise du bâtiment et des travaux publics",
+      "effectif_milliers": 301.38135
+    },
+    {
+      "code": "B7Z",
+      "libelle": "Cadres du bâtiment et des travaux publics",
+      "effectif_milliers": 189.72099
+    },
+    {
+      "code": "C0Z",
+      "libelle": "Ouvriers non qualifiés de l'électricité et de l'électronique",
+      "effectif_milliers": 28.58108
+    },
+    {
+      "code": "C1Z",
+      "libelle": "Ouvriers qualifiés de l'électricité et de l'électronique",
+      "effectif_milliers": 48.17462
+    },
+    {
+      "code": "C2Z",
+      "libelle": "Techniciens et agents de maîtrise de l'électricité et de l'électronique",
+      "effectif_milliers": 123.92835
+    },
+    {
+      "code": "D0Z",
+      "libelle": "Ouvriers non qualifiés travaillant par enlèvement ou formage de métal",
+      "effectif_milliers": 43.14773
+    },
+    {
+      "code": "D1Z",
+      "libelle": "Ouvriers qualifiés travaillant par enlèvement de métal",
+      "effectif_milliers": 104.22724
+    },
+    {
+      "code": "D2Z",
+      "libelle": "Ouvriers qualifiés travaillant par formage de métal",
+      "effectif_milliers": 146.06539
+    },
+    {
+      "code": "D3Z",
+      "libelle": "Ouvriers non qualifiés de la mécanique",
+      "effectif_milliers": 162.1334
+    },
+    {
+      "code": "D4Z",
+      "libelle": "Ouvriers qualifiés de la mécanique",
+      "effectif_milliers": 121.93896
+    },
+    {
+      "code": "D6Z",
+      "libelle": "Techniciens et agents de maîtrise des industries mécaniques",
+      "effectif_milliers": 267.61907
+    },
+    {
+      "code": "E0Z",
+      "libelle": "Ouvriers non qualifiés des industries de process",
+      "effectif_milliers": 190.75449
+    },
+    {
+      "code": "E1Z",
+      "libelle": "Ouvriers qualifiés des industries de process",
+      "effectif_milliers": 303.4705
+    },
+    {
+      "code": "E2Z",
+      "libelle": "Techniciens et agents de maîtrise des industries de process",
+      "effectif_milliers": 220.84105
+    },
+    {
+      "code": "F0Z",
+      "libelle": "Ouvriers non qualifiés du textile et du cuir",
+      "effectif_milliers": 17.4613
+    },
+    {
+      "code": "F1Z",
+      "libelle": "Ouvriers qualifiés du textile et du cuir",
+      "effectif_milliers": 69.14318
+    },
+    {
+      "code": "F2Z",
+      "libelle": "Ouvriers non qualifiés du travail du bois et de l'ameublement",
+      "effectif_milliers": 26.52702
+    },
+    {
+      "code": "F3Z",
+      "libelle": "Ouvriers qualifiés du travail du bois et de l'ameublement",
+      "effectif_milliers": 78.77479
+    },
+    {
+      "code": "F4Z",
+      "libelle": "Ouvriers des industries graphiques",
+      "effectif_milliers": 49.7388
+    },
+    {
+      "code": "F5Z",
+      "libelle": "Techniciens et agents de maîtrise des matériaux souples, du bois et des industries graphiques",
+      "effectif_milliers": 27.43034
+    },
+    {
+      "code": "G0A",
+      "libelle": "Ouvriers qualifiés de la maintenance",
+      "effectif_milliers": 204.01381
+    },
+    {
+      "code": "G0B",
+      "libelle": "Ouvriers qualifiés de la réparation automobile",
+      "effectif_milliers": 179.69603
+    },
+    {
+      "code": "G1Z",
+      "libelle": "Techniciens et agents de maîtrise de la maintenance",
+      "effectif_milliers": 489.90727
+    },
+    {
+      "code": "H0Z",
+      "libelle": "Ingénieurs et cadres techniques de l'industrie",
+      "effectif_milliers": 314.15682
+    },
+    {
+      "code": "J0Z",
+      "libelle": "Ouvriers non qualifiés de la manutention",
+      "effectif_milliers": 375.62951
+    },
+    {
+      "code": "J1Z",
+      "libelle": "Ouvriers qualifiés de la manutention",
+      "effectif_milliers": 496.20694
+    },
+    {
+      "code": "J3Z",
+      "libelle": "Conducteurs de véhicules",
+      "effectif_milliers": 832.01945
+    },
+    {
+      "code": "J4Z",
+      "libelle": "Agents d'exploitation des transports",
+      "effectif_milliers": 104.92052
+    },
+    {
+      "code": "J5Z",
+      "libelle": "Agents administratifs et commerciaux des transports et du tourisme",
+      "effectif_milliers": 179.42289
+    },
+    {
+      "code": "J6Z",
+      "libelle": "Cadres des transports, de la logistique et navigants de l'aviation",
+      "effectif_milliers": 96.66807
+    },
+    {
+      "code": "K0Z",
+      "libelle": "Artisans et ouvriers artisanaux",
+      "effectif_milliers": 102.99574
+    },
+    {
+      "code": "L0Z",
+      "libelle": "Secrétaires",
+      "effectif_milliers": 380.96045
+    },
+    {
+      "code": "L1Z",
+      "libelle": "Employés de la comptabilité",
+      "effectif_milliers": 284.13828
+    },
+    {
+      "code": "L2Z",
+      "libelle": "Employés administratifs d'entreprise",
+      "effectif_milliers": 349.99089
+    },
+    {
+      "code": "L3Z",
+      "libelle": "Secrétaires de direction",
+      "effectif_milliers": 136.74925
+    },
+    {
+      "code": "L4Z",
+      "libelle": "Techniciens des services administratifs, comptables et financiers",
+      "effectif_milliers": 452.41946
+    },
+    {
+      "code": "L5Z",
+      "libelle": "Cadres des services administratifs, comptables et financiers",
+      "effectif_milliers": 685.11644
+    },
+    {
+      "code": "L6Z",
+      "libelle": "Dirigeants d'entreprises",
+      "effectif_milliers": 182.86411
+    },
+    {
+      "code": "M0Z",
+      "libelle": "Employés et opérateurs de l'informatique",
+      "effectif_milliers": 43.67945
+    },
+    {
+      "code": "M1Z",
+      "libelle": "Techniciens de l'informatique",
+      "effectif_milliers": 175.77281
+    },
+    {
+      "code": "M2Z",
+      "libelle": "Ingénieurs de l'informatique",
+      "effectif_milliers": 435.94771
+    },
+    {
+      "code": "N0Z",
+      "libelle": "Personnels d'études et de recherche",
+      "effectif_milliers": 392.11177
+    },
+    {
+      "code": "P0Z",
+      "libelle": "Employés administratifs de la fonction publique (catégorie C et assimilés)",
+      "effectif_milliers": 654.11223
+    },
+    {
+      "code": "P1Z",
+      "libelle": "Professions intermédiaires administratives de la fonction publique (catégorie B et assimilés)",
+      "effectif_milliers": 399.13114
+    },
+    {
+      "code": "P2Z",
+      "libelle": "Cadres de la fonction publique (catégorie A et assimilés)",
+      "effectif_milliers": 465.14286
+    },
+    {
+      "code": "P3Z",
+      "libelle": "Professionnels du droit (hors juristes en entreprise)",
+      "effectif_milliers": 102.35882
+    },
+    {
+      "code": "P4Z",
+      "libelle": "Armée, police, pompiers",
+      "effectif_milliers": 351.29594
+    },
+    {
+      "code": "Q0Z",
+      "libelle": "Employés de la banque et des assurances",
+      "effectif_milliers": 232.05908
+    },
+    {
+      "code": "Q1Z",
+      "libelle": "Techniciens de la banque et des assurances",
+      "effectif_milliers": 178.43936
+    },
+    {
+      "code": "Q2Z",
+      "libelle": "Cadres de la banque et des assurances",
+      "effectif_milliers": 284.36342
+    },
+    {
+      "code": "R0Z",
+      "libelle": "Caissiers, employés de libre service",
+      "effectif_milliers": 305.21787
+    },
+    {
+      "code": "R1Z",
+      "libelle": "Vendeurs",
+      "effectif_milliers": 865.47123
+    },
+    {
+      "code": "R2Z",
+      "libelle": "Attachés commerciaux et représentants",
+      "effectif_milliers": 541.58986
+    },
+    {
+      "code": "R3Z",
+      "libelle": "Maîtrise des magasins et intermédiaires du commerce",
+      "effectif_milliers": 564.05151
+    },
+    {
+      "code": "R4Z",
+      "libelle": "Cadres commerciaux et technico-commerciaux",
+      "effectif_milliers": 631.81256
+    },
+    {
+      "code": "S0Z",
+      "libelle": "Bouchers, charcutiers, boulangers",
+      "effectif_milliers": 238.1637
+    },
+    {
+      "code": "S1Z",
+      "libelle": "Cuisiniers",
+      "effectif_milliers": 372.43317
+    },
+    {
+      "code": "S2Z",
+      "libelle": "Employés et agents de maîtrise de l'hôtellerie et de la restauration",
+      "effectif_milliers": 414.57337
+    },
+    {
+      "code": "S3Z",
+      "libelle": "Patrons et cadres d'hôtels, cafés, restaurants",
+      "effectif_milliers": 201.31348
+    },
+    {
+      "code": "T0Z",
+      "libelle": "Coiffeurs, esthéticiens",
+      "effectif_milliers": 226.32097
+    },
+    {
+      "code": "T1Z",
+      "libelle": "Employés de maison",
+      "effectif_milliers": 167.03947
+    },
+    {
+      "code": "T2A",
+      "libelle": "Aides à domicile et aides ménagères",
+      "effectif_milliers": 557.61707
+    },
+    {
+      "code": "T2B",
+      "libelle": "Assistantes maternelles",
+      "effectif_milliers": 421.81406
+    },
+    {
+      "code": "T2Z",
+      "libelle": "Aides à domiciles, aides ménagères et assistantes maternelles",
+      "effectif_milliers": 979.43112
+    },
+    {
+      "code": "T3Z",
+      "libelle": "Agents de gardiennage et de sécurité",
+      "effectif_milliers": 217.12782
+    },
+    {
+      "code": "T4Z",
+      "libelle": "Agents d'entretien",
+      "effectif_milliers": 1279.51542
+    },
+    {
+      "code": "T6Z",
+      "libelle": "Employés des services divers",
+      "effectif_milliers": 198.60864
+    },
+    {
+      "code": "U0Z",
+      "libelle": "Professionnels de la communication et de l'information",
+      "effectif_milliers": 204.00079
+    },
+    {
+      "code": "U1Z",
+      "libelle": "Professionnels des arts et des spectacles",
+      "effectif_milliers": 430.21143
+    },
+    {
+      "code": "V0Z",
+      "libelle": "Aides-soignants",
+      "effectif_milliers": 726.95154
+    },
+    {
+      "code": "V1Z",
+      "libelle": "Infirmiers, sages-femmes",
+      "effectif_milliers": 643.52019
+    },
+    {
+      "code": "V2Z",
+      "libelle": "Médecins et assimilés",
+      "effectif_milliers": 387.21266
+    },
+    {
+      "code": "V3Z",
+      "libelle": "Professions para-médicales",
+      "effectif_milliers": 431.17018
+    },
+    {
+      "code": "V4Z",
+      "libelle": "Professionnels de l'action sociale et de l'orientation",
+      "effectif_milliers": 359.47584
+    },
+    {
+      "code": "V5Z",
+      "libelle": "Professionnels de l'action culturelle, sportive et surveillants",
+      "effectif_milliers": 420.1026
+    },
+    {
+      "code": "W0Z",
+      "libelle": "Enseignants",
+      "effectif_milliers": 1062.23455
+    },
+    {
+      "code": "W1Z",
+      "libelle": "Formateurs",
+      "effectif_milliers": 158.42609
+    },
+    {
+      "code": "X0Z",
+      "libelle": "Professionnels de la politique et clergé",
+      "effectif_milliers": 41.75395
+    }
+  ],
+  "fap_detail": [
+    {
+      "code": "A0Z00",
+      "libelle": "Agriculteurs indépendants",
+      "effectif_milliers": 144.1009
+    },
+    {
+      "code": "A0Z01",
+      "libelle": "Éleveurs indépendants",
+      "effectif_milliers": 163.64573
+    },
+    {
+      "code": "A0Z02",
+      "libelle": "Bûcherons, sylviculteurs indépendants",
+      "effectif_milliers": 8.77437
+    },
+    {
+      "code": "A0Z40",
+      "libelle": "Agriculteurs salariés",
+      "effectif_milliers": 58.08346
+    },
+    {
+      "code": "A0Z41",
+      "libelle": "Éleveurs salariés",
+      "effectif_milliers": 45.02662
+    },
+    {
+      "code": "A0Z42",
+      "libelle": "Bûcherons, sylviculteurs salariés et agents forestiers",
+      "effectif_milliers": 15.20399
+    },
+    {
+      "code": "A0Z43",
+      "libelle": "Conducteurs d'engins agricoles ou forestiers",
+      "effectif_milliers": 12.65125
+    },
+    {
+      "code": "A1Z00",
+      "libelle": "Maraîchers, horticulteurs indépendants",
+      "effectif_milliers": 20.90023
+    },
+    {
+      "code": "A1Z01",
+      "libelle": "Viticulteurs, arboriculteurs indépendants",
+      "effectif_milliers": 58.28386
+    },
+    {
+      "code": "A1Z40",
+      "libelle": "Maraîchers, horticulteurs salariés",
+      "effectif_milliers": 33.94459
+    },
+    {
+      "code": "A1Z41",
+      "libelle": "Jardiniers salariés",
+      "effectif_milliers": 143.30146
+    },
+    {
+      "code": "A1Z42",
+      "libelle": "Viticulteurs, arboriculteurs salariés",
+      "effectif_milliers": 64.24269
+    },
+    {
+      "code": "A2Z70",
+      "libelle": "Techniciens et agents d'encadrement d'exploitations agricoles",
+      "effectif_milliers": 51.52712
+    },
+    {
+      "code": "A2Z90",
+      "libelle": "Ingénieurs, cadres techniques de l'agriculture",
+      "effectif_milliers": 13.91294
+    },
+    {
+      "code": "A3Z00",
+      "libelle": "Marins, pêcheurs, aquaculteurs indépendants",
+      "effectif_milliers": 5.98929
+    },
+    {
+      "code": "A3Z40",
+      "libelle": "Pêcheurs, aquaculteurs salariés",
+      "effectif_milliers": 10.3274
+    },
+    {
+      "code": "A3Z41",
+      "libelle": "Marins salariés",
+      "effectif_milliers": 3.65189
+    },
+    {
+      "code": "A3Z90",
+      "libelle": "Cadres et maîtres d'équipage de la marine",
+      "effectif_milliers": 4.26123
+    },
+    {
+      "code": "B0Z20",
+      "libelle": "Ouvriers non qualifiés des travaux publics, du béton et de l'extraction",
+      "effectif_milliers": 92.76209
+    },
+    {
+      "code": "B0Z21",
+      "libelle": "Ouvriers non qualifiés du gros uvre du bâtiment",
+      "effectif_milliers": 87.09563
+    },
+    {
+      "code": "B1Z40",
+      "libelle": "Ouvriers qualifiés des travaux publics, du béton et de l'extraction",
+      "effectif_milliers": 91.47212
+    },
+    {
+      "code": "B2Z40",
+      "libelle": "Maçons",
+      "effectif_milliers": 250.10035
+    },
+    {
+      "code": "B2Z41",
+      "libelle": "Professionnels du travail de la pierre et des matériaux associés",
+      "effectif_milliers": 16.71047
+    },
+    {
+      "code": "B2Z42",
+      "libelle": "Charpentiers (métal)",
+      "effectif_milliers": 12.77145
+    },
+    {
+      "code": "B2Z43",
+      "libelle": "Charpentiers (bois)",
+      "effectif_milliers": 25.78599
+    },
+    {
+      "code": "B2Z44",
+      "libelle": "Couvreurs",
+      "effectif_milliers": 44.47014
+    },
+    {
+      "code": "B3Z20",
+      "libelle": "Ouvriers non qualifiés du second uvre du bâtiment",
+      "effectif_milliers": 119.26412
+    },
+    {
+      "code": "B4Z41",
+      "libelle": "Plombiers, chauffagistes",
+      "effectif_milliers": 127.25264
+    },
+    {
+      "code": "B4Z42",
+      "libelle": "Menuisiers et ouvriers de l'agencement et de l'isolation",
+      "effectif_milliers": 95.21996
+    },
+    {
+      "code": "B4Z43",
+      "libelle": "Électriciens du bâtiment",
+      "effectif_milliers": 127.98598
+    },
+    {
+      "code": "B4Z44",
+      "libelle": "Ouvriers qualifiés de la peinture et de la finition du bâtiment",
+      "effectif_milliers": 160.51364
+    },
+    {
+      "code": "B5Z40",
+      "libelle": "Conducteurs d'engins du bâtiment et des travaux publics",
+      "effectif_milliers": 72.77213
+    },
+    {
+      "code": "B6Z70",
+      "libelle": "Géomètres",
+      "effectif_milliers": 13.97546
+    },
+    {
+      "code": "B6Z71",
+      "libelle": "Techniciens et chargés d'études du bâtiment et des travaux publics",
+      "effectif_milliers": 173.20917
+    },
+    {
+      "code": "B6Z72",
+      "libelle": "Dessinateurs en bâtiment et en travaux publics",
+      "effectif_milliers": 20.00172
+    },
+    {
+      "code": "B6Z73",
+      "libelle": "Chefs de chantier, conducteurs de travaux (non cadres)",
+      "effectif_milliers": 94.195
+    },
+    {
+      "code": "B7Z90",
+      "libelle": "Architectes",
+      "effectif_milliers": 62.4868
+    },
+    {
+      "code": "B7Z91",
+      "libelle": "Ingénieurs du bâtiment et des travaux publics, chefs de chantier et conducteurs de travaux (cadres)",
+      "effectif_milliers": 127.23419
+    },
+    {
+      "code": "C0Z20",
+      "libelle": "Ouvriers non qualifiés de l'électricité et de l'électronique",
+      "effectif_milliers": 28.58108
+    },
+    {
+      "code": "C1Z40",
+      "libelle": "Ouvriers qualifiés de l'électricité et de l'électronique",
+      "effectif_milliers": 48.17462
+    },
+    {
+      "code": "C2Z70",
+      "libelle": "Techniciens en électricité et en électronique",
+      "effectif_milliers": 104.92356
+    },
+    {
+      "code": "C2Z71",
+      "libelle": "Dessinateurs en électricité et en électronique",
+      "effectif_milliers": 8.82307
+    },
+    {
+      "code": "C2Z80",
+      "libelle": "Agents de maîtrise et assimilés en fabrication de matériel électrique, électronique",
+      "effectif_milliers": 10.18172
+    },
+    {
+      "code": "D0Z20",
+      "libelle": "Ouvriers non qualifiés travaillant par enlèvement ou formage de métal",
+      "effectif_milliers": 43.14773
+    },
+    {
+      "code": "D1Z40",
+      "libelle": "Régleurs",
+      "effectif_milliers": 22.86544
+    },
+    {
+      "code": "D1Z41",
+      "libelle": "Ouvriers qualifiés travaillant par enlèvement de métal",
+      "effectif_milliers": 81.3618
+    },
+    {
+      "code": "D2Z40",
+      "libelle": "Chaudronniers, tôliers, traceurs, serruriers, métalliers, forgerons",
+      "effectif_milliers": 92.50439
+    },
+    {
+      "code": "D2Z41",
+      "libelle": "Tuyauteurs",
+      "effectif_milliers": 11.05767
+    },
+    {
+      "code": "D2Z42",
+      "libelle": "Soudeurs",
+      "effectif_milliers": 42.50333
+    },
+    {
+      "code": "D3Z20",
+      "libelle": "Ouvriers non qualifiés métallerie, serrurerie, montage",
+      "effectif_milliers": 162.1334
+    },
+    {
+      "code": "D4Z40",
+      "libelle": "Monteurs, ajusteurs et autres ouvriers qualifiés de la mécanique",
+      "effectif_milliers": 103.37278
+    },
+    {
+      "code": "D4Z41",
+      "libelle": "Agents qualifiés de traitement thermique et de surface",
+      "effectif_milliers": 18.56618
+    },
+    {
+      "code": "D6Z70",
+      "libelle": "Techniciens en mécanique et travail des métaux",
+      "effectif_milliers": 146.63418
+    },
+    {
+      "code": "D6Z71",
+      "libelle": "Dessinateurs en mécanique et travail des métaux",
+      "effectif_milliers": 35.72453
+    },
+    {
+      "code": "D6Z80",
+      "libelle": "Agents de maîtrise et assimilés en fabrication mécanique",
+      "effectif_milliers": 85.26036
+    },
+    {
+      "code": "E0Z20",
+      "libelle": "Ouvriers non qualifiés des industries chimiques et plastiques",
+      "effectif_milliers": 45.52157
+    },
+    {
+      "code": "E0Z21",
+      "libelle": "Ouvriers non qualifiés des industries agro-alimentaires",
+      "effectif_milliers": 97.923
+    },
+    {
+      "code": "E0Z22",
+      "libelle": "Ouvriers non qualifiés en métallurgie, verre, céramique et matériaux de construction",
+      "effectif_milliers": 23.18597
+    },
+    {
+      "code": "E0Z23",
+      "libelle": "Ouvriers non qualifiés du papier-carton et du bois",
+      "effectif_milliers": 2.90748
+    },
+    {
+      "code": "E0Z24",
+      "libelle": "Autres ouvriers non qualifiés de type industriel",
+      "effectif_milliers": 21.21647
+    },
+    {
+      "code": "E1Z40",
+      "libelle": "Pilotes d'installation lourde des industries de transformation",
+      "effectif_milliers": 34.25521
+    },
+    {
+      "code": "E1Z41",
+      "libelle": "Autres ouvriers qualifiés des industries chimiques et plastiques",
+      "effectif_milliers": 63.9613
+    },
+    {
+      "code": "E1Z42",
+      "libelle": "Autres ouvriers qualifiés des industries agro-alimentaires (hors transformation des viandes)",
+      "effectif_milliers": 82.12477
+    },
+    {
+      "code": "E1Z43",
+      "libelle": "Autres ouvriers qualifiés en verre, céramique, métallurgie, matériaux de construction et énergie",
+      "effectif_milliers": 55.71918
+    },
+    {
+      "code": "E1Z44",
+      "libelle": "Ouvriers qualifiés des industries lourdes du bois et de la fabrication de papier-carton",
+      "effectif_milliers": 6.04517
+    },
+    {
+      "code": "E1Z46",
+      "libelle": "Agents qualifiés de laboratoire",
+      "effectif_milliers": 49.81187
+    },
+    {
+      "code": "E1Z47",
+      "libelle": "Autres ouvriers qualifiés de type industriel",
+      "effectif_milliers": 11.553
+    },
+    {
+      "code": "E2Z70",
+      "libelle": "Techniciens des industries de process",
+      "effectif_milliers": 140.98817
+    },
+    {
+      "code": "E2Z80",
+      "libelle": "Agents de maîtrise et assimilés des industries de process",
+      "effectif_milliers": 79.85288
+    },
+    {
+      "code": "F0Z20",
+      "libelle": "Ouvriers non qualifiés du textile et du cuir",
+      "effectif_milliers": 17.4613
+    },
+    {
+      "code": "F1Z40",
+      "libelle": "Ouvriers qualifiés du travail industriel du textile et du cuir",
+      "effectif_milliers": 24.0347
+    },
+    {
+      "code": "F1Z41",
+      "libelle": "Ouvriers qualifiés du travail artisanal du textile et du cuir",
+      "effectif_milliers": 45.10848
+    },
+    {
+      "code": "F2Z20",
+      "libelle": "Ouvriers non qualifiés du travail du bois et de l'ameublement",
+      "effectif_milliers": 26.52702
+    },
+    {
+      "code": "F3Z40",
+      "libelle": "Artisans du travail du bois et de l'ameublement",
+      "effectif_milliers": 20.92971
+    },
+    {
+      "code": "F3Z41",
+      "libelle": "Ouvriers qualifiés du travail du bois et de l'ameublement",
+      "effectif_milliers": 57.84508
+    },
+    {
+      "code": "F4Z20",
+      "libelle": "Ouvriers non qualifiés de l'imprimerie, de la presse et de l'édition",
+      "effectif_milliers": 6.74164
+    },
+    {
+      "code": "F4Z41",
+      "libelle": "Ouvriers qualifiés de l'impression et du façonnage des industries graphiques",
+      "effectif_milliers": 42.99716
+    },
+    {
+      "code": "F5Z70",
+      "libelle": "Techniciens et agents de maîtrise des matériaux souples, du bois et des industries graphiques",
+      "effectif_milliers": 27.43034
+    },
+    {
+      "code": "G0A40",
+      "libelle": "Ouvriers qualifiés de la maintenance en mécanique",
+      "effectif_milliers": 90.25579
+    },
+    {
+      "code": "G0A41",
+      "libelle": "Ouvriers qualifiés de la maintenance en électricité et en électronique",
+      "effectif_milliers": 33.48871
+    },
+    {
+      "code": "G0A42",
+      "libelle": "Mainteniciens en biens électrodomestiques",
+      "effectif_milliers": 13.03978
+    },
+    {
+      "code": "G0A43",
+      "libelle": "Ouvriers qualifiés polyvalents d'entretien du bâtiment",
+      "effectif_milliers": 67.22954
+    },
+    {
+      "code": "G0B40",
+      "libelle": "Carrossiers automobiles",
+      "effectif_milliers": 40.68776
+    },
+    {
+      "code": "G0B41",
+      "libelle": "Mécaniciens et électroniciens de véhicules",
+      "effectif_milliers": 139.00826
+    },
+    {
+      "code": "G1Z70",
+      "libelle": "Techniciens et agents de maîtrise de la maintenance et de l'environnement",
+      "effectif_milliers": 275.86361
+    },
+    {
+      "code": "G1Z71",
+      "libelle": "Techniciens experts",
+      "effectif_milliers": 192.62987
+    },
+    {
+      "code": "G1Z80",
+      "libelle": "Agents de maîtrise en entretien",
+      "effectif_milliers": 21.41379
+    },
+    {
+      "code": "H0Z90",
+      "libelle": "Ingénieurs et cadres de fabrication et de la production",
+      "effectif_milliers": 135.12923
+    },
+    {
+      "code": "H0Z91",
+      "libelle": "Cadres techniques de la maintenance et de l'environnement",
+      "effectif_milliers": 69.52918
+    },
+    {
+      "code": "H0Z92",
+      "libelle": "Ingénieurs des méthodes de production, du contrôle qualité",
+      "effectif_milliers": 109.49841
+    },
+    {
+      "code": "J0Z20",
+      "libelle": "Ouvriers non qualifiés de l'emballage et manutentionnaires",
+      "effectif_milliers": 375.62951
+    },
+    {
+      "code": "J1Z40",
+      "libelle": "Ouvriers qualifiés du magasinage et de la manutention",
+      "effectif_milliers": 396.83623
+    },
+    {
+      "code": "J1Z80",
+      "libelle": "Responsables magasinage",
+      "effectif_milliers": 99.37071
+    },
+    {
+      "code": "J3Z40",
+      "libelle": "Conducteurs de véhicules légers",
+      "effectif_milliers": 129.26242
+    },
+    {
+      "code": "J3Z41",
+      "libelle": "Conducteurs de transport en commun sur route",
+      "effectif_milliers": 123.43532
+    },
+    {
+      "code": "J3Z42",
+      "libelle": "Conducteurs et livreurs sur courte distance",
+      "effectif_milliers": 205.50281
+    },
+    {
+      "code": "J3Z43",
+      "libelle": "Conducteurs routiers",
+      "effectif_milliers": 344.9565
+    },
+    {
+      "code": "J3Z44",
+      "libelle": "Conducteurs sur rails et d'engins de traction",
+      "effectif_milliers": 28.8624
+    },
+    {
+      "code": "J4Z40",
+      "libelle": "Agents d'exploitation des transports",
+      "effectif_milliers": 17.31332
+    },
+    {
+      "code": "J4Z60",
+      "libelle": "Contrôleurs des transports",
+      "effectif_milliers": 5.8876
+    },
+    {
+      "code": "J4Z80",
+      "libelle": "Responsables logistiques (non cadres)",
+      "effectif_milliers": 81.71959
+    },
+    {
+      "code": "J5Z60",
+      "libelle": "Agents et hôtesses d'accompagnement",
+      "effectif_milliers": 30.63588
+    },
+    {
+      "code": "J5Z61",
+      "libelle": "Agents administratifs des transports",
+      "effectif_milliers": 46.08788
+    },
+    {
+      "code": "J5Z62",
+      "libelle": "Employés des transports et du tourisme",
+      "effectif_milliers": 28.88793
+    },
+    {
+      "code": "J5Z80",
+      "libelle": "Techniciens des transports et du tourisme",
+      "effectif_milliers": 73.8112
+    },
+    {
+      "code": "J6Z90",
+      "libelle": "Cadres des transports",
+      "effectif_milliers": 29.21793
+    },
+    {
+      "code": "J6Z91",
+      "libelle": "Personnels navigants de l'aviation",
+      "effectif_milliers": 18.21565
+    },
+    {
+      "code": "J6Z92",
+      "libelle": "Ingénieurs et cadres de la logistique, du planning et de l'ordonnancement",
+      "effectif_milliers": 49.2345
+    },
+    {
+      "code": "K0Z20",
+      "libelle": "Ouvriers non qualifiés divers de type artisanal",
+      "effectif_milliers": 44.36162
+    },
+    {
+      "code": "K0Z40",
+      "libelle": "Artisans et ouvriers qualifiés divers de type artisanal",
+      "effectif_milliers": 58.63411
+    },
+    {
+      "code": "L0Z60",
+      "libelle": "Secrétaires bureautiques et assimilés",
+      "effectif_milliers": 380.96045
+    },
+    {
+      "code": "L1Z60",
+      "libelle": "Employés de la comptabilité",
+      "effectif_milliers": 284.13828
+    },
+    {
+      "code": "L2Z60",
+      "libelle": "Agents d'accueil et d'information",
+      "effectif_milliers": 76.09767
+    },
+    {
+      "code": "L2Z61",
+      "libelle": "Agents administratifs divers",
+      "effectif_milliers": 273.89322
+    },
+    {
+      "code": "L3Z80",
+      "libelle": "Secrétaires de direction",
+      "effectif_milliers": 136.74925
+    },
+    {
+      "code": "L4Z80",
+      "libelle": "Techniciens des services administratifs",
+      "effectif_milliers": 298.85948
+    },
+    {
+      "code": "L4Z81",
+      "libelle": "Techniciens des services comptables et financiers",
+      "effectif_milliers": 153.55998
+    },
+    {
+      "code": "L5Z90",
+      "libelle": "Cadres administratifs, comptables et financiers (hors juristes)",
+      "effectif_milliers": 541.7029
+    },
+    {
+      "code": "L5Z91",
+      "libelle": "Juristes",
+      "effectif_milliers": 36.76323
+    },
+    {
+      "code": "L5Z92",
+      "libelle": "Cadres des ressources humaines et du recrutement",
+      "effectif_milliers": 106.65031
+    },
+    {
+      "code": "L6Z00",
+      "libelle": "Dirigeants de petites et moyennes entreprises",
+      "effectif_milliers": 159.38697
+    },
+    {
+      "code": "L6Z90",
+      "libelle": "Cadres dirigeants des grandes entreprises",
+      "effectif_milliers": 23.47713
+    },
+    {
+      "code": "M0Z60",
+      "libelle": "Employés et opérateurs en informatique",
+      "effectif_milliers": 43.67945
+    },
+    {
+      "code": "M1Z80",
+      "libelle": "Techniciens d'étude et de développement en informatique",
+      "effectif_milliers": 79.55507
+    },
+    {
+      "code": "M1Z81",
+      "libelle": "Techniciens de production, d'exploitation, d'installation, et de maintenance, support et services aux utilisateurs en informatique",
+      "effectif_milliers": 96.21775
+    },
+    {
+      "code": "M2Z90",
+      "libelle": "Ingénieurs et cadres d'étude, recherche et développement en informatique, chefs de projets informatiques",
+      "effectif_milliers": 382.87851
+    },
+    {
+      "code": "M2Z91",
+      "libelle": "Ingénieurs et cadres d'administration, maintenance en informatique",
+      "effectif_milliers": 22.87666
+    },
+    {
+      "code": "M2Z92",
+      "libelle": "Ingénieurs et cadres des télécommunications",
+      "effectif_milliers": 30.19255
+    },
+    {
+      "code": "N0Z90",
+      "libelle": "Ingénieurs et cadres d'étude, recherche et développement (industrie)",
+      "effectif_milliers": 301.00533
+    },
+    {
+      "code": "N0Z91",
+      "libelle": "Chercheurs (sauf industrie et enseignement supérieur)",
+      "effectif_milliers": 91.10643
+    },
+    {
+      "code": "P0Z60",
+      "libelle": "Agents des impôts et des douanes",
+      "effectif_milliers": 23.8013
+    },
+    {
+      "code": "P0Z61",
+      "libelle": "Employés des services au public",
+      "effectif_milliers": 498.80891
+    },
+    {
+      "code": "P0Z62",
+      "libelle": "Employés de la Poste et des télécommunications",
+      "effectif_milliers": 131.50202
+    },
+    {
+      "code": "P1Z80",
+      "libelle": "Contrôleurs des impôts et des douanes",
+      "effectif_milliers": 44.88887
+    },
+    {
+      "code": "P1Z81",
+      "libelle": "Autres cadres B de la fonction publique",
+      "effectif_milliers": 337.44443
+    },
+    {
+      "code": "P1Z82",
+      "libelle": "Professions intermédiaires de la Poste et des télécommunications",
+      "effectif_milliers": 16.79784
+    },
+    {
+      "code": "P2Z90",
+      "libelle": "Cadres A de la fonction publique (hors spécialités juridiques) et assimilés",
+      "effectif_milliers": 416.77261
+    },
+    {
+      "code": "P2Z91",
+      "libelle": "Cadres de la Poste et des télécommunications",
+      "effectif_milliers": 21.13764
+    },
+    {
+      "code": "P2Z92",
+      "libelle": "Cadres de l'armée et de la gendarmerie",
+      "effectif_milliers": 27.23262
+    },
+    {
+      "code": "P3Z90",
+      "libelle": "Professionnels du droit",
+      "effectif_milliers": 93.04855
+    },
+    {
+      "code": "P3Z91",
+      "libelle": "Magistrats",
+      "effectif_milliers": 9.31027
+    },
+    {
+      "code": "P4Z60",
+      "libelle": "Agents de sécurité et de l'ordre public",
+      "effectif_milliers": 271.91343
+    },
+    {
+      "code": "P4Z61",
+      "libelle": "Agents de polices municipales",
+      "effectif_milliers": 25.42735
+    },
+    {
+      "code": "P4Z80",
+      "libelle": "Cadres intermédiaires de la police et de l'armée",
+      "effectif_milliers": 53.95516
+    },
+    {
+      "code": "Q0Z60",
+      "libelle": "Employés de la banque et des assurances",
+      "effectif_milliers": 232.05908
+    },
+    {
+      "code": "Q1Z80",
+      "libelle": "Techniciens de la banque",
+      "effectif_milliers": 75.49142
+    },
+    {
+      "code": "Q1Z81",
+      "libelle": "Techniciens des assurances",
+      "effectif_milliers": 102.94794
+    },
+    {
+      "code": "Q2Z90",
+      "libelle": "Cadres de la banque",
+      "effectif_milliers": 186.13846
+    },
+    {
+      "code": "Q2Z91",
+      "libelle": "Cadres des assurances",
+      "effectif_milliers": 98.22496
+    },
+    {
+      "code": "R0Z60",
+      "libelle": "Employés de libre service",
+      "effectif_milliers": 111.29485
+    },
+    {
+      "code": "R0Z61",
+      "libelle": "Caissiers",
+      "effectif_milliers": 193.92301
+    },
+    {
+      "code": "R1Z60",
+      "libelle": "Vendeurs en produits alimentaires",
+      "effectif_milliers": 193.21684
+    },
+    {
+      "code": "R1Z61",
+      "libelle": "Vendeurs en ameublement, équipement du foyer, bricolage",
+      "effectif_milliers": 120.87653
+    },
+    {
+      "code": "R1Z62",
+      "libelle": "Vendeurs en habillement et accessoires, articles de luxe, de sport, de loisirs et culturels",
+      "effectif_milliers": 255.72835
+    },
+    {
+      "code": "R1Z63",
+      "libelle": "Vendeurs en gros de matériel et équipements",
+      "effectif_milliers": 50.69125
+    },
+    {
+      "code": "R1Z66",
+      "libelle": "Vendeurs généralistes",
+      "effectif_milliers": 179.83717
+    },
+    {
+      "code": "R1Z67",
+      "libelle": "Télévendeurs",
+      "effectif_milliers": 65.12109
+    },
+    {
+      "code": "R2Z80",
+      "libelle": "Attachés commerciaux",
+      "effectif_milliers": 443.80656
+    },
+    {
+      "code": "R2Z83",
+      "libelle": "Représentants auprès des particuliers",
+      "effectif_milliers": 97.7833
+    },
+    {
+      "code": "R3Z80",
+      "libelle": "Maîtrise des magasins",
+      "effectif_milliers": 415.84408
+    },
+    {
+      "code": "R3Z81",
+      "libelle": "Intermédiaires du commerce",
+      "effectif_milliers": 46.46751
+    },
+    {
+      "code": "R3Z82",
+      "libelle": "Professions intermédiaires commerciales",
+      "effectif_milliers": 101.73993
+    },
+    {
+      "code": "R4Z90",
+      "libelle": "Cadres commerciaux, acheteurs et cadres de la mercatique",
+      "effectif_milliers": 294.48226
+    },
+    {
+      "code": "R4Z91",
+      "libelle": "Ingénieurs et cadres technico-commerciaux",
+      "effectif_milliers": 175.81935
+    },
+    {
+      "code": "R4Z92",
+      "libelle": "Cadres des magasins",
+      "effectif_milliers": 68.28035
+    },
+    {
+      "code": "R4Z93",
+      "libelle": "Agents immobiliers, syndics",
+      "effectif_milliers": 93.23059
+    },
+    {
+      "code": "S0Z20",
+      "libelle": "Apprentis et ouvriers non qualifiés de l'alimentation (hors industries agro-alimentaires)",
+      "effectif_milliers": 40.02582
+    },
+    {
+      "code": "S0Z40",
+      "libelle": "Bouchers",
+      "effectif_milliers": 91.48142
+    },
+    {
+      "code": "S0Z41",
+      "libelle": "Charcutiers, traiteurs",
+      "effectif_milliers": 13.05804
+    },
+    {
+      "code": "S0Z42",
+      "libelle": "Boulangers, pâtissiers",
+      "effectif_milliers": 93.59842
+    },
+    {
+      "code": "S1Z20",
+      "libelle": "Aides de cuisine, apprentis de cuisine et employés polyvalents de la restauration",
+      "effectif_milliers": 114.66346
+    },
+    {
+      "code": "S1Z40",
+      "libelle": "Cuisiniers",
+      "effectif_milliers": 222.92195
+    },
+    {
+      "code": "S1Z80",
+      "libelle": "Chefs cuisiniers",
+      "effectif_milliers": 34.84776
+    },
+    {
+      "code": "S2Z60",
+      "libelle": "Employés de l'hôtellerie",
+      "effectif_milliers": 93.17129
+    },
+    {
+      "code": "S2Z61",
+      "libelle": "Serveurs de cafés restaurants",
+      "effectif_milliers": 249.41226
+    },
+    {
+      "code": "S2Z80",
+      "libelle": "Maîtres d'hôtel",
+      "effectif_milliers": 50.87205
+    },
+    {
+      "code": "S2Z81",
+      "libelle": "Maîtrise de l'hôtellerie",
+      "effectif_milliers": 21.11777
+    },
+    {
+      "code": "S3Z00",
+      "libelle": "Patrons d'hôtels, cafés, restaurants",
+      "effectif_milliers": 147.86921
+    },
+    {
+      "code": "S3Z90",
+      "libelle": "Cadres de l'hôtellerie et de la restauration",
+      "effectif_milliers": 53.44427
+    },
+    {
+      "code": "T0Z60",
+      "libelle": "Coiffeurs, esthéticiens",
+      "effectif_milliers": 226.32097
+    },
+    {
+      "code": "T1Z60",
+      "libelle": "Employés de maison et personnels de ménage",
+      "effectif_milliers": 167.03947
+    },
+    {
+      "code": "T2A60",
+      "libelle": "Aides à domicile et aides ménagères",
+      "effectif_milliers": 557.61707
+    },
+    {
+      "code": "T2B60",
+      "libelle": "Assistantes maternelles",
+      "effectif_milliers": 421.81406
+    },
+    {
+      "code": "T2Z60",
+      "libelle": "Aides à domiciles, aides ménagères et assistantes maternelles",
+      "effectif_milliers": 979.43112
+    },
+    {
+      "code": "T3Z60",
+      "libelle": "Concierges",
+      "effectif_milliers": 47.23176
+    },
+    {
+      "code": "T3Z61",
+      "libelle": "Agents de sécurité et de surveillance",
+      "effectif_milliers": 169.89606
+    },
+    {
+      "code": "T4Z60",
+      "libelle": "Agents d'entretien de locaux",
+      "effectif_milliers": 904.60707
+    },
+    {
+      "code": "T4Z61",
+      "libelle": "Agents de services hospitaliers",
+      "effectif_milliers": 315.23892
+    },
+    {
+      "code": "T4Z62",
+      "libelle": "Ouvriers de l'assainissement et du traitement des déchets",
+      "effectif_milliers": 59.66942
+    },
+    {
+      "code": "T6Z61",
+      "libelle": "Employés des services divers",
+      "effectif_milliers": 198.60864
+    },
+    {
+      "code": "U0Z80",
+      "libelle": "Assistants de communication",
+      "effectif_milliers": 48.00602
+    },
+    {
+      "code": "U0Z81",
+      "libelle": "Interprètes",
+      "effectif_milliers": 21.66172
+    },
+    {
+      "code": "U0Z90",
+      "libelle": "Cadres de la communication",
+      "effectif_milliers": 64.90066
+    },
+    {
+      "code": "U0Z91",
+      "libelle": "Cadres et techniciens de la documentation",
+      "effectif_milliers": 7.72493
+    },
+    {
+      "code": "U0Z92",
+      "libelle": "Journalistes et cadres de l'édition",
+      "effectif_milliers": 61.70746
+    },
+    {
+      "code": "U1Z80",
+      "libelle": "Professionnels des spectacles",
+      "effectif_milliers": 119.15331
+    },
+    {
+      "code": "U1Z81",
+      "libelle": "Photographes",
+      "effectif_milliers": 22.07338
+    },
+    {
+      "code": "U1Z82",
+      "libelle": "Graphistes, dessinateurs, stylistes, décorateurs et créateurs de supports de communication visuelle",
+      "effectif_milliers": 115.41274
+    },
+    {
+      "code": "U1Z91",
+      "libelle": "Artistes (musique, danse, spectacles)",
+      "effectif_milliers": 119.33546
+    },
+    {
+      "code": "U1Z92",
+      "libelle": "Écrivains",
+      "effectif_milliers": 10.22408
+    },
+    {
+      "code": "U1Z93",
+      "libelle": "Artistes plasticiens",
+      "effectif_milliers": 44.01246
+    },
+    {
+      "code": "V0Z60",
+      "libelle": "Aides-soignants",
+      "effectif_milliers": 726.95154
+    },
+    {
+      "code": "V1Z80",
+      "libelle": "Infirmiers",
+      "effectif_milliers": 618.70181
+    },
+    {
+      "code": "V1Z81",
+      "libelle": "Sages-femmes",
+      "effectif_milliers": 24.81838
+    },
+    {
+      "code": "V2Z90",
+      "libelle": "Médecins",
+      "effectif_milliers": 260.22547
+    },
+    {
+      "code": "V2Z91",
+      "libelle": "Dentistes",
+      "effectif_milliers": 39.08768
+    },
+    {
+      "code": "V2Z92",
+      "libelle": "Vétérinaires",
+      "effectif_milliers": 16.92513
+    },
+    {
+      "code": "V2Z93",
+      "libelle": "Pharmaciens",
+      "effectif_milliers": 70.97439
+    },
+    {
+      "code": "V3Z70",
+      "libelle": "Techniciens médicaux et préparateurs",
+      "effectif_milliers": 152.10481
+    },
+    {
+      "code": "V3Z71",
+      "libelle": "Spécialistes de l'appareillage médical",
+      "effectif_milliers": 55.99262
+    },
+    {
+      "code": "V3Z80",
+      "libelle": "Autres professionnels para-médicaux",
+      "effectif_milliers": 155.68999
+    },
+    {
+      "code": "V3Z90",
+      "libelle": "Psychologues, psychothérapeutes",
+      "effectif_milliers": 67.38276
+    },
+    {
+      "code": "V4Z80",
+      "libelle": "Professionnels de l'orientation",
+      "effectif_milliers": 7.79257
+    },
+    {
+      "code": "V4Z83",
+      "libelle": "Educateurs spécialisés",
+      "effectif_milliers": 257.01623
+    },
+    {
+      "code": "V4Z85",
+      "libelle": "Professionnels de l'action sociale",
+      "effectif_milliers": 94.66704
+    },
+    {
+      "code": "V5Z00",
+      "libelle": "Exploitants d'équipements sportifs et culturels",
+      "effectif_milliers": 9.77817
+    },
+    {
+      "code": "V5Z81",
+      "libelle": "Professionnels de l'animation socioculturelle",
+      "effectif_milliers": 188.4702
+    },
+    {
+      "code": "V5Z82",
+      "libelle": "Sportifs et animateurs sportifs",
+      "effectif_milliers": 110.20456
+    },
+    {
+      "code": "V5Z84",
+      "libelle": "Surveillants d'établissements scolaires",
+      "effectif_milliers": 111.64967
+    },
+    {
+      "code": "W0Z80",
+      "libelle": "Professeurs des écoles",
+      "effectif_milliers": 395.56939
+    },
+    {
+      "code": "W0Z90",
+      "libelle": "Professeurs du secondaire",
+      "effectif_milliers": 500.71142
+    },
+    {
+      "code": "W0Z91",
+      "libelle": "Directeurs d'établissement scolaire et inspecteurs",
+      "effectif_milliers": 41.78961
+    },
+    {
+      "code": "W0Z92",
+      "libelle": "Professeurs du supérieur",
+      "effectif_milliers": 124.16413
+    },
+    {
+      "code": "W1Z80",
+      "libelle": "Formateurs",
+      "effectif_milliers": 158.42609
+    },
+    {
+      "code": "X0Z00",
+      "libelle": "Professionnels de la politique",
+      "effectif_milliers": 28.59807
+    },
+    {
+      "code": "X0Z01",
+      "libelle": "Clergé",
+      "effectif_milliers": 13.15588
+    },
+    {
+      "code": "ZZZZZ",
+      "libelle": "Non renseigné ou autre",
+      "effectif_milliers": 104.91581
+    }
+  ],
+  "total_milliers": 27312.5
+}

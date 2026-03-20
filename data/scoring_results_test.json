@@ -1,0 +1,72 @@
+[
+  {
+    "code_rome": "A1101",
+    "title": "Conducteur / Conductrice d'engins agricoles",
+    "domaine": "A - Agriculture",
+    "exposure": 1,
+    "rationale": "Le métier est presque entièrement physique : conduite d'engins en extérieur, labourage, semis, récolte, maintenance mécanique. L'IA peut assister marginalement via des systèmes embarqués (GPS, capteurs) mais le cœur du travail — opérer des machines lourdes dans des environnements agricoles variables — reste hors de portée de l'automatisation IA à court-moyen terme."
+  },
+  {
+    "code_rome": "N1101",
+    "title": "Cariste",
+    "domaine": "N - Transport et Logistique",
+    "exposure": 3,
+    "rationale": "Le travail est principalement physique (conduite d'engins, manutention de charges) dans des environnements d'entrepôt. Cependant, contrairement aux engins agricoles, les environnements logistiques structurés sont plus propices à l'automatisation robotique (AGV, robots d'entrepôt). L'IA impacte déjà ce métier via l'optimisation des flux, mais la transition reste progressive."
+  },
+  {
+    "code_rome": "D1106",
+    "title": "Vendeur / Vendeuse en alimentation",
+    "domaine": "D - Commerce",
+    "exposure": 2,
+    "rationale": "Métier à dominante physique et relationnelle : accueil client, mise en rayon, préparation de commandes, encaissement. Le contact humain direct et la manipulation de produits alimentaires constituent une barrière forte. L'IA peut aider sur la gestion des stocks ou la caisse automatique, mais le cœur du métier reste très ancré dans le monde physique."
+  },
+  {
+    "code_rome": "K1304",
+    "title": "Employé familial / Employée familiale",
+    "domaine": "K - Services à la personne",
+    "exposure": 1,
+    "rationale": "Ce métier repose entièrement sur la présence physique au domicile des personnes : ménage, préparation de repas, assistance aux personnes âgées ou aux enfants. Les tâches sont manuelles, relationnelles et dans des environnements domestiques imprévisibles. L'IA n'a essentiellement aucun impact sur les activités quotidiennes de ce métier."
+  },
+  {
+    "code_rome": "J1506",
+    "title": "Infirmier / Infirmière en soins généraux (IDE)",
+    "domaine": "J - Santé",
+    "exposure": 4,
+    "rationale": "Métier mixte combinant des soins physiques directs (injections, pansements, surveillance des patients) et du travail informationnel (dossiers médicaux, transmissions, planification des soins). L'IA peut significativement assister la partie documentation, aide au diagnostic et suivi des constantes, mais la composante physique et relationnelle avec les patients reste irremplaçable."
+  },
+  {
+    "code_rome": "F1104",
+    "title": "Dessinateur-projeteur / Dessinatrice-projeteuse de la construction",
+    "domaine": "F - Construction",
+    "exposure": 7,
+    "rationale": "Le travail est principalement réalisé sur ordinateur via des logiciels de CAO/DAO (AutoCAD, Revit). La conception de plans, le calcul de métrés et la modélisation BIM sont des tâches numériques où l'IA générative et les outils de conception assistée progressent rapidement. La connaissance technique du bâtiment et le lien avec le terrain limitent un peu l'exposition, mais le cœur du métier est digital."
+  },
+  {
+    "code_rome": "M1203",
+    "title": "Comptable",
+    "domaine": "M - Support à l'entreprise",
+    "exposure": 7,
+    "rationale": "Le travail du comptable est largement numérique : saisie d'écritures, rapprochements bancaires, déclarations fiscales, préparation de bilans. Les logiciels comptables intègrent déjà des automatisations et l'IA accélère la catégorisation des écritures, la détection d'anomalies et la production de reportings. Le jugement humain reste nécessaire pour les cas complexes et la relation client, ce qui empêche un score de 8+."
+  },
+  {
+    "code_rome": "H1206",
+    "title": "Ingénieur / Ingénieure R&D en industrie",
+    "domaine": "H - Industrie",
+    "exposure": 6,
+    "rationale": "Métier à dominante intellectuelle mêlant conception, simulation, analyse de données et rédaction technique. L'IA peut fortement assister la recherche bibliographique, la simulation numérique et l'analyse de résultats. Cependant, la composante terrain (tests, prototypage, interaction avec les équipes de production) et la créativité scientifique modèrent l'exposition."
+  },
+  {
+    "code_rome": "E1101",
+    "title": "Community manager",
+    "domaine": "E - Communication",
+    "exposure": 8,
+    "rationale": "Le métier s'exerce presque intégralement sur ordinateur : création de contenu digital, animation de réseaux sociaux, analyse d'audience, veille web, modération de commentaires. L'IA générative peut déjà produire du contenu textuel et visuel, analyser les tendances et automatiser la modération. Le contexte de travail confirme le télétravail possible et une station assise prolongée — c'est un métier purement digital."
+  },
+  {
+    "code_rome": "M1805",
+    "title": "Développeur / Développeuse informatique",
+    "domaine": "M - Support à l'entreprise",
+    "exposure": 9,
+    "rationale": "Le développement informatique est un métier entièrement numérique dont toutes les tâches cœur — écriture de code, tests, débogage, documentation, architecture — sont dans le domaine où l'IA progresse le plus rapidement. Les outils de codage assisté par IA augmentent déjà massivement la productivité individuelle, ce qui implique une restructuration majeure de la profession avec potentiellement moins de développeurs nécessaires pour un même volume de travail."
+  }
+]

@@ -1,0 +1,636 @@
+[
+  {
+    "code": "A",
+    "libelle": "Agriculture et Pêche, Espaces naturels et Espaces verts, Soins aux animaux",
+    "sous_domaines": [
+      {
+        "code": "A11",
+        "libelle": "Engins agricoles et forestiers",
+        "nb_metiers": 2
+      },
+      {
+        "code": "A12",
+        "libelle": "Espaces naturels et espaces verts",
+        "nb_metiers": 14
+      },
+      {
+        "code": "A13",
+        "libelle": "Etudes et assistance technique",
+        "nb_metiers": 13
+      },
+      {
+        "code": "A14",
+        "libelle": "Production",
+        "nb_metiers": 47
+      },
+      {
+        "code": "A15",
+        "libelle": "Soins aux animaux",
+        "nb_metiers": 11
+      }
+    ]
+  },
+  {
+    "code": "B",
+    "libelle": "Arts et Façonnage d'ouvrages d'art",
+    "sous_domaines": [
+      {
+        "code": "B11",
+        "libelle": "Arts plastiques",
+        "nb_metiers": 3
+      },
+      {
+        "code": "B12",
+        "libelle": "Céramique",
+        "nb_metiers": 1
+      },
+      {
+        "code": "B13",
+        "libelle": "Décoration",
+        "nb_metiers": 4
+      },
+      {
+        "code": "B14",
+        "libelle": "Fibres et papier",
+        "nb_metiers": 4
+      },
+      {
+        "code": "B15",
+        "libelle": "Instruments de musique",
+        "nb_metiers": 5
+      },
+      {
+        "code": "B16",
+        "libelle": "Métal, verre, bijouterie et horlogerie",
+        "nb_metiers": 16
+      },
+      {
+        "code": "B17",
+        "libelle": "Taxidermie",
+        "nb_metiers": 2
+      },
+      {
+        "code": "B18",
+        "libelle": "Tissu et cuirs",
+        "nb_metiers": 14
+      }
+    ]
+  },
+  {
+    "code": "C",
+    "libelle": "Banque, Assurance, Immobilier",
+    "sous_domaines": [
+      {
+        "code": "C11",
+        "libelle": "Assurance",
+        "nb_metiers": 13
+      },
+      {
+        "code": "C12",
+        "libelle": "Banque",
+        "nb_metiers": 9
+      },
+      {
+        "code": "C13",
+        "libelle": "Finance",
+        "nb_metiers": 3
+      },
+      {
+        "code": "C14",
+        "libelle": "Gestion administrative banque et assurances",
+        "nb_metiers": 1
+      },
+      {
+        "code": "C15",
+        "libelle": "Immobilier",
+        "nb_metiers": 6
+      }
+    ]
+  },
+  {
+    "code": "D",
+    "libelle": "Commerce, Vente et Grande distribution",
+    "sous_domaines": [
+      {
+        "code": "D11",
+        "libelle": "Commerce alimentaire et métiers de bouche",
+        "nb_metiers": 18
+      },
+      {
+        "code": "D12",
+        "libelle": "Commerce non alimentaire et de prestations de confort",
+        "nb_metiers": 43
+      },
+      {
+        "code": "D13",
+        "libelle": "Direction de magasin de détail",
+        "nb_metiers": 5
+      },
+      {
+        "code": "D14",
+        "libelle": "Force de vente",
+        "nb_metiers": 38
+      },
+      {
+        "code": "D15",
+        "libelle": "Grande distribution",
+        "nb_metiers": 11
+      }
+    ]
+  },
+  {
+    "code": "E",
+    "libelle": "Communication, Média et Multimédia",
+    "sous_domaines": [
+      {
+        "code": "E11",
+        "libelle": "Edition et communication",
+        "nb_metiers": 29
+      },
+      {
+        "code": "E12",
+        "libelle": "Images et sons",
+        "nb_metiers": 11
+      },
+      {
+        "code": "E13",
+        "libelle": "Industries graphiques",
+        "nb_metiers": 15
+      },
+      {
+        "code": "E14",
+        "libelle": "Publicité",
+        "nb_metiers": 15
+      }
+    ]
+  },
+  {
+    "code": "F",
+    "libelle": "Construction, Bâtiment et Travaux publics",
+    "sous_domaines": [
+      {
+        "code": "F11",
+        "libelle": "Conception et études",
+        "nb_metiers": 43
+      },
+      {
+        "code": "F12",
+        "libelle": "Conduite et encadrement de chantier - travaux",
+        "nb_metiers": 10
+      },
+      {
+        "code": "F13",
+        "libelle": "Engins de chantier",
+        "nb_metiers": 3
+      },
+      {
+        "code": "F14",
+        "libelle": "Extraction",
+        "nb_metiers": 2
+      },
+      {
+        "code": "F15",
+        "libelle": "Montage de structures",
+        "nb_metiers": 5
+      },
+      {
+        "code": "F16",
+        "libelle": "Second oeuvre",
+        "nb_metiers": 30
+      },
+      {
+        "code": "F17",
+        "libelle": "Travaux et gros oeuvre",
+        "nb_metiers": 11
+      }
+    ]
+  },
+  {
+    "code": "G",
+    "libelle": "Hôtellerie-Restauration, Tourisme, Loisirs et Animation",
+    "sous_domaines": [
+      {
+        "code": "G11",
+        "libelle": "Accueil et promotion touristique",
+        "nb_metiers": 8
+      },
+      {
+        "code": "G12",
+        "libelle": "Animation d'activités de loisirs",
+        "nb_metiers": 42
+      },
+      {
+        "code": "G13",
+        "libelle": "Conception, commercialisation et vente de produits touristiques",
+        "nb_metiers": 8
+      },
+      {
+        "code": "G14",
+        "libelle": "Gestion et direction",
+        "nb_metiers": 16
+      },
+      {
+        "code": "G15",
+        "libelle": "Personnel d'étage en hôtellerie",
+        "nb_metiers": 3
+      },
+      {
+        "code": "G16",
+        "libelle": "Production culinaire",
+        "nb_metiers": 13
+      },
+      {
+        "code": "G17",
+        "libelle": "Accueil en hôtellerie",
+        "nb_metiers": 8
+      },
+      {
+        "code": "G18",
+        "libelle": "Service",
+        "nb_metiers": 10
+      }
+    ]
+  },
+  {
+    "code": "H",
+    "libelle": "Industrie",
+    "sous_domaines": [
+      {
+        "code": "H11",
+        "libelle": "Affaires et support technique client",
+        "nb_metiers": 8
+      },
+      {
+        "code": "H12",
+        "libelle": "Conception, recherche, études et développement",
+        "nb_metiers": 41
+      },
+      {
+        "code": "H13",
+        "libelle": "Hygiène Sécurité Environnement -HSE- industriels",
+        "nb_metiers": 9
+      },
+      {
+        "code": "H14",
+        "libelle": "Méthodes et gestion industrielles",
+        "nb_metiers": 6
+      },
+      {
+        "code": "H15",
+        "libelle": "Qualité et analyses industrielles",
+        "nb_metiers": 34
+      },
+      {
+        "code": "H21",
+        "libelle": "Alimentaire",
+        "nb_metiers": 5
+      },
+      {
+        "code": "H22",
+        "libelle": "Bois",
+        "nb_metiers": 15
+      },
+      {
+        "code": "H23",
+        "libelle": "Chimie et pharmacie",
+        "nb_metiers": 4
+      },
+      {
+        "code": "H24",
+        "libelle": "Cuir et textile",
+        "nb_metiers": 27
+      },
+      {
+        "code": "H25",
+        "libelle": "Direction, encadrement et pilotage de fabrication et production industrielles",
+        "nb_metiers": 10
+      },
+      {
+        "code": "H26",
+        "libelle": "Electronique et électricité",
+        "nb_metiers": 8
+      },
+      {
+        "code": "H27",
+        "libelle": "Energie",
+        "nb_metiers": 10
+      },
+      {
+        "code": "H28",
+        "libelle": "Matériaux de construction, céramique et verre",
+        "nb_metiers": 5
+      },
+      {
+        "code": "H29",
+        "libelle": "Mécanique, travail des métaux et outillage",
+        "nb_metiers": 18
+      },
+      {
+        "code": "H31",
+        "libelle": "Papier et carton",
+        "nb_metiers": 5
+      },
+      {
+        "code": "H32",
+        "libelle": "Plastique, caoutchouc",
+        "nb_metiers": 3
+      },
+      {
+        "code": "H33",
+        "libelle": "Préparation et conditionnement",
+        "nb_metiers": 5
+      },
+      {
+        "code": "H34",
+        "libelle": "Traitements thermiques et traitements de surfaces",
+        "nb_metiers": 8
+      }
+    ]
+  },
+  {
+    "code": "I",
+    "libelle": "Installation et Maintenance",
+    "sous_domaines": [
+      {
+        "code": "I11",
+        "libelle": "Encadrement",
+        "nb_metiers": 19
+      },
+      {
+        "code": "I12",
+        "libelle": "Entretien technique",
+        "nb_metiers": 9
+      },
+      {
+        "code": "I13",
+        "libelle": "Equipements de production, équipements collectifs",
+        "nb_metiers": 35
+      },
+      {
+        "code": "I14",
+        "libelle": "Equipements domestiques et informatique",
+        "nb_metiers": 10
+      },
+      {
+        "code": "I15",
+        "libelle": "Travaux d'accès difficile",
+        "nb_metiers": 8
+      },
+      {
+        "code": "I16",
+        "libelle": "Véhicules, engins, aéronefs",
+        "nb_metiers": 29
+      }
+    ]
+  },
+  {
+    "code": "J",
+    "libelle": "Santé",
+    "sous_domaines": [
+      {
+        "code": "J11",
+        "libelle": "Praticiens médicaux",
+        "nb_metiers": 35
+      },
+      {
+        "code": "J12",
+        "libelle": "Praticiens médico-techniques",
+        "nb_metiers": 4
+      },
+      {
+        "code": "J13",
+        "libelle": "Professionnels médico-techniques",
+        "nb_metiers": 12
+      },
+      {
+        "code": "J14",
+        "libelle": "Rééducation et appareillage",
+        "nb_metiers": 15
+      },
+      {
+        "code": "J15",
+        "libelle": "Soins paramédicaux",
+        "nb_metiers": 12
+      }
+    ]
+  },
+  {
+    "code": "K",
+    "libelle": "Services à la personne et à la collectivité",
+    "sous_domaines": [
+      {
+        "code": "K11",
+        "libelle": "Accompagnement de la personne",
+        "nb_metiers": 8
+      },
+      {
+        "code": "K12",
+        "libelle": "Action sociale, socio-éducative et socio-culturelle",
+        "nb_metiers": 27
+      },
+      {
+        "code": "K13",
+        "libelle": "Aide à la vie quotidienne",
+        "nb_metiers": 14
+      },
+      {
+        "code": "K14",
+        "libelle": "Conception et mise en oeuvre des politiques publiques",
+        "nb_metiers": 22
+      },
+      {
+        "code": "K15",
+        "libelle": "Contrôle public",
+        "nb_metiers": 13
+      },
+      {
+        "code": "K16",
+        "libelle": "Culture et gestion documentaire",
+        "nb_metiers": 7
+      },
+      {
+        "code": "K17",
+        "libelle": "Défense, sécurité publique et secours",
+        "nb_metiers": 38
+      },
+      {
+        "code": "K18",
+        "libelle": "Développement territorial et emploi",
+        "nb_metiers": 15
+      },
+      {
+        "code": "K19",
+        "libelle": "Droit",
+        "nb_metiers": 10
+      },
+      {
+        "code": "K21",
+        "libelle": "Formation initiale et continue",
+        "nb_metiers": 48
+      },
+      {
+        "code": "K22",
+        "libelle": "Nettoyage et propreté industriels",
+        "nb_metiers": 5
+      },
+      {
+        "code": "K23",
+        "libelle": "Propreté et environnement urbain",
+        "nb_metiers": 23
+      },
+      {
+        "code": "K24",
+        "libelle": "Recherche",
+        "nb_metiers": 11
+      },
+      {
+        "code": "K25",
+        "libelle": "Sécurité privée",
+        "nb_metiers": 10
+      },
+      {
+        "code": "K26",
+        "libelle": "Services funéraires",
+        "nb_metiers": 5
+      }
+    ]
+  },
+  {
+    "code": "L",
+    "libelle": "Spectacle",
+    "sous_domaines": [
+      {
+        "code": "L11",
+        "libelle": "Animation de spectacles",
+        "nb_metiers": 4
+      },
+      {
+        "code": "L12",
+        "libelle": "Artistes - interprètes du spectacle",
+        "nb_metiers": 11
+      },
+      {
+        "code": "L13",
+        "libelle": "Conception et production de spectacles",
+        "nb_metiers": 9
+      },
+      {
+        "code": "L14",
+        "libelle": "Sport professionnel",
+        "nb_metiers": 3
+      },
+      {
+        "code": "L15",
+        "libelle": "Techniciens du spectacle",
+        "nb_metiers": 27
+      }
+    ]
+  },
+  {
+    "code": "M",
+    "libelle": "Support à l'entreprise",
+    "sous_domaines": [
+      {
+        "code": "M11",
+        "libelle": "Achats",
+        "nb_metiers": 2
+      },
+      {
+        "code": "M12",
+        "libelle": "Comptabilité et gestion",
+        "nb_metiers": 25
+      },
+      {
+        "code": "M13",
+        "libelle": "Direction d'entreprise",
+        "nb_metiers": 5
+      },
+      {
+        "code": "M14",
+        "libelle": "Organisation et études",
+        "nb_metiers": 30
+      },
+      {
+        "code": "M15",
+        "libelle": "Ressources humaines",
+        "nb_metiers": 12
+      },
+      {
+        "code": "M16",
+        "libelle": "Secrétariat et assistance",
+        "nb_metiers": 21
+      },
+      {
+        "code": "M17",
+        "libelle": "Stratégie commerciale, marketing et supervision des ventes",
+        "nb_metiers": 19
+      },
+      {
+        "code": "M18",
+        "libelle": "Systèmes d'information et de télécommunication",
+        "nb_metiers": 94
+      }
+    ]
+  },
+  {
+    "code": "N",
+    "libelle": "Transport et Logistique",
+    "sous_domaines": [
+      {
+        "code": "N11",
+        "libelle": "Magasinage, manutention des charges et déménagement",
+        "nb_metiers": 16
+      },
+      {
+        "code": "N12",
+        "libelle": "Organisation de la circulation des marchandises",
+        "nb_metiers": 8
+      },
+      {
+        "code": "N13",
+        "libelle": "Personnel d'encadrement de la logistique",
+        "nb_metiers": 5
+      },
+      {
+        "code": "N21",
+        "libelle": "Personnel navigant du transport aérien",
+        "nb_metiers": 2
+      },
+      {
+        "code": "N22",
+        "libelle": "Personnel sédentaire du transport aérien",
+        "nb_metiers": 8
+      },
+      {
+        "code": "N31",
+        "libelle": "Personnel navigant du transport maritime et fluvial",
+        "nb_metiers": 4
+      },
+      {
+        "code": "N32",
+        "libelle": "Personnel sédentaire du transport maritime et fluvial",
+        "nb_metiers": 5
+      },
+      {
+        "code": "N41",
+        "libelle": "Personnel de conduite du transport routier",
+        "nb_metiers": 32
+      },
+      {
+        "code": "N42",
+        "libelle": "Personnel d'encadrement du transport routier",
+        "nb_metiers": 4
+      },
+      {
+        "code": "N43",
+        "libelle": "Personnel navigant du transport terrestre",
+        "nb_metiers": 5
+      },
+      {
+        "code": "N44",
+        "libelle": "Personnel sédentaire du transport ferroviaire et réseau filo guidé",
+        "nb_metiers": 3
+      }
+    ]
+  }
+]
